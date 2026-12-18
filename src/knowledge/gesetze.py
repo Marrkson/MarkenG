@@ -172,6 +172,7 @@ EU_LAWS = {
     "HMA": "https://www.wipo.int/treaties/en/registration/hague/",
     "EPG-Satzung": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:42013A0620(01)",
     "Brüssel-Ia-VO": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32012R1215",
+    "Rom-I-VO": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32008R0593",
     "Rom-II-VO": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32007R0864",
     "EMRK": "https://www.echr.coe.int/documents/d/echr/convention_deu",
     "PCT": "https://www.wipo.int/pct/en/texts/articles/atoc.html",

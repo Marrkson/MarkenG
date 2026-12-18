@@ -311,11 +311,11 @@
    "case": 533,
    "distinction": 52,
    "source": 359,
-   "course": 37,
-   "chapter": 214,
-   "unit": 2593
+   "course": 41,
+   "chapter": 249,
+   "unit": 3065
   },
-  "kanten": 25778
+  "kanten": 26285
  },
  "nodes": [
   {
@@ -107442,13 +107442,928 @@
    "order": 11
   },
   {
+   "id": "course:k16",
+   "type": "course",
+   "label": "NS auswendig: Schemata und Definitionen",
+   "untertitel": "Widerspruch, Beschwerde/Erinnerung mit Wiedereinsetzung, Nichtbenutzungseinrede – und alle Definitionen",
+   "beschreibung": "Die drei Prüfungsschemata, die in den NS-Klausuren 2018 bis 2025 am häufigsten verlangt wurden, Punkt für Punkt mit den typischen Fallen und der Merkhilfe zum Fristenrechnen, dazu jede Definition als Abfrage. Definitionen aus der Rechtsprechung [R] kommen zusätzlich als Umkehrfrage. Stand der Vorlage: 17.12.2026.; 3 Schemata, 41 Definitionen, davon 23 aus der Rechtsprechung [R].",
+   "gebiet": "marken",
+   "order": 16
+  },
+  {
+   "id": "chapter:k16a",
+   "type": "chapter",
+   "label": "NS: Überblick und Merkhilfen",
+   "order": 1
+  },
+  {
+   "id": "unit:k16a-0",
+   "type": "unit",
+   "label": "Material und Befund",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:k16a-1",
+   "type": "unit",
+   "label": "Häufigkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:k16a-2",
+   "type": "unit",
+   "label": "Merkhilfe: Was in fast jeder NS-Klausur zu rechnen ist",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "chapter:k16b",
+   "type": "chapter",
+   "label": "NS Schema 1: Widerspruch gegen die Eintragung einer Marke (§§ 42, 43, 9, 12 MarkenG)",
+   "order": 2
+  },
+  {
+   "id": "unit:k16b-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:k16b-1",
+   "type": "unit",
+   "label": "A. Wirksamkeit (lt. Lösung 2018-II als eigener Punkt)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:k16b-2",
+   "type": "unit",
+   "label": "B. Zulässigkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:k16b-3",
+   "type": "unit",
+   "label": "C. Begründetheit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:k16b-4",
+   "type": "unit",
+   "label": "D. Ergebnis/Tenor (DPMA)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:k16b-5",
+   "type": "unit",
+   "label": "Typische Fallen/Schwerpunkte mit Klausurbezug",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:k16b-6",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 1 (Widerspruch gegen die Eintragung einer Marke (§§ 42, 43, 9, 12 MarkenG)): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 7
+  },
+  {
+   "id": "unit:k16b-7",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „A. Wirksamkeit“?",
+   "order": 8
+  },
+  {
+   "id": "unit:k16b-8",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „B. Zulässigkeit“?",
+   "order": 9
+  },
+  {
+   "id": "unit:k16b-9",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „C. Begründetheit“?",
+   "order": 10
+  },
+  {
+   "id": "chapter:k16c",
+   "type": "chapter",
+   "label": "NS Schema 2: Beschwerde zum BPatG (§§ 66 ff. MarkenG) / Erinnerung (§ 64), mit Wiedereinsetzung (§ 91)",
+   "order": 3
+  },
+  {
+   "id": "unit:k16c-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:k16c-1",
+   "type": "unit",
+   "label": "A. Wirksamkeit: Beschwerdegebühr",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:k16c-2",
+   "type": "unit",
+   "label": "B. Zulässigkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:k16c-3",
+   "type": "unit",
+   "label": "C. Wiedereinsetzung (§ 91 MarkenG), wenn die Beschwerdefrist oder die Gebührenfrist versäumt wurde",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:k16c-4",
+   "type": "unit",
+   "label": "D. Begründetheit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:k16c-5",
+   "type": "unit",
+   "label": "E. Entscheidung/Tenor des BPatG",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:k16c-6",
+   "type": "unit",
+   "label": "Typische Fallen/Schwerpunkte mit Klausurbezug",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:k16c-7",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 2 (Beschwerde zum BPatG (§§ 66 ff. MarkenG) / Erinnerung (§ 64), mit Wiedereinsetzung (§ 91)): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 8
+  },
+  {
+   "id": "unit:k16c-8",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „A. Wirksamkeit: Beschwerdegebühr“?",
+   "order": 9
+  },
+  {
+   "id": "unit:k16c-9",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „B. Zulässigkeit“?",
+   "order": 10
+  },
+  {
+   "id": "unit:k16c-10",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „C. Wiedereinsetzung“?",
+   "order": 11
+  },
+  {
+   "id": "unit:k16c-11",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „D. Begründetheit“?",
+   "order": 12
+  },
+  {
+   "id": "chapter:k16d",
+   "type": "chapter",
+   "label": "NS Schema 3: Nichtbenutzungseinrede und rechtserhaltende Benutzung (§ 43 Abs. 1, § 26, § 25, § 49 MarkenG; Art. 18 UMV)",
+   "order": 4
+  },
+  {
+   "id": "unit:k16d-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:k16d-1",
+   "type": "unit",
+   "label": "A. Wirksame Erhebung der Einrede",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:k16d-2",
+   "type": "unit",
+   "label": "B. Rechtserhaltende Benutzung (§ 26)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:k16d-3",
+   "type": "unit",
+   "label": "C. Rechtsfolge",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:k16d-4",
+   "type": "unit",
+   "label": "Typische Fallen/Schwerpunkte mit Klausurbezug",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "chapter:k16e",
+   "type": "chapter",
+   "label": "NS Definitionen: Grundbegriffe Kennzeichenrecht",
+   "order": 5
+  },
+  {
+   "id": "unit:k16e-0",
+   "type": "unit",
+   "label": "Marke / markenfähiges Zeichen",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Marke / markenfähiges Zeichen“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:k16e-1",
+   "type": "unit",
+   "label": "Entstehung des Markenschutzes",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Entstehung des Markenschutzes“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:k16e-2",
+   "type": "unit",
+   "label": "Verkehrsgeltung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Verkehrsgeltung“? [R]",
+   "order": 3
+  },
+  {
+   "id": "unit:k16e-3",
+   "type": "unit",
+   "label": "Begriff gesucht: Verkehrsgeltung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Ein nicht unerheblicher Teil der beteiligten Verkehrskreise sieht im Zeichen einen Hinweis auf die Herkunft der W/DL aus einem bestimmten Unternehmen. Der Grad hängt vom Einzelfall ab; bei von Haus aus schwachen Zeichen (z.B. Farben, 2023-I) ist er deutlich …“",
+   "order": 4
+  },
+  {
+   "id": "unit:k16e-4",
+   "type": "unit",
+   "label": "Geschäftliche Bezeichnungen / Unternehmenskennzeichen",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Geschäftliche Bezeichnungen / Unternehmenskennzeichen“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:k16e-5",
+   "type": "unit",
+   "label": "Zeitrang",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Zeitrang“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:k16e-6",
+   "type": "unit",
+   "label": "Inhaberschaft",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Inhaberschaft“? [G]",
+   "order": 7
+  },
+  {
+   "id": "unit:k16e-7",
+   "type": "unit",
+   "label": "Vermutung der Rechtsinhaberschaft / Rechtsnachfolger im Verfahren",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vermutung der Rechtsinhaberschaft / Rechtsnachfolger im Verfahren“? [G]",
+   "order": 8
+  },
+  {
+   "id": "chapter:k16f",
+   "type": "chapter",
+   "label": "NS Definitionen: Absolute Schutzhindernisse und Löschungsgründe",
+   "order": 6
+  },
+  {
+   "id": "unit:k16f-0",
+   "type": "unit",
+   "label": "Unterscheidungskraft",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Unterscheidungskraft“? [R]",
+   "order": 1
+  },
+  {
+   "id": "unit:k16f-1",
+   "type": "unit",
+   "label": "Begriff gesucht: Unterscheidungskraft",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„Die einer Marke innewohnende (konkrete) Eignung, vom Verkehr als Unterscheidungsmittel aufgefasst zu werden, das die in Rede stehenden Waren oder Dienstleistungen als von einem bestimmten Unternehmen stammend kennzeichnet und sie damit von denjenigen anderer …“",
+   "order": 2
+  },
+  {
+   "id": "unit:k16f-2",
+   "type": "unit",
+   "label": "Beschreibende Angaben",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Beschreibende Angaben“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:k16f-3",
+   "type": "unit",
+   "label": "Gattungsbezeichnung / übliche Bezeichnung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Gattungsbezeichnung / übliche Bezeichnung“? [G]",
+   "order": 4
+  },
+  {
+   "id": "unit:k16f-4",
+   "type": "unit",
+   "label": "Verkehrsdurchsetzung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Verkehrsdurchsetzung“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:k16f-5",
+   "type": "unit",
+   "label": "Bösgläubige Anmeldung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Bösgläubige Anmeldung“? [R]",
+   "order": 6
+  },
+  {
+   "id": "unit:k16f-6",
+   "type": "unit",
+   "label": "Begriff gesucht: Bösgläubige Anmeldung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„Böswillig ist die Anmeldung, wenn sie rechtsmissbräuchlich oder sittenwidrig erfolgt.“ Das ist etwa der Fall, wenn der Anmelder weiß, dass ein anderer das Zeichen für gleiche/ähnliche W/DL benutzt, und besondere Umstände hinzukommen: • Eintragung in Kenntnis …“",
+   "order": 7
+  },
+  {
+   "id": "unit:k16f-7",
+   "type": "unit",
+   "label": "Agentenmarke",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Agentenmarke“? [G]",
+   "order": 8
+  },
+  {
+   "id": "chapter:k16g",
+   "type": "chapter",
+   "label": "NS Definitionen: Relative Schutzhindernisse / Kollision",
+   "order": 7
+  },
+  {
+   "id": "unit:k16g-0",
+   "type": "unit",
+   "label": "Doppelidentität",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Doppelidentität“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:k16g-1",
+   "type": "unit",
+   "label": "Verwechslungsgefahr / Wechselwirkung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Verwechslungsgefahr / Wechselwirkung“? [R]",
+   "order": 2
+  },
+  {
+   "id": "unit:k16g-2",
+   "type": "unit",
+   "label": "Begriff gesucht: Verwechslungsgefahr / Wechselwirkung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„Die Frage, ob Verwechslungsgefahr vorliegt, ist unter Heranziehung aller relevanten Umstände des Einzelfalls umfassend zu beurteilen. Dabei ist von einer Wechselwirkung zwischen der Identität oder der Ähnlichkeit der Waren oder Dienstleistungen, dem Grad der …“",
+   "order": 3
+  },
+  {
+   "id": "unit:k16g-3",
+   "type": "unit",
+   "label": "Gedankliches In-Verbindung-Bringen",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Gedankliches In-Verbindung-Bringen“? [R]",
+   "order": 4
+  },
+  {
+   "id": "unit:k16g-4",
+   "type": "unit",
+   "label": "Begriff gesucht: Gedankliches In-Verbindung-Bringen",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Das gedankliche In-Verbindung-Bringen ist kein eigener Tatbestand, sondern eine Unterform der Verwechslungsgefahr. Eine bloße Assoziation genügt nicht (EuGH C-251/95 – SABEL/Puma). Fallgruppen: • Serienzeichen [R]: Der Verkehr erkennt in einem …“",
+   "order": 5
+  },
+  {
+   "id": "unit:k16g-5",
+   "type": "unit",
+   "label": "Waren-/Dienstleistungsähnlichkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Waren-/Dienstleistungsähnlichkeit“? [R]",
+   "order": 6
+  },
+  {
+   "id": "unit:k16g-6",
+   "type": "unit",
+   "label": "Begriff gesucht: Waren-/Dienstleistungsähnlichkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„Eine Ähnlichkeit ist anzunehmen, wenn die Waren/DL unter Berücksichtigung aller erheblichen Faktoren, die ihr Verhältnis zueinander kennzeichnen, insbesondere ihrer Beschaffenheit, ihrer regelmäßigen betrieblichen Herkunft, ihrer regelmäßigen Vertriebs- oder …“",
+   "order": 7
+  },
+  {
+   "id": "unit:k16g-7",
+   "type": "unit",
+   "label": "Kennzeichnungskraft",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Kennzeichnungskraft“? [R]",
+   "order": 8
+  },
+  {
+   "id": "unit:k16g-8",
+   "type": "unit",
+   "label": "Begriff gesucht: Kennzeichnungskraft",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„Die originäre Kennzeichnungskraft wird bestimmt durch die Eignung der Marke, sich unabhängig von der jeweiligen Benutzungslage als Unterscheidungsmittel für die W/DL eines Unternehmens bei den beteiligten Verkehrskreisen einzuprägen und die W/DL damit von …“",
+   "order": 9
+  },
+  {
+   "id": "unit:k16g-9",
+   "type": "unit",
+   "label": "Maßgeblicher Verkehrskreis / Durchschnittsverbraucher",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Maßgeblicher Verkehrskreis / Durchschnittsverbraucher“? [R]",
+   "order": 10
+  },
+  {
+   "id": "unit:k16g-10",
+   "type": "unit",
+   "label": "Begriff gesucht: Maßgeblicher Verkehrskreis / …",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„normal informierter, angemessen aufmerksamer und verständiger Durchschnittsverbraucher“ (EuGH Matratzen Concord/Hukla; EuGH Windsurfing Chiemsee; lt. Lösung 2022-I). Der Aufmerksamkeitsgrad hängt von der Warenart ab: Massenware → gering; Fachkreise, teure …“",
+   "order": 11
+  },
+  {
+   "id": "unit:k16g-11",
+   "type": "unit",
+   "label": "Zeichenähnlichkeit / Gesamteindruck / Prägung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Zeichenähnlichkeit / Gesamteindruck / Prägung“? [R]",
+   "order": 12
+  },
+  {
+   "id": "unit:k16g-12",
+   "type": "unit",
+   "label": "Begriff gesucht: Zeichenähnlichkeit / Gesamteindruck / …",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „• „Maßgeblich ist der Gesamteindruck der Vergleichsmarken unter Berücksichtigung der unterscheidungskräftigen und dominierenden Elemente.“ Der Verkehr nimmt eine Marke so auf, wie sie ihm entgegentritt, ohne analysierende Betrachtung (EuGH Specsavers; EuGH …“",
+   "order": 13
+  },
+  {
+   "id": "unit:k16g-13",
+   "type": "unit",
+   "label": "Neutralisierung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Neutralisierung“? [R]",
+   "order": 14
+  },
+  {
+   "id": "unit:k16g-14",
+   "type": "unit",
+   "label": "Begriff gesucht: Neutralisierung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Eine klangliche Ähnlichkeit kann durch Abweichungen im Bild nur „neutralisiert“ werden, wenn die Waren regelmäßig nur auf Sicht gekauft werden (BGH GRUR 2011, 824 – Kappa). Bei Getränken oder Kosmetik ist das nicht der Fall, weil mündliche Nachfragen …“",
+   "order": 15
+  },
+  {
+   "id": "unit:k16g-15",
+   "type": "unit",
+   "label": "Komplexe Markenähnlichkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Komplexe Markenähnlichkeit“? [R]",
+   "order": 16
+  },
+  {
+   "id": "unit:k16g-16",
+   "type": "unit",
+   "label": "Begriff gesucht: Komplexe Markenähnlichkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Übereinstimmungen in Klang, Bild und Begriff, die einzeln nicht ausreichen, können zusammen ein sicheres Auseinanderhalten aus der Erinnerung verhindern (BPatGE Calimbo/CALYPSO; Plastipac/PAGELASTIC).“",
+   "order": 17
+  },
+  {
+   "id": "unit:k16g-17",
+   "type": "unit",
+   "label": "Bekannte Marke",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Bekannte Marke“? [R]",
+   "order": 18
+  },
+  {
+   "id": "unit:k16g-18",
+   "type": "unit",
+   "label": "Begriff gesucht: Bekannte Marke",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Die Marke ist einem bedeutenden Teil des Publikums bekannt, das von den durch die Marke erfassten W/DL betroffen ist; zu berücksichtigen sind Marktanteil, Intensität, geografische Ausdehnung und Dauer der Benutzung sowie der Werbeaufwand (EuGH C-375/97 – …“",
+   "order": 19
+  },
+  {
+   "id": "unit:k16g-19",
+   "type": "unit",
+   "label": "Ältere nicht eingetragene Rechte im Widerspruch/Nichtigkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Ältere nicht eingetragene Rechte im Widerspruch/Nichtigkeit“? [G]",
+   "order": 20
+  },
+  {
+   "id": "chapter:k16h",
+   "type": "chapter",
+   "label": "NS Definitionen: Benutzung",
+   "order": 8
+  },
+  {
+   "id": "unit:k16h-0",
+   "type": "unit",
+   "label": "Ernsthafte (rechtserhaltende) Benutzung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Ernsthafte (rechtserhaltende) Benutzung“? [R]",
+   "order": 1
+  },
+  {
+   "id": "unit:k16h-1",
+   "type": "unit",
+   "label": "Begriff gesucht: Ernsthafte (rechtserhaltende) Benutzung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Eine Marke wird ernsthaft benutzt, wenn sie entsprechend ihrer Hauptfunktion, die Ursprungsidentität der W/DL zu garantieren, benutzt wird, um für diese einen Absatzmarkt zu erschließen oder zu sichern. Ausgenommen ist eine bloß symbolische Benutzung, die nur …“",
+   "order": 2
+  },
+  {
+   "id": "unit:k16h-2",
+   "type": "unit",
+   "label": "Benutzung mit Zustimmung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Benutzung mit Zustimmung“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:k16h-3",
+   "type": "unit",
+   "label": "Benutzung in abweichender Form",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Benutzung in abweichender Form“? [G]",
+   "order": 4
+  },
+  {
+   "id": "unit:k16h-4",
+   "type": "unit",
+   "label": "Benutzungsschonfrist",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Benutzungsschonfrist“? [R]",
+   "order": 5
+  },
+  {
+   "id": "unit:k16h-5",
+   "type": "unit",
+   "label": "Begriff gesucht: Benutzungsschonfrist",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Zeitraum von fünf Jahren, in dem eine eingetragene Marke ohne Benutzung voll durchsetzbar ist. Er beginnt mit dem Tag, ab dem kein Widerspruch mehr möglich ist; bei Widerspruch mit der Rechtskraft der Entscheidung bzw. der Rücknahme (§ 26 Abs. 5). UM …“",
+   "order": 6
+  },
+  {
+   "id": "unit:k16h-6",
+   "type": "unit",
+   "label": "Teilbenutzung / „erweiterte Minimallösung“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Teilbenutzung / „erweiterte Minimallösung““? [R]",
+   "order": 7
+  },
+  {
+   "id": "unit:k16h-7",
+   "type": "unit",
+   "label": "Begriff gesucht: Teilbenutzung / „erweiterte …",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Wird die Marke nur für eine Spezialware unter einem weiten Oberbegriff benutzt, gilt sie nur für die Ware als benutzt, die der benutzten Ware entspricht, einschließlich gleichartiger Waren mit gleichem Verwendungszweck. Fundstelle prüfen (2018-III, 2021-I …“",
+   "order": 8
+  },
+  {
+   "id": "chapter:k16i",
+   "type": "chapter",
+   "label": "NS Definitionen: Verletzung (ergänzend, 4 Klausuren)",
+   "order": 9
+  },
+  {
+   "id": "unit:k16i-0",
+   "type": "unit",
+   "label": "Benutzung im geschäftlichen Verkehr",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Benutzung im geschäftlichen Verkehr“? [R]",
+   "order": 1
+  },
+  {
+   "id": "unit:k16i-1",
+   "type": "unit",
+   "label": "Begriff gesucht: Benutzung im geschäftlichen Verkehr",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Benutzung im Zusammenhang mit einer auf einen wirtschaftlichen Vorteil gerichteten kommerziellen Tätigkeit und nicht im privaten Bereich (EuGH C-206/01 – Arsenal).“",
+   "order": 2
+  },
+  {
+   "id": "unit:k16i-2",
+   "type": "unit",
+   "label": "Markenmäßige Benutzung / Beeinträchtigung der Herkunftsfunktion",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Markenmäßige Benutzung / Beeinträchtigung der Herkunftsfunktion“? [R]",
+   "order": 3
+  },
+  {
+   "id": "unit:k16i-3",
+   "type": "unit",
+   "label": "Begriff gesucht: Markenmäßige Benutzung / …",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Das Zeichen wird vom Verkehr als Hinweis auf die betriebliche Herkunft verstanden. Auch eine Modellbezeichnung neben einer Herstellerangabe kann markenmäßig sein (2022-II). Fundstelle prüfen.“",
+   "order": 4
+  },
+  {
+   "id": "unit:k16i-4",
+   "type": "unit",
+   "label": "Schranke beschreibende Benutzung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Schranke beschreibende Benutzung“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:k16i-5",
+   "type": "unit",
+   "label": "Unberechtigte Schutzrechtsverwarnung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Unberechtigte Schutzrechtsverwarnung“? [R]",
+   "order": 6
+  },
+  {
+   "id": "unit:k16i-6",
+   "type": "unit",
+   "label": "Begriff gesucht: Unberechtigte Schutzrechtsverwarnung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Eine unberechtigte Verwarnung aus einem Kennzeichenrecht kann ein rechtswidriger und schuldhafter Eingriff in den eingerichteten und ausgeübten Gewerbebetrieb sein (§ 823 Abs. 1 BGB) und zu Schadensersatz verpflichten (BGH, Beschl. v. 15.07.2005 – GSZ 1/04) …“",
+   "order": 7
+  },
+  {
+   "id": "chapter:k16j",
+   "type": "chapter",
+   "label": "NS Definitionen: Verfahrensbegriffe (Beschwerde/Fristen)",
+   "order": 10
+  },
+  {
+   "id": "unit:k16j-0",
+   "type": "unit",
+   "label": "Zustellung durch Einschreiben",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Zustellung durch Einschreiben“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:k16j-1",
+   "type": "unit",
+   "label": "Öffentliche Zustellung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Öffentliche Zustellung“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:k16j-2",
+   "type": "unit",
+   "label": "Fristberechnung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Fristberechnung“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:k16j-3",
+   "type": "unit",
+   "label": "Wiedereinsetzung „ohne Verschulden“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Wiedereinsetzung „ohne Verschulden““? [R]",
+   "order": 4
+  },
+  {
+   "id": "unit:k16j-4",
+   "type": "unit",
+   "label": "Begriff gesucht: Wiedereinsetzung „ohne Verschulden“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Kein Verschulden, wenn die im Verkehr erforderliche und dem Beteiligten nach den Umständen zumutbare Sorgfalt beachtet wurde. Das Verschulden des Bevollmächtigten wird zugerechnet; Fehler sorgfältig ausgewählter, angeleiteter und überwachter Büroangestellter …“",
+   "order": 5
+  },
+  {
+   "id": "unit:k16j-5",
+   "type": "unit",
+   "label": "Beschwer",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Beschwer“? [R]",
+   "order": 6
+  },
+  {
+   "id": "unit:k16j-6",
+   "type": "unit",
+   "label": "Begriff gesucht: Beschwer",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Formelle Beschwer: Die Entscheidung bleibt hinter dem Antrag des Beteiligten zurück. Sie ist Voraussetzung für die Beschwerde (§ 66 Abs. 1). Fundstelle prüfen.“",
+   "order": 7
+  },
+  {
+   "id": "unit:k16j-7",
+   "type": "unit",
+   "label": "Unselbständige Anschlussbeschwerde",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Unselbständige Anschlussbeschwerde“? [R]",
+   "order": 8
+  },
+  {
+   "id": "unit:k16j-8",
+   "type": "unit",
+   "label": "Begriff gesucht: Unselbständige Anschlussbeschwerde",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Anschluss des Beschwerdegegners an die Beschwerde des Gegners, auch nach Ablauf der eigenen Beschwerdefrist. Sie verliert ihre Wirkung, wenn die Hauptbeschwerde zurückgenommen oder als unzulässig verworfen wird (2019-I, 2022-I).“",
+   "order": 9
+  },
+  {
+   "id": "unit:k16j-9",
+   "type": "unit",
+   "label": "Wesentlicher Verfahrensmangel",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Wesentlicher Verfahrensmangel“? [R]",
+   "order": 10
+  },
+  {
+   "id": "unit:k16j-10",
+   "type": "unit",
+   "label": "Begriff gesucht: Wesentlicher Verfahrensmangel",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Liegt vor, wenn das Verfahren „nicht mehr als ordnungsgemäße Grundlage für die darauf beruhende Entscheidung des DPMA anzusehen ist“ (BGH GRUR 1962, 86 – Fischereifahrzeug). Beispiel: eine rechtzeitig eingegangene verfahrensbestimmende Erklärung wurde nicht …“",
+   "order": 11
+  },
+  {
+   "id": "unit:k16j-11",
+   "type": "unit",
+   "label": "Kostenauferlegung aus Billigkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Kostenauferlegung aus Billigkeit“? [R]",
+   "order": 12
+  },
+  {
+   "id": "unit:k16j-12",
+   "type": "unit",
+   "label": "Begriff gesucht: Kostenauferlegung aus Billigkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Es bedarf „stets besonderer Umstände“, insbesondere eines Verhaltens, das mit der prozessualen Sorgfalt nicht zu vereinbaren ist. Beispiel: Interessen werden in einer nach anerkannten Beurteilungsgesichtspunkten aussichtslosen Situation durchgesetzt, etwa ein …“",
+   "order": 13
+  },
+  {
    "id": "course:p00",
    "type": "course",
    "label": "Technische Schutzrechte",
    "untertitel": "Patent und Gebrauchsmuster von der Erfindung bis zur Durchsetzung",
    "beschreibung": "Der Grundkurs zum Patentrecht: Was ist patentfähig, wie entsteht das Patent, was schützt es, wie wird es verletzt, angegriffen und durchgesetzt – dazu das Gebrauchsmuster als schnelles Parallelrecht und der Weg über EPÜ, Einheitspatent und PCT.",
    "gebiet": "patent",
-   "order": 16
+   "order": 17
   },
   {
    "id": "chapter:p00a",
@@ -107928,7 +108843,7 @@
    "untertitel": "So prüft das Amt die Patentanmeldung: von der Offensichtlichkeitsprüfung bis zur Abhilfe",
    "beschreibung": "Die Richtlinien für die Prüfung von Patentanmeldungen (Ausgabe vom 2. März 2026) Abschnitt für Abschnitt: Offensichtlichkeitsprüfung, Prüfungsantrag, Auslegung und Patentfähigkeit, Änderungen, Einheitlichkeit und Teilung, Bescheide, Fristen und Anhörung, Beschluss und Abhilfe, Hinterlegung biologischen Materials, programmbezogene und KI-bezogene Erfindungen.",
    "gebiet": "patent",
-   "order": 17
+   "order": 18
   },
   {
    "id": "chapter:p02a",
@@ -108645,7 +109560,7 @@
    "untertitel": "Patentanwaltsprüfung: Anmeldung, Einspruch, Nichtigkeit, Beschwerde",
    "beschreibung": "Die Rechtsfragen der TS-Klausuren 2018 bis 2025 als Kurzfälle: Anmeldetag und Gebühren, Priorität, Teilung und Abzweigung, Neuheit und Vorbenutzung, Einspruch mit Zulässigkeit und Widerrufsgründen, Nichtigkeitsklage, Beschwerde und rechtliches Gehör, Verletzung und widerrechtliche Entnahme.",
    "gebiet": "patent",
-   "order": 18
+   "order": 19
   },
   {
    "id": "chapter:p01a",
@@ -109257,7 +110172,7 @@
    "untertitel": "DesignG, DesignV, Unionsgeschmacksmuster und Designrichtlinien",
    "beschreibung": "Vom Entwurf zum eingetragenen Design und zurück zur Nichtigkeit: Neuheit und Eigenart im Einzelvergleich, informierter Benutzer, technische Bedingtheit und Sichtbarkeit, Anmeldung mit Wiedergabe und Aufschiebung, Nichtigkeitsverfahren beim DPMA, Schutzumfang nach dem Gesamteindruck, Reparaturklausel, Ansprüche nach der Durchsetzungsrichtlinie und das Unionsgeschmacksmuster – mit den Leitentscheidungen von BGH, BPatG, EuGH und EuG.",
    "gebiet": "designg",
-   "order": 19
+   "order": 20
   },
   {
    "id": "chapter:d01a",
@@ -109794,7 +110709,7 @@
    "untertitel": "§§ 1 bis 47 DesignG: jede Vorschrift mit den Fällen von BGH, BPatG und EuGH",
    "beschreibung": "Ein Kapitel je Vorschrift, in der Reihenfolge des Gesetzes: Begriffe und Bauelemente (§§ 1, 4 DesignG), Neuheit und Eigenart (§§ 2, 5, 6 DesignG), Ausschlüsse (§ 3 DesignG), Recht auf das Design (§§ 7 bis 10 DesignG), Nichtigkeit und Nichtigkeitsverfahren (§§ 33, 34, 34a DesignG), Schutzgegenstand und Schutzumfang (§§ 37, 38 DesignG), Schranken und Reparaturklausel (§§ 40, 40a DesignG), die Anspruchsgrundlage der Verletzungsklage (§ 42 DesignG) und die Folgeansprüche (§§ 43 bis 47 DesignG), dazu das Unionsgeschmacksmuster (Art. 11, 19, 89 GGV). Jeder Fall ist ein kurzer Sachverhalt nach einer Entscheidung von BGH, BPatG oder EuGH mit mehreren Fragen, Prüfungspunkt für Prüfungspunkt.",
    "gebiet": "designg",
-   "order": 20
+   "order": 21
   },
   {
    "id": "chapter:d02n1",
@@ -111216,7 +112131,7 @@
    "untertitel": "RP1: Schutz, Verletzung, Nichtigkeit, Zuständigkeit, Eilrechtsschutz, Lizenz, Anmeldung",
    "beschreibung": "Anspruchsgrundlage für Anspruchsgrundlage durch die Klausur Rechtspraxis 1: je Kapitel das Prüfungsschema mit Normenkette und Fristen (Frist · Berechnung · Verschiebung), die Definitionen, Drill-Fragen zu Normen und Begriffen und ein Klausurfall nach einer echten RP1-Klausur (II/2018 bis III/2023). Deutsches Design und Unionsgeschmacksmuster nebeneinander, GGV in der Fassung vom 1.7.2026.",
    "gebiet": "designg",
-   "order": 21
+   "order": 22
   },
   {
    "id": "chapter:d030",
@@ -112239,13 +113154,1135 @@
    "order": 12
   },
   {
+   "id": "course:d04",
+   "type": "course",
+   "label": "RP1 auswendig: Schemata und Definitionen",
+   "untertitel": "Rechtsbeständigkeit, Verletzung, Schutzerlangung – und alle Definitionen mit [R]/[G]",
+   "beschreibung": "Die drei Prüfungsschemata der RP1-Klausuren 2018 bis 2025 (Designrecht) Punkt für Punkt mit den typischen Fallen und den Mini-Schemata, dazu jede Definition als Abfrage. Definitionen aus der Rechtsprechung [R] kommen zusätzlich als Umkehrfrage. Stand der Vorlage: 17.12.2026.; 4 Schemata, 44 Definitionen, davon 15 aus der Rechtsprechung [R].",
+   "gebiet": "designg",
+   "order": 23
+  },
+  {
+   "id": "chapter:d04a",
+   "type": "chapter",
+   "label": "RP1: Überblick und Merkhilfen",
+   "order": 1
+  },
+  {
+   "id": "unit:d04a-0",
+   "type": "unit",
+   "label": "Material und Befund",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:d04a-1",
+   "type": "unit",
+   "label": "Rechtsgebiete von RP1",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:d04a-2",
+   "type": "unit",
+   "label": "Häufigkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:d04a-3",
+   "type": "unit",
+   "label": "Hinweise zur Zählung (für den Prüfling)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "chapter:d04b",
+   "type": "chapter",
+   "label": "RP1 Schema 1: Rechtsbeständigkeit eines Designs / Erfolgsaussichten eines Nichtigkeitsangriffs",
+   "order": 2
+  },
+  {
+   "id": "unit:d04b-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:d04b-1",
+   "type": "unit",
+   "label": "A. Verfahrensfragen (nur wenn gefragt)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:d04b-2",
+   "type": "unit",
+   "label": "I. Designfähigkeit: liegt überhaupt ein „Design“ vor?",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:d04b-3",
+   "type": "unit",
+   "label": "II. Neuheit und Eigenart",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:d04b-4",
+   "type": "unit",
+   "label": "III. Schutzausschlüsse",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:d04b-5",
+   "type": "unit",
+   "label": "IV. Nichtberechtigung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:d04b-6",
+   "type": "unit",
+   "label": "V. Ältere Rechte",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:d04b-7",
+   "type": "unit",
+   "label": "C. Ergebnis / Empfehlung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:d04b-8",
+   "type": "unit",
+   "label": "Typische Fallen mit Klausurbezug (Schema 1)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 9
+  },
+  {
+   "id": "unit:d04b-9",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 1 (Rechtsbeständigkeit eines Designs / Erfolgsaussichten eines Nichtigkeitsangriffs): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 10
+  },
+  {
+   "id": "unit:d04b-10",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „A. Verfahrensfragen“?",
+   "order": 11
+  },
+  {
+   "id": "unit:d04b-11",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „I. Designfähigkeit: liegt überhaupt ein „Design“ vor?“?",
+   "order": 12
+  },
+  {
+   "id": "unit:d04b-12",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „II. Neuheit und Eigenart“?",
+   "order": 13
+  },
+  {
+   "id": "unit:d04b-13",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „III. Schutzausschlüsse“?",
+   "order": 14
+  },
+  {
+   "id": "unit:d04b-14",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „IV. Nichtberechtigung“?",
+   "order": 15
+  },
+  {
+   "id": "unit:d04b-15",
+   "type": "unit",
+   "label": "Nach Punkt 6",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „V. Ältere Rechte“?",
+   "order": 16
+  },
+  {
+   "id": "chapter:d04c",
+   "type": "chapter",
+   "label": "RP1 Schema 2: Verletzung eines Designs / Ansprüche des Rechtsinhabers",
+   "order": 3
+  },
+  {
+   "id": "unit:d04c-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:d04c-1",
+   "type": "unit",
+   "label": "A. Zulässigkeit / Zuständigkeit (Kurzprüfung, falls gefragt)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:d04c-2",
+   "type": "unit",
+   "label": "B. Anspruchsgrundlagen",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:d04c-3",
+   "type": "unit",
+   "label": "I. Schutzrecht",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:d04c-4",
+   "type": "unit",
+   "label": "II. Aktivlegitimation",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:d04c-5",
+   "type": "unit",
+   "label": "III. Schutzgegenstand und Schutzumfang",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:d04c-6",
+   "type": "unit",
+   "label": "IV. Verletzungsform: kein anderer Gesamteindruck",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:d04c-7",
+   "type": "unit",
+   "label": "V. Benutzungshandlung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:d04c-8",
+   "type": "unit",
+   "label": "VI. Keine Schranken / Einwendungen",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 9
+  },
+  {
+   "id": "unit:d04c-9",
+   "type": "unit",
+   "label": "VII. Wiederholungsgefahr / Erstbegehungsgefahr",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 10
+  },
+  {
+   "id": "unit:d04c-10",
+   "type": "unit",
+   "label": "D. Folgeansprüche",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 11
+  },
+  {
+   "id": "unit:d04c-11",
+   "type": "unit",
+   "label": "E. Prozessuale Folgefragen",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 12
+  },
+  {
+   "id": "unit:d04c-12",
+   "type": "unit",
+   "label": "Typische Fallen mit Klausurbezug (Schema 2)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 13
+  },
+  {
+   "id": "unit:d04c-13",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 2 (Verletzung eines Designs / Ansprüche des Rechtsinhabers): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 14
+  },
+  {
+   "id": "unit:d04c-14",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „A. Zulässigkeit / Zuständigkeit“?",
+   "order": 15
+  },
+  {
+   "id": "unit:d04c-15",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „B. Anspruchsgrundlagen“?",
+   "order": 16
+  },
+  {
+   "id": "unit:d04c-16",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „I. Schutzrecht“?",
+   "order": 17
+  },
+  {
+   "id": "unit:d04c-17",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „II. Aktivlegitimation“?",
+   "order": 18
+  },
+  {
+   "id": "unit:d04c-18",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „III. Schutzgegenstand und Schutzumfang“?",
+   "order": 19
+  },
+  {
+   "id": "unit:d04c-19",
+   "type": "unit",
+   "label": "Nach Punkt 6",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „IV. Verletzungsform: kein anderer Gesamteindruck“?",
+   "order": 20
+  },
+  {
+   "id": "unit:d04c-20",
+   "type": "unit",
+   "label": "Nach Punkt 7",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „V. Benutzungshandlung“?",
+   "order": 21
+  },
+  {
+   "id": "unit:d04c-21",
+   "type": "unit",
+   "label": "Nach Punkt 8",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „VI. Keine Schranken / Einwendungen“?",
+   "order": 22
+  },
+  {
+   "id": "unit:d04c-22",
+   "type": "unit",
+   "label": "Nach Punkt 9",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „VII. Wiederholungsgefahr / Erstbegehungsgefahr“?",
+   "order": 23
+  },
+  {
+   "id": "unit:d04c-23",
+   "type": "unit",
+   "label": "Nach Punkt 10",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „D. Folgeansprüche“?",
+   "order": 24
+  },
+  {
+   "id": "chapter:d04d",
+   "type": "chapter",
+   "label": "RP1 Schema 3: Erlangung von Designschutz / Analyse der Schutzrechtslage (Beratung „was können wir noch schützen?“)",
+   "order": 4
+  },
+  {
+   "id": "unit:d04d-0",
+   "type": "unit",
+   "label": "A. Welche Schutzrechte kommen in Betracht? (Überblick für den Mandanten)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:d04d-1",
+   "type": "unit",
+   "label": "B. Anmeldung: formelle Voraussetzungen und Anmeldetag",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:d04d-2",
+   "type": "unit",
+   "label": "C. Zeitrang verbessern bzw. sichern",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:d04d-3",
+   "type": "unit",
+   "label": "D. Schutzfähigkeit der Anmeldung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:d04d-4",
+   "type": "unit",
+   "label": "E. Inhaberschaft klären",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:d04d-5",
+   "type": "unit",
+   "label": "F. Aufrechterhaltung / Verwaltung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:d04d-6",
+   "type": "unit",
+   "label": "G. Empfehlung / Strategie",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:d04d-7",
+   "type": "unit",
+   "label": "Typische Fallen mit Klausurbezug (Schema 3)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:d04d-8",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 3 (Erlangung von Designschutz / Analyse der Schutzrechtslage (Beratung „was können wir noch schützen?“)): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 9
+  },
+  {
+   "id": "unit:d04d-9",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „A. Welche Schutzrechte kommen in Betracht?“?",
+   "order": 10
+  },
+  {
+   "id": "unit:d04d-10",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „B. Anmeldung: formelle Voraussetzungen und Anmeldetag“?",
+   "order": 11
+  },
+  {
+   "id": "unit:d04d-11",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „C. Zeitrang verbessern bzw. sichern“?",
+   "order": 12
+  },
+  {
+   "id": "unit:d04d-12",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „D. Schutzfähigkeit der Anmeldung“?",
+   "order": 13
+  },
+  {
+   "id": "unit:d04d-13",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „E. Inhaberschaft klären“?",
+   "order": 14
+  },
+  {
+   "id": "unit:d04d-14",
+   "type": "unit",
+   "label": "Nach Punkt 6",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „F. Aufrechterhaltung / Verwaltung“?",
+   "order": 15
+  },
+  {
+   "id": "chapter:d04e",
+   "type": "chapter",
+   "label": "RP1 Kurz: Kurz: weitere wiederkehrende Mini-Schemata (nicht Top 3, aber prüfungsrelevant)",
+   "order": 5
+  },
+  {
+   "id": "unit:d04e-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "chapter:d04f",
+   "type": "chapter",
+   "label": "RP1 Definitionen: Grundbegriffe des Designrechts",
+   "order": 6
+  },
+  {
+   "id": "unit:d04f-0",
+   "type": "unit",
+   "label": "Design (DE)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Design (DE)“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:d04f-1",
+   "type": "unit",
+   "label": "Geschmacksmuster (EU)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Geschmacksmuster (EU)“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:d04f-2",
+   "type": "unit",
+   "label": "Erzeugnis",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Erzeugnis“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:d04f-3",
+   "type": "unit",
+   "label": "Komplexes Erzeugnis",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Komplexes Erzeugnis“? [G]",
+   "order": 4
+  },
+  {
+   "id": "unit:d04f-4",
+   "type": "unit",
+   "label": "Bestimmungsgemäße Verwendung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Bestimmungsgemäße Verwendung“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:d04f-5",
+   "type": "unit",
+   "label": "Rechtsinhaber",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Rechtsinhaber“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:d04f-6",
+   "type": "unit",
+   "label": "Neuheit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Neuheit“? [G]",
+   "order": 7
+  },
+  {
+   "id": "unit:d04f-7",
+   "type": "unit",
+   "label": "Eigenart",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Eigenart“? [G]",
+   "order": 8
+  },
+  {
+   "id": "unit:d04f-8",
+   "type": "unit",
+   "label": "Offenbarung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Offenbarung“? [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:d04f-9",
+   "type": "unit",
+   "label": "„Betreffender Sektor“ (Fachkreise)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „„Betreffender Sektor“ (Fachkreise)“? [R]",
+   "order": 10
+  },
+  {
+   "id": "unit:d04f-10",
+   "type": "unit",
+   "label": "Begriff gesucht: „Betreffender Sektor“ (Fachkreise)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „nicht auf den Sektor des Erzeugnisses beschränkt, in das das angegriffene Design aufgenommen werden soll“",
+   "order": 11
+  },
+  {
+   "id": "unit:d04f-11",
+   "type": "unit",
+   "label": "Neuheitsschonfrist",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Neuheitsschonfrist“? [G]",
+   "order": 12
+  },
+  {
+   "id": "unit:d04f-12",
+   "type": "unit",
+   "label": "Informierter Benutzer",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Informierter Benutzer“? [R]",
+   "order": 13
+  },
+  {
+   "id": "unit:d04f-13",
+   "type": "unit",
+   "label": "Begriff gesucht: Informierter Benutzer",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„kennt verschiedene Geschmacksmuster, die es in dem betreffenden Wirtschaftsbereich gibt, verfügt über gewisse Kenntnisse über die Elemente, die die Geschmacksmuster regelmäßig aufweisen, und benutzt die Produkte mit vergleichsweise großer Aufmerksamkeit. …“",
+   "order": 14
+  },
+  {
+   "id": "unit:d04f-14",
+   "type": "unit",
+   "label": "Gesamteindruck / „déjà-vu“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Gesamteindruck / „déjà-vu““? [R]",
+   "order": 15
+  },
+  {
+   "id": "unit:d04f-15",
+   "type": "unit",
+   "label": "Begriff gesucht: Gesamteindruck / „déjà-vu“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Die Eigenart ergibt sich aus einem Gesamteindruck der Unähnlichkeit bzw. dem Fehlen eines „déjà-vu“ aus Sicht des informierten Benutzers im Vergleich zum Formenschatz. Unterschiede, die nicht markant genug sind, bleiben außer Betracht. Verglichen wird mit …“",
+   "order": 16
+  },
+  {
+   "id": "unit:d04f-16",
+   "type": "unit",
+   "label": "Grad der Gestaltungsfreiheit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Grad der Gestaltungsfreiheit“? [R]",
+   "order": 17
+  },
+  {
+   "id": "unit:d04f-17",
+   "type": "unit",
+   "label": "Begriff gesucht: Grad der Gestaltungsfreiheit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Spielraum des Entwerfers, begrenzt v. a. durch Vorgaben aus technischer Funktion, Normen und gesetzlichen Vorschriften; nicht durch Trends oder Sättigung des Marktes. Eine Sättigung kann den Benutzer aber für Unterschiede sensibilisieren.“",
+   "order": 18
+  },
+  {
+   "id": "unit:d04f-18",
+   "type": "unit",
+   "label": "Wechselwirkung / Musterdichte",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Wechselwirkung / Musterdichte“? [R]",
+   "order": 19
+  },
+  {
+   "id": "unit:d04f-19",
+   "type": "unit",
+   "label": "Begriff gesucht: Wechselwirkung / Musterdichte",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„Eine hohe Musterdichte und damit ein kleiner Gestaltungsspielraum des Entwerfers führen zu einem engen Schutzumfang …, dass bereits geringe Gestaltungsunterschiede … einen anderen Gesamteindruck hervorrufen können. Dagegen führen eine geringe Musterdichte …“",
+   "order": 20
+  },
+  {
+   "id": "unit:d04f-20",
+   "type": "unit",
+   "label": "Schutzumfang (Bemessung)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Schutzumfang (Bemessung)“? [R]",
+   "order": 21
+  },
+  {
+   "id": "unit:d04f-21",
+   "type": "unit",
+   "label": "Begriff gesucht: Schutzumfang (Bemessung)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „bestimmt durch Musterdichte einerseits und Ausnutzung des Gestaltungsspielraums bzw. Abstand zum vorbekannten Formenschatz andererseits“",
+   "order": 22
+  },
+  {
+   "id": "unit:d04f-22",
+   "type": "unit",
+   "label": "Schutzumfang (Gesetz)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Schutzumfang (Gesetz)“? [G]",
+   "order": 23
+  },
+  {
+   "id": "unit:d04f-23",
+   "type": "unit",
+   "label": "Vorbekannter Formenschatz",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Vorbekannter Formenschatz“? [R]",
+   "order": 24
+  },
+  {
+   "id": "unit:d04f-24",
+   "type": "unit",
+   "label": "Begriff gesucht: Vorbekannter Formenschatz",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Gesamtheit der vor dem Anmelde- bzw. Prioritätstag offenbarten (§ 5 DesignG / Art. 7 GGV) Designs“",
+   "order": 25
+  },
+  {
+   "id": "unit:d04f-25",
+   "type": "unit",
+   "label": "Schutzgegenstand",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Schutzgegenstand“? [G]",
+   "order": 26
+  },
+  {
+   "id": "unit:d04f-26",
+   "type": "unit",
+   "label": "Einheitlicher Schutzgegenstand",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Einheitlicher Schutzgegenstand“? [R]",
+   "order": 27
+  },
+  {
+   "id": "unit:d04f-27",
+   "type": "unit",
+   "label": "Begriff gesucht: Einheitlicher Schutzgegenstand",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Eine Einzelanmeldung muss die Erscheinungsform eines Erzeugnisses zeigen. Zeigen die Darstellungen verschiedene Ausführungsformen mit unterschiedlichen Merkmalen, ist das Design nichtig; eine „Schnittmenge“ ist unzulässig.“",
+   "order": 28
+  },
+  {
+   "id": "unit:d04f-28",
+   "type": "unit",
+   "label": "Ausschließlich technisch bedingt",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Ausschließlich technisch bedingt“? [R]",
+   "order": 29
+  },
+  {
+   "id": "unit:d04f-29",
+   "type": "unit",
+   "label": "Begriff gesucht: Ausschließlich technisch bedingt",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Ein Merkmal ist ausgeschlossen, wenn die technische Funktion der einzige Faktor war, der es bestimmt hat. Dass alternative Gestaltungen existieren, ist nicht allein entscheidend. Maßgeblich sind objektive Umstände.“",
+   "order": 30
+  },
+  {
+   "id": "unit:d04f-30",
+   "type": "unit",
+   "label": "Must-fit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Must-fit“? [G]",
+   "order": 31
+  },
+  {
+   "id": "unit:d04f-31",
+   "type": "unit",
+   "label": "Sichtbarkeit von Bauelementen",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Sichtbarkeit von Bauelementen“? [G]",
+   "order": 32
+  },
+  {
+   "id": "unit:d04f-32",
+   "type": "unit",
+   "label": "Reparaturklausel",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Reparaturklausel“? [G]",
+   "order": 33
+  },
+  {
+   "id": "unit:d04f-33",
+   "type": "unit",
+   "label": "Nicht eingetragenes GGM",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Nicht eingetragenes GGM“? [G]",
+   "order": 34
+  },
+  {
+   "id": "unit:d04f-34",
+   "type": "unit",
+   "label": "Nachahmung (beim nicht eingetragenen GGM)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Nachahmung (beim nicht eingetragenen GGM)“? [G]",
+   "order": 35
+  },
+  {
+   "id": "unit:d04f-35",
+   "type": "unit",
+   "label": "Benutzung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Benutzung“? [G]",
+   "order": 36
+  },
+  {
+   "id": "unit:d04f-36",
+   "type": "unit",
+   "label": "Erschöpfung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Erschöpfung“? [G]",
+   "order": 37
+  },
+  {
+   "id": "unit:d04f-37",
+   "type": "unit",
+   "label": "Vorbenutzungsrecht",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vorbenutzungsrecht“? [G]",
+   "order": 38
+  },
+  {
+   "id": "unit:d04f-38",
+   "type": "unit",
+   "label": "Vermutung der Rechtsgültigkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vermutung der Rechtsgültigkeit“? [G]",
+   "order": 39
+  },
+  {
+   "id": "unit:d04f-39",
+   "type": "unit",
+   "label": "Recht auf das Design / Arbeitnehmerdesign",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Recht auf das Design / Arbeitnehmerdesign“? [G]",
+   "order": 40
+  },
+  {
+   "id": "unit:d04f-40",
+   "type": "unit",
+   "label": "Formelle Berechtigung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Formelle Berechtigung“? [G]",
+   "order": 41
+  },
+  {
+   "id": "unit:d04f-41",
+   "type": "unit",
+   "label": "Sammelanmeldung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Sammelanmeldung“? [G]",
+   "order": 42
+  },
+  {
+   "id": "unit:d04f-42",
+   "type": "unit",
+   "label": "Anmeldetag",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Anmeldetag“? [G]",
+   "order": 43
+  },
+  {
+   "id": "chapter:d04g",
+   "type": "chapter",
+   "label": "RP1 Definitionen: Allgemeine Begriffe (Anspruchs- und Verfahrensrecht)",
+   "order": 7
+  },
+  {
+   "id": "unit:d04g-0",
+   "type": "unit",
+   "label": "Wiederholungsgefahr",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Wiederholungsgefahr“? [R]",
+   "order": 1
+  },
+  {
+   "id": "unit:d04g-1",
+   "type": "unit",
+   "label": "Begriff gesucht: Wiederholungsgefahr",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „die ernsthafte, auf Tatsachen gegründete Gefahr einer erneuten gleichartigen Verletzung; wird durch eine begangene Verletzung vermutet und grds. nur durch eine strafbewehrte Unterlassungserklärung ausgeräumt“",
+   "order": 2
+  },
+  {
+   "id": "unit:d04g-2",
+   "type": "unit",
+   "label": "Erstbegehungsgefahr",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Erstbegehungsgefahr“? [R]",
+   "order": 3
+  },
+  {
+   "id": "unit:d04g-3",
+   "type": "unit",
+   "label": "Begriff gesucht: Erstbegehungsgefahr",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „ernsthafte und greifbare tatsächliche Anhaltspunkte dafür, dass eine Verletzung in naher Zukunft bevorsteht (z. B. Ankündigung „in Kürze“ auf der Homepage, 2021-III); entfällt bereits durch einen ernsthaften Gegenakt, eine Unterlassungserklärung ist nicht …“",
+   "order": 4
+  },
+  {
+   "id": "unit:d04g-4",
+   "type": "unit",
+   "label": "Fahrlässigkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Fahrlässigkeit“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:d04g-5",
+   "type": "unit",
+   "label": "Vorsatz",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Vorsatz“? [R]",
+   "order": 6
+  },
+  {
+   "id": "unit:d04g-6",
+   "type": "unit",
+   "label": "Begriff gesucht: Vorsatz",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Wissen und Wollen der Tatbestandsverwirklichung“",
+   "order": 7
+  },
+  {
+   "id": "unit:d04g-7",
+   "type": "unit",
+   "label": "Lizenzanalogie / Verletzergewinn",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Lizenzanalogie / Verletzergewinn“? [G]",
+   "order": 8
+  },
+  {
+   "id": "unit:d04g-8",
+   "type": "unit",
+   "label": "Abmahnung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Abmahnung“? [R]",
+   "order": 9
+  },
+  {
+   "id": "unit:d04g-9",
+   "type": "unit",
+   "label": "Begriff gesucht: Abmahnung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Aufforderung des Verletzten an den Verletzer, ein bestimmtes Verhalten zu unterlassen und eine strafbewehrte Unterlassungserklärung abzugeben, unter Androhung gerichtlicher Schritte“",
+   "order": 10
+  },
+  {
+   "id": "unit:d04g-10",
+   "type": "unit",
+   "label": "Berechtigungsanfrage",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Berechtigungsanfrage“? [R]",
+   "order": 11
+  },
+  {
+   "id": "unit:d04g-11",
+   "type": "unit",
+   "label": "Begriff gesucht: Berechtigungsanfrage",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Anfrage, aufgrund welcher Rechte der andere zu einer Handlung berechtigt sei, ohne Unterlassungsforderung; daher kein Risiko einer unberechtigten Schutzrechtsverwarnung“",
+   "order": 12
+  },
+  {
+   "id": "unit:d04g-12",
+   "type": "unit",
+   "label": "Dringlichkeit (Verfügungsgrund)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Dringlichkeit (Verfügungsgrund)“? [R]",
+   "order": 13
+  },
+  {
+   "id": "unit:d04g-13",
+   "type": "unit",
+   "label": "Begriff gesucht: Dringlichkeit (Verfügungsgrund)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Der Antragsteller darf mit der Rechtsverfolgung nicht zu lange zugewartet haben, nachdem er Kenntnis von Verletzung und Verletzer hatte. Die Frist ist OLG-abhängig (ca. 1 Monat bis ca. 2 Monate). Für Designs gibt es keine Dringlichkeitsvermutung nach § 12 DesignG …“",
+   "order": 14
+  },
+  {
+   "id": "unit:d04g-14",
+   "type": "unit",
+   "label": "Sofortiges Anerkenntnis",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Sofortiges Anerkenntnis“? [G]",
+   "order": 15
+  },
+  {
+   "id": "unit:d04g-15",
+   "type": "unit",
+   "label": "Unverzüglich",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Unverzüglich“? [G]",
+   "order": 16
+  },
+  {
    "id": "course:e01",
    "type": "course",
    "label": "EPÜ nach Vorschriften (EQE Paper D)",
    "untertitel": "Die Vorschriften, nach denen Paper D am häufigsten fragt: von Art. 14 EPÜ bis Art. 153 EPÜ, mit Rechtsprechung, Richtlinien und Amtsblatt",
    "beschreibung": "Ein Kapitel je Vorschrift, sortiert nach dem EPÜ und ausgewählt nach der Häufigkeit in den Rechtsfragen der EQE (Paper D 2015 bis 2025): Sprachen, Recht auf das Patent, Teilanmeldung, Anmeldetag, Jahresgebühren, Priorität, Neuheit, Prüfung und Erteilung, Einspruch, Beschränkung, Beschwerde, Fristen, Weiterbehandlung, Wiedereinsetzung, Änderungen, Vertretung, Euro-PCT und die internationale Phase. Jeder Fall ist ein kurzer Sachverhalt mit mehreren Fragen; Lernkarten zeigen zu jedem Artikel und jeder Regel die Entscheidungen der Beschwerdekammern, die Abschnitte der Richtlinien und die Mitteilungen im Amtsblatt.",
    "gebiet": "patent",
-   "order": 22
+   "order": 24
   },
   {
    "id": "chapter:e01n14",
@@ -115563,7 +117600,7 @@
    "untertitel": "Von § 1 PatG bis § 141 PatG: jede Vorschrift mit den Fällen, in denen BGH und BPatG sie ausgelegt haben",
    "beschreibung": "Ein Kapitel je Vorschrift, sortiert nach dem Gesetz: Patentfähigkeit (§§ 1 bis 4 PatG), Anmeldung und Widerruf, Einspruch, Beschwerde, Nichtigkeit, Wiedereinsetzung, Schutzbereich und Benutzung (§§ 9 bis 14 PatG), die Anspruchsgrundlagen der Verletzungsklage (§ 139 PatG, §§ 140a bis 141 PatG) und das Gebrauchsmuster. Jeder Fall ist ein kurzer Sachverhalt mit mehreren Fragen, Prüfungspunkt für Prüfungspunkt, oft mit Abwandlung.",
    "gebiet": "patent",
-   "order": 23
+   "order": 25
   },
   {
    "id": "chapter:p03n1",
@@ -118710,7 +120747,7 @@
    "untertitel": "Arbeitnehmererfindungen von der Meldung bis zur Schiedsstelle: wie Schiedsstelle und BGH das Gesetz auslegen",
    "beschreibung": "Ein Kapitel je Vorschrift des Gesetzes über Arbeitnehmererfindungen: Diensterfindung und freie Erfindung, Meldung, Inanspruchnahme und Freigabe, Vergütung mit Erfindungswert und Anteilsfaktor nach den Vergütungsrichtlinien, Festsetzung und Anpassung, Schutzrechtsanmeldung und Aufgabe, Verbesserungsvorschläge, Unbilligkeit, Schiedsverfahren und Klage, Hochschulerfindungen. Jeder Fall ist ein kurzer Sachverhalt mit mehreren Fragen nach Einigungsvorschlägen der Schiedsstelle und Urteilen des BGH.",
    "gebiet": "patent",
-   "order": 24
+   "order": 26
   },
   {
    "id": "chapter:p04n42",
@@ -118761,7 +120798,7 @@
    "untertitel": "Anspruchsgrundlage für Anspruchsgrundlage: Voraussetzungen, Definitionen und Normenketten aus den TS-Klausuren",
    "beschreibung": "Jede Anspruchsgrundlage und jeder Rechtsbehelf des Patentrechts als Prüfungsschema in Lösungssprache: Einspruch, Widerruf und beschränkte Aufrechterhaltung, Patentfähigkeit als Vorfrage, Nichtigkeitsklage, Beschwerde und Rechtsbeschwerde, Erteilungsverfahren, Teilung, Priorität, Wiedereinsetzung und Weiterbehandlung, Verletzungsansprüche und Recht auf das Patent. Zu jeder Voraussetzung die Norm, zu jeder Frist Berechnung und Verschiebung, dazu die Definitionen und Klausurfälle nach den TS-Klausuren 2018 bis 2023.",
    "gebiet": "patent",
-   "order": 25
+   "order": 27
   },
   {
    "id": "chapter:p05a",
@@ -121032,7 +123069,7 @@
    "untertitel": "Schutzfähigkeit, Abzweigung, Priorität, Löschung, Verletzung und Schutzdauer – Normenketten, Definitionen und Fristen",
    "beschreibung": "Das Gebrauchsmuster in der Klausur, Anspruchsgrundlage für Anspruchsgrundlage: die Abzweigung aus der Patentanmeldung (§ 5 GebrMG, in elf TS-Klausuren gefragt), der relative Stand der Technik mit Neuheitsschonfrist (§ 3 GebrMG), innere, Unions- und Ausstellungspriorität (§§ 6, 6a GebrMG), der Löschungsantrag mit Widerspruch und Kosten (§§ 15 bis 17 GebrMG), die Verletzungsansprüche mit dem Einwand der Schutzunfähigkeit (§§ 13, 19, 24 GebrMG) sowie Eintragung und Schutzdauer. Jedes Kapitel: Prüfungsschema, Definitionen, Normendrill und Klausurfall nach den TS-Klausuren 2018 bis 2023.",
    "gebiet": "patent",
-   "order": 26
+   "order": 28
   },
   {
    "id": "chapter:p060",
@@ -122046,7 +124083,7 @@
    "untertitel": "Rechtspraxis 2: Meldung, Inanspruchnahme, Anmeldung, Vergütung, Schiedsstelle, Erfindernennung und Vindikation",
    "beschreibung": "Die Anspruchsgrundlagen der RP2-Klausur Schritt für Schritt: Prüfungsschema in der Lösungssprache mit Normenkette, Definitionen, Fristen mit Berechnung und Klausurfälle nach den Klausuren II/2018 bis III/2023. Vergütung nach Erfindungswert und Anteilsfaktor mit nachvollziehbaren Rechenwegen aus den Vergütungsrichtlinien, Unbilligkeit und Anpassung, Altfälle nach dem ArbnErfG a.F., Insolvenz und Verkauf, Schiedsstelle und Klage, Berichtigung der Erfindernennung und Vindikation nach dem PatG.",
    "gebiet": "patent",
-   "order": 27
+   "order": 29
   },
   {
    "id": "chapter:p070",
@@ -123159,13 +125196,2470 @@
    "order": 16
   },
   {
+   "id": "course:p08",
+   "type": "course",
+   "label": "TS auswendig: Schemata und Definitionen",
+   "untertitel": "Patentfähigkeit, Einspruch, Priorität – und alle Definitionen mit [R]/[G]",
+   "beschreibung": "Die drei Prüfungsschemata, die in den TS-Klausuren 2018 bis 2025 am häufigsten verlangt wurden, Punkt für Punkt mit den typischen Fallen, dazu jede Definition als Abfrage. Definitionen aus der Rechtsprechung [R] kommen zusätzlich als Umkehrfrage. Stand der Vorlage: 17.12.2026.; 3 Schemata, 58 Definitionen, davon 13 aus der Rechtsprechung [R].",
+   "gebiet": "patent",
+   "order": 30
+  },
+  {
+   "id": "chapter:p08a",
+   "type": "chapter",
+   "label": "TS: Überblick und Merkhilfen",
+   "order": 1
+  },
+  {
+   "id": "unit:p08a-0",
+   "type": "unit",
+   "label": "Material und Befund",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p08a-1",
+   "type": "unit",
+   "label": "Häufigkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "chapter:p08b",
+   "type": "chapter",
+   "label": "TS Schema 1: Patentfähigkeit (Neuheit, erfinderische Tätigkeit) – PatG / EPÜ / GebrMG",
+   "order": 2
+  },
+  {
+   "id": "unit:p08b-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p08b-1",
+   "type": "unit",
+   "label": "I. Erfindung / Technizität und Ausschlüsse",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:p08b-2",
+   "type": "unit",
+   "label": "II. Maßgeblicher Zeitrang",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:p08b-3",
+   "type": "unit",
+   "label": "III. Auslegung des Anspruchs",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:p08b-4",
+   "type": "unit",
+   "label": "IV. Stand der Technik",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:p08b-5",
+   "type": "unit",
+   "label": "V. Neuheit (§ 3 Abs. 1 S. 1 PatG; Art. 54 EPÜ)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:p08b-6",
+   "type": "unit",
+   "label": "VI. Erfinderische Tätigkeit (§ 4 PatG; Art. 56 EPÜ) / erfinderischer Schritt (§ 1 GebrMG)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:p08b-7",
+   "type": "unit",
+   "label": "VII. Gewerbliche Anwendbarkeit (§ 5 PatG)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:p08b-8",
+   "type": "unit",
+   "label": "VIII. (In Einspruch/Nichtigkeit mitzuprüfen) Ausführbarkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 9
+  },
+  {
+   "id": "unit:p08b-9",
+   "type": "unit",
+   "label": "Typische Fallen in den Klausuren",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 10
+  },
+  {
+   "id": "unit:p08b-10",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 1 (Patentfähigkeit (Neuheit, erfinderische Tätigkeit) – PatG / EPÜ / GebrMG): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 11
+  },
+  {
+   "id": "unit:p08b-11",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „I. Erfindung / Technizität und Ausschlüsse“?",
+   "order": 12
+  },
+  {
+   "id": "unit:p08b-12",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „II. Maßgeblicher Zeitrang“?",
+   "order": 13
+  },
+  {
+   "id": "unit:p08b-13",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „III. Auslegung des Anspruchs“?",
+   "order": 14
+  },
+  {
+   "id": "unit:p08b-14",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „IV. Stand der Technik“?",
+   "order": 15
+  },
+  {
+   "id": "unit:p08b-15",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „V. Neuheit“?",
+   "order": 16
+  },
+  {
+   "id": "unit:p08b-16",
+   "type": "unit",
+   "label": "Nach Punkt 6",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „VI. Erfinderische Tätigkeit“?",
+   "order": 17
+  },
+  {
+   "id": "unit:p08b-17",
+   "type": "unit",
+   "label": "Nach Punkt 7",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „VII. Gewerbliche Anwendbarkeit“?",
+   "order": 18
+  },
+  {
+   "id": "chapter:p08c",
+   "type": "chapter",
+   "label": "TS Schema 2: Einspruch gegen ein deutsches Patent (§§ 59–62 PatG)",
+   "order": 3
+  },
+  {
+   "id": "unit:p08c-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p08c-1",
+   "type": "unit",
+   "label": "A. Wirksamkeit / „gilt als erhoben“",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:p08c-2",
+   "type": "unit",
+   "label": "B. Zulässigkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:p08c-3",
+   "type": "unit",
+   "label": "C. Beitritt (§ 59 Abs. 2 PatG)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:p08c-4",
+   "type": "unit",
+   "label": "D. Begründetheit: Widerrufsgründe § 21 Abs. 1 PatG (abschließend)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:p08c-5",
+   "type": "unit",
+   "label": "E. Verfahren und Prüfungsumfang",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:p08c-6",
+   "type": "unit",
+   "label": "F. Verteidigung des Patentinhabers",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:p08c-7",
+   "type": "unit",
+   "label": "G. Entscheidung, Kosten, Rechtsmittel",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:p08c-8",
+   "type": "unit",
+   "label": "Typische Fallen in den Klausuren",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 9
+  },
+  {
+   "id": "unit:p08c-9",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 2 (Einspruch gegen ein deutsches Patent (§§ 59–62 PatG)): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 10
+  },
+  {
+   "id": "unit:p08c-10",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „A. Wirksamkeit / „gilt als erhoben““?",
+   "order": 11
+  },
+  {
+   "id": "unit:p08c-11",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „B. Zulässigkeit“?",
+   "order": 12
+  },
+  {
+   "id": "unit:p08c-12",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „C. Beitritt“?",
+   "order": 13
+  },
+  {
+   "id": "unit:p08c-13",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „D. Begründetheit: Widerrufsgründe § 21 Abs. 1 PatG“?",
+   "order": 14
+  },
+  {
+   "id": "unit:p08c-14",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „E. Verfahren und Prüfungsumfang“?",
+   "order": 15
+  },
+  {
+   "id": "unit:p08c-15",
+   "type": "unit",
+   "label": "Nach Punkt 6",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „F. Verteidigung des Patentinhabers“?",
+   "order": 16
+  },
+  {
+   "id": "chapter:p08d",
+   "type": "chapter",
+   "label": "TS Schema 3: Wirksamkeit der Priorität (Art. 4 PVÜ, §§ 40, 41 PatG, Art. 87–89 EPÜ, § 6 GebrMG)",
+   "order": 4
+  },
+  {
+   "id": "unit:p08d-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p08d-1",
+   "type": "unit",
+   "label": "0. Art der Priorität bestimmen",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:p08d-2",
+   "type": "unit",
+   "label": "1. Prioritätsbegründende Anmeldung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:p08d-3",
+   "type": "unit",
+   "label": "2. Berechtigung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:p08d-4",
+   "type": "unit",
+   "label": "3. Frist",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:p08d-5",
+   "type": "unit",
+   "label": "4. Form der Inanspruchnahme (Prioritätserklärung)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:p08d-6",
+   "type": "unit",
+   "label": "5. Dieselbe Erfindung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:p08d-7",
+   "type": "unit",
+   "label": "6. Rechtsfolgen",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:p08d-8",
+   "type": "unit",
+   "label": "Typische Fallen in den Klausuren",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 9
+  },
+  {
+   "id": "unit:p08d-9",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 3 (Wirksamkeit der Priorität (Art. 4 PVÜ, §§ 40, 41 PatG, Art. 87–89 EPÜ, § 6 GebrMG)): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 10
+  },
+  {
+   "id": "unit:p08d-10",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „0. Art der Priorität bestimmen“?",
+   "order": 11
+  },
+  {
+   "id": "unit:p08d-11",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „1. Prioritätsbegründende Anmeldung“?",
+   "order": 12
+  },
+  {
+   "id": "unit:p08d-12",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „2. Berechtigung“?",
+   "order": 13
+  },
+  {
+   "id": "unit:p08d-13",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „3. Frist“?",
+   "order": 14
+  },
+  {
+   "id": "unit:p08d-14",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „4. Form der Inanspruchnahme“?",
+   "order": 15
+  },
+  {
+   "id": "unit:p08d-15",
+   "type": "unit",
+   "label": "Nach Punkt 6",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „5. Dieselbe Erfindung“?",
+   "order": 16
+  },
+  {
+   "id": "chapter:p08e",
+   "type": "chapter",
+   "label": "TS Definitionen: Patentfähigkeit (Schema 1)",
+   "order": 5
+  },
+  {
+   "id": "unit:p08e-0",
+   "type": "unit",
+   "label": "Patentfähige Erfindung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Patentfähige Erfindung“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p08e-1",
+   "type": "unit",
+   "label": "Erfindung / Technik",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Erfindung / Technik“? [R]",
+   "order": 2
+  },
+  {
+   "id": "unit:p08e-2",
+   "type": "unit",
+   "label": "Begriff gesucht: Erfindung / Technik",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Lehre zum planmäßigen Handeln unter Einsatz beherrschbarer Naturkräfte zur Erreichung eines kausal übersehbaren Erfolgs“",
+   "order": 3
+  },
+  {
+   "id": "unit:p08e-3",
+   "type": "unit",
+   "label": "„als solche“",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „„als solche““? [G]",
+   "order": 4
+  },
+  {
+   "id": "unit:p08e-4",
+   "type": "unit",
+   "label": "Neuheit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Neuheit“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:p08e-5",
+   "type": "unit",
+   "label": "Stand der Technik (Patent)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Stand der Technik (Patent)“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:p08e-6",
+   "type": "unit",
+   "label": "Ältere Rechte (fiktiver SdT)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Ältere Rechte (fiktiver SdT)“? [G]",
+   "order": 7
+  },
+  {
+   "id": "unit:p08e-7",
+   "type": "unit",
+   "label": "Stand der Technik (GebrM)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Stand der Technik (GebrM)“? [G]",
+   "order": 8
+  },
+  {
+   "id": "unit:p08e-8",
+   "type": "unit",
+   "label": "Neuheitsschonfrist GebrM",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Neuheitsschonfrist GebrM“? [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:p08e-9",
+   "type": "unit",
+   "label": "Unschädliche Offenbarung (Patent)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Unschädliche Offenbarung (Patent)“? [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:p08e-10",
+   "type": "unit",
+   "label": "Öffentlich zugänglich / Öffentlichkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Öffentlich zugänglich / Öffentlichkeit“? [R]",
+   "order": 11
+  },
+  {
+   "id": "unit:p08e-11",
+   "type": "unit",
+   "label": "Begriff gesucht: Öffentlich zugänglich / Öffentlichkeit",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Die nicht fernliegende Möglichkeit, dass beliebige Dritte und damit auch Fachkundige zuverlässige, ausreichende Kenntnis vom Gegenstand erhalten; keine (auch keine stillschweigende) Geheimhaltungspflicht“",
+   "order": 12
+  },
+  {
+   "id": "unit:p08e-12",
+   "type": "unit",
+   "label": "Offenkundige Vorbenutzung (Darlegung)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Offenkundige Vorbenutzung (Darlegung)“? [R]",
+   "order": 13
+  },
+  {
+   "id": "unit:p08e-13",
+   "type": "unit",
+   "label": "Begriff gesucht: Offenkundige Vorbenutzung (Darlegung)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Erforderlich: (1) bestimmter Gegenstand der Benutzung, (2) Umstände, aus denen die öffentliche Zugänglichkeit folgt, (3) nachprüfbare Angabe, wann benutzt wurde“",
+   "order": 14
+  },
+  {
+   "id": "unit:p08e-14",
+   "type": "unit",
+   "label": "Offenbarung („unmittelbar und eindeutig“)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Offenbarung („unmittelbar und eindeutig“)“? [R]",
+   "order": 15
+  },
+  {
+   "id": "unit:p08e-15",
+   "type": "unit",
+   "label": "Begriff gesucht: Offenbarung („unmittelbar und …",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Offenbart ist, was der Fachmann der Gesamtheit der Unterlagen unmittelbar und eindeutig, einschließlich des selbstverständlich Mitgelesenen, als (zur Erfindung gehörend bzw. als mögliche Ausführungsform) entnehmen kann“",
+   "order": 16
+  },
+  {
+   "id": "unit:p08e-16",
+   "type": "unit",
+   "label": "Erfinderische Tätigkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Erfinderische Tätigkeit“? [G]",
+   "order": 17
+  },
+  {
+   "id": "unit:p08e-17",
+   "type": "unit",
+   "label": "Erfinderischer Schritt (GebrM)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Erfinderischer Schritt (GebrM)“? [R]",
+   "order": 18
+  },
+  {
+   "id": "unit:p08e-18",
+   "type": "unit",
+   "label": "Begriff gesucht: Erfinderischer Schritt (GebrM)",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Nach der Rspr. derselbe Maßstab wie bei der erfinderischen Tätigkeit, kein „geringeres Maß““",
+   "order": 19
+  },
+  {
+   "id": "unit:p08e-19",
+   "type": "unit",
+   "label": "Fachmann",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Fachmann“? [R]",
+   "order": 20
+  },
+  {
+   "id": "unit:p08e-20",
+   "type": "unit",
+   "label": "Begriff gesucht: Fachmann",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Fiktive Person mit durchschnittlichen Kenntnissen, Fähigkeiten und Erfahrungen des einschlägigen technischen Gebiets, das sich nach dem technischen Problem richtet, nicht nach kaufmännischen Aspekten; ggf. ein Team“",
+   "order": 21
+  },
+  {
+   "id": "unit:p08e-21",
+   "type": "unit",
+   "label": "Gewerbliche Anwendbarkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Gewerbliche Anwendbarkeit“? [G]",
+   "order": 22
+  },
+  {
+   "id": "unit:p08e-22",
+   "type": "unit",
+   "label": "Medizinische Indikation (Stoffschutz)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Medizinische Indikation (Stoffschutz)“? [G]",
+   "order": 23
+  },
+  {
+   "id": "unit:p08e-23",
+   "type": "unit",
+   "label": "Ausführbarkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Ausführbarkeit“? [G]",
+   "order": 24
+  },
+  {
+   "id": "chapter:p08f",
+   "type": "chapter",
+   "label": "TS Definitionen: Einspruch (Schema 2)",
+   "order": 6
+  },
+  {
+   "id": "unit:p08f-0",
+   "type": "unit",
+   "label": "Einspruchsfrist / -berechtigung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Einspruchsfrist / -berechtigung“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p08f-1",
+   "type": "unit",
+   "label": "Widerrufsgründe",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Widerrufsgründe“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:p08f-2",
+   "type": "unit",
+   "label": "Substantiierung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Substantiierung“? [R]",
+   "order": 3
+  },
+  {
+   "id": "unit:p08f-3",
+   "type": "unit",
+   "label": "Begriff gesucht: Substantiierung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Begründung ist ausreichend, wenn sie die maßgeblichen Umstände im Einzelnen so darlegt, dass Patentinhaber und DPMA ohne eigene Ermittlungen abschließende Folgerungen für das Vorliegen eines Widerrufsgrundes ziehen können“",
+   "order": 4
+  },
+  {
+   "id": "unit:p08f-4",
+   "type": "unit",
+   "label": "Widerrechtliche Entnahme",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Widerrechtliche Entnahme“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:p08f-5",
+   "type": "unit",
+   "label": "Unzulässige Erweiterung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Unzulässige Erweiterung“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:p08f-6",
+   "type": "unit",
+   "label": "Beitritt",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Beitritt“? [G]",
+   "order": 7
+  },
+  {
+   "id": "unit:p08f-7",
+   "type": "unit",
+   "label": "„Einspruch gilt als nicht erhoben“",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „„Einspruch gilt als nicht erhoben““? [G]",
+   "order": 8
+  },
+  {
+   "id": "unit:p08f-8",
+   "type": "unit",
+   "label": "Nachanmelderecht",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Nachanmelderecht“? [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:p08f-9",
+   "type": "unit",
+   "label": "Fortsetzung von Amts wegen",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Fortsetzung von Amts wegen“? [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:p08f-10",
+   "type": "unit",
+   "label": "Beschwer",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Beschwer“? [R]",
+   "order": 11
+  },
+  {
+   "id": "unit:p08f-11",
+   "type": "unit",
+   "label": "Begriff gesucht: Beschwer",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Formelle Beschwer: Die Entscheidung bleibt hinter dem Antrag zurück“",
+   "order": 12
+  },
+  {
+   "id": "chapter:p08g",
+   "type": "chapter",
+   "label": "TS Definitionen: Priorität (Schema 3)",
+   "order": 7
+  },
+  {
+   "id": "unit:p08g-0",
+   "type": "unit",
+   "label": "Prioritätsrecht (Unionspriorität)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Prioritätsrecht (Unionspriorität)“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p08g-1",
+   "type": "unit",
+   "label": "Vorschriftsmäßige Hinterlegung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vorschriftsmäßige Hinterlegung“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:p08g-2",
+   "type": "unit",
+   "label": "Prioritätswirkung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Prioritätswirkung“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:p08g-3",
+   "type": "unit",
+   "label": "Prioritätsfrist",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Prioritätsfrist“? [G]",
+   "order": 4
+  },
+  {
+   "id": "unit:p08g-4",
+   "type": "unit",
+   "label": "Innere Priorität",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Innere Priorität“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:p08g-5",
+   "type": "unit",
+   "label": "Rücknahmefiktion",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Rücknahmefiktion“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:p08g-6",
+   "type": "unit",
+   "label": "„Dieselbe Erfindung“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „„Dieselbe Erfindung““? [R]",
+   "order": 7
+  },
+  {
+   "id": "unit:p08g-7",
+   "type": "unit",
+   "label": "Begriff gesucht: „Dieselbe Erfindung“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Die im Anspruch der Nachanmeldung bezeichnete Lehre muss der Voranmeldung in ihrer Gesamtheit unmittelbar und eindeutig als mögliche Ausführungsform zu entnehmen sein (Maßstab der Neuheitsprüfung)“",
+   "order": 8
+  },
+  {
+   "id": "unit:p08g-8",
+   "type": "unit",
+   "label": "Erstanmeldung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Erstanmeldung“? [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:p08g-9",
+   "type": "unit",
+   "label": "Mehrfach-/Teilpriorität",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Mehrfach-/Teilpriorität“? [G]",
+   "order": 10
+  },
+  {
+   "id": "chapter:p08h",
+   "type": "chapter",
+   "label": "TS Definitionen: Weitere häufig gebrauchte Begriffe (außerhalb der Top 3)",
+   "order": 8
+  },
+  {
+   "id": "unit:p08h-0",
+   "type": "unit",
+   "label": "Recht auf das Patent",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Recht auf das Patent“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p08h-1",
+   "type": "unit",
+   "label": "Anmelderfiktion",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Anmelderfiktion“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:p08h-2",
+   "type": "unit",
+   "label": "Vindikation",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vindikation“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:p08h-3",
+   "type": "unit",
+   "label": "Miterfinder",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Miterfinder“? [R]",
+   "order": 4
+  },
+  {
+   "id": "unit:p08h-4",
+   "type": "unit",
+   "label": "Begriff gesucht: Miterfinder",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Wer einen schöpferischen Beitrag zur Erfindung geleistet hat (nicht nur konstruktive Ausführung nach Weisung)“",
+   "order": 5
+  },
+  {
+   "id": "unit:p08h-5",
+   "type": "unit",
+   "label": "Diensterfindung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Diensterfindung“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:p08h-6",
+   "type": "unit",
+   "label": "Wiedereinsetzung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Wiedereinsetzung“? [G]",
+   "order": 7
+  },
+  {
+   "id": "unit:p08h-7",
+   "type": "unit",
+   "label": "Weiterbehandlung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Weiterbehandlung“? [G]",
+   "order": 8
+  },
+  {
+   "id": "unit:p08h-8",
+   "type": "unit",
+   "label": "Weiterbenutzungsrecht",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Weiterbenutzungsrecht“? [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:p08h-9",
+   "type": "unit",
+   "label": "Vorbenutzungsrecht",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vorbenutzungsrecht“? [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:p08h-10",
+   "type": "unit",
+   "label": "Benutzungshandlungen",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Benutzungshandlungen“? [G]",
+   "order": 11
+  },
+  {
+   "id": "unit:p08h-11",
+   "type": "unit",
+   "label": "Mittelbare Patentverletzung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Mittelbare Patentverletzung“? [G]",
+   "order": 12
+  },
+  {
+   "id": "unit:p08h-12",
+   "type": "unit",
+   "label": "Schutzbereich",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Schutzbereich“? [G]",
+   "order": 13
+  },
+  {
+   "id": "unit:p08h-13",
+   "type": "unit",
+   "label": "Äquivalenz",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Äquivalenz“? [R]",
+   "order": 14
+  },
+  {
+   "id": "unit:p08h-14",
+   "type": "unit",
+   "label": "Begriff gesucht: Äquivalenz",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Verletzung trotz Abwandlung, wenn (1) das abgewandelte Mittel das der Erfindung zugrunde liegende Problem mit objektiv gleichwirkenden Mitteln löst, (2) der Fachmann es mit seinen Fachkenntnissen ohne erfinderische Überlegungen als gleichwirkend auffinden …“",
+   "order": 15
+  },
+  {
+   "id": "unit:p08h-15",
+   "type": "unit",
+   "label": "Erschöpfung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Erschöpfung“? [R]",
+   "order": 16
+  },
+  {
+   "id": "unit:p08h-16",
+   "type": "unit",
+   "label": "Begriff gesucht: Erschöpfung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Rechte aus dem Patent erschöpfen sich für ein Erzeugnis, das vom Patentinhaber oder mit seiner Zustimmung in der EU/im EWR in Verkehr gebracht wurde“",
+   "order": 17
+  },
+  {
+   "id": "unit:p08h-17",
+   "type": "unit",
+   "label": "Entschädigungsanspruch",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Entschädigungsanspruch“? [G]",
+   "order": 18
+  },
+  {
+   "id": "unit:p08h-18",
+   "type": "unit",
+   "label": "Unterlassung / Schadensersatz",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Unterlassung / Schadensersatz“? [G]",
+   "order": 19
+  },
+  {
+   "id": "unit:p08h-19",
+   "type": "unit",
+   "label": "Berechtigungsanfrage vs. Abmahnung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Berechtigungsanfrage vs. Abmahnung“? [R]",
+   "order": 20
+  },
+  {
+   "id": "unit:p08h-20",
+   "type": "unit",
+   "label": "Begriff gesucht: Berechtigungsanfrage vs. Abmahnung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Berechtigungsanfrage = Hinweis auf das Schutzrecht mit Frage nach der Benutzungsberechtigung, ohne ernsthafte Unterlassungsaufforderung (kein Risiko einer unberechtigten Schutzrechtsverwarnung)“",
+   "order": 21
+  },
+  {
+   "id": "unit:p08h-21",
+   "type": "unit",
+   "label": "Abzweigung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Abzweigung“? [G]",
+   "order": 22
+  },
+  {
+   "id": "unit:p08h-22",
+   "type": "unit",
+   "label": "Löschungsgründe GebrM",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Löschungsgründe GebrM“? [G]",
+   "order": 23
+  },
+  {
+   "id": "unit:p08h-23",
+   "type": "unit",
+   "label": "Teilanmeldung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Teilanmeldung“? [G]",
+   "order": 24
+  },
+  {
+   "id": "unit:p08h-24",
+   "type": "unit",
+   "label": "Rechtliches Gehör",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Rechtliches Gehör“? [G]",
+   "order": 25
+  },
+  {
+   "id": "course:p09",
+   "type": "course",
+   "label": "RP2 auswendig: Schemata und Definitionen",
+   "untertitel": "Vergütung, Rechtszuordnung, Vergütungsregelung, Erfinderschaft, Schiedsstelle – und alle Definitionen",
+   "beschreibung": "Die Prüfungsschemata der RP2-Klausuren 2018 bis 2025 (Arbeitnehmererfinderrecht) Punkt für Punkt mit den typischen Fallen, dazu jede Definition als Abfrage. Definitionen aus der Rechtsprechung [R] kommen zusätzlich als Umkehrfrage. Stand der Vorlage: 17.12.2026.; 5 Schemata, 69 Definitionen, davon 17 aus der Rechtsprechung [R].",
+   "gebiet": "patent",
+   "order": 31
+  },
+  {
+   "id": "chapter:p09a",
+   "type": "chapter",
+   "label": "RP2: Überblick und Merkhilfen",
+   "order": 1
+  },
+  {
+   "id": "unit:p09a-0",
+   "type": "unit",
+   "label": "Material und Befund",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p09a-1",
+   "type": "unit",
+   "label": "Rechtsgebiete von RP2",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:p09a-2",
+   "type": "unit",
+   "label": "Häufigkeit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:p09a-3",
+   "type": "unit",
+   "label": "Hinweise zur Sicherheit",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "chapter:p09b",
+   "type": "chapter",
+   "label": "RP2 Schema 1: Anspruch auf angemessene Vergütung, § 9 Abs. 1 ArbnErfG (Grund und Höhe)",
+   "order": 2
+  },
+  {
+   "id": "unit:p09b-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p09b-1",
+   "type": "unit",
+   "label": "A. Vorfrage: anwendbares Recht",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:p09b-2",
+   "type": "unit",
+   "label": "B. Anspruch dem Grunde nach",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:p09b-3",
+   "type": "unit",
+   "label": "C. Höhe der Vergütung: V = E × A × M",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:p09b-4",
+   "type": "unit",
+   "label": "D. Hilfsansprüche: Auskunft und Rechnungslegung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:p09b-5",
+   "type": "unit",
+   "label": "E. Durchsetzung und Verjährung (kurz)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:p09b-6",
+   "type": "unit",
+   "label": "Typische Fallen / Schwerpunkte mit Klausurbezug",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:p09b-7",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 1 (Anspruch auf angemessene Vergütung, § 9 Abs. 1 ArbnErfG (Grund und Höhe)): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 8
+  },
+  {
+   "id": "unit:p09b-8",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „A. Vorfrage: anwendbares Recht“?",
+   "order": 9
+  },
+  {
+   "id": "unit:p09b-9",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „B. Anspruch dem Grunde nach“?",
+   "order": 10
+  },
+  {
+   "id": "unit:p09b-10",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „C. Höhe der Vergütung: V = E × A × M“?",
+   "order": 11
+  },
+  {
+   "id": "unit:p09b-11",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „D. Hilfsansprüche: Auskunft und Rechnungslegung“?",
+   "order": 12
+  },
+  {
+   "id": "chapter:p09c",
+   "type": "chapter",
+   "label": "RP2 Schema 2: Rechtszuordnung der Erfindung – Diensterfindung, Meldung, Inanspruchnahme, Freiwerden",
+   "order": 3
+  },
+  {
+   "id": "unit:p09c-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p09c-1",
+   "type": "unit",
+   "label": "I. Anwendbares Recht",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:p09c-2",
+   "type": "unit",
+   "label": "II. Wer ist Erfinder?",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:p09c-3",
+   "type": "unit",
+   "label": "III. Persönlicher Anwendungsbereich des ArbnErfG",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:p09c-4",
+   "type": "unit",
+   "label": "IV. Erfindung (§ 2 ArbnErfG) oder technischer Verbesserungsvorschlag (§ 3 ArbnErfG)?",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:p09c-5",
+   "type": "unit",
+   "label": "V. Diensterfindung (§ 4 Abs. 2 ArbnErfG) oder freie Erfindung (§ 4 Abs. 3 ArbnErfG)?",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:p09c-6",
+   "type": "unit",
+   "label": "VI. Bei Diensterfindung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:p09c-7",
+   "type": "unit",
+   "label": "VII. Bei freier Erfindung",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:p09c-8",
+   "type": "unit",
+   "label": "VIII. Rechtsfolgen, wenn Inhaberschaft und Berechtigung auseinanderfallen",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 9
+  },
+  {
+   "id": "unit:p09c-9",
+   "type": "unit",
+   "label": "Typische Fallen / Schwerpunkte mit Klausurbezug",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 10
+  },
+  {
+   "id": "unit:p09c-10",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 2 (Rechtszuordnung der Erfindung – Diensterfindung, Meldung, Inanspruchnahme, Freiwerden): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 11
+  },
+  {
+   "id": "unit:p09c-11",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „I. Anwendbares Recht“?",
+   "order": 12
+  },
+  {
+   "id": "unit:p09c-12",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „II. Wer ist Erfinder?“?",
+   "order": 13
+  },
+  {
+   "id": "unit:p09c-13",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „III. Persönlicher Anwendungsbereich des ArbnErfG“?",
+   "order": 14
+  },
+  {
+   "id": "unit:p09c-14",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „IV. Erfindung“?",
+   "order": 15
+  },
+  {
+   "id": "unit:p09c-15",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „V. Diensterfindung“?",
+   "order": 16
+  },
+  {
+   "id": "unit:p09c-16",
+   "type": "unit",
+   "label": "Nach Punkt 6",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „VI. Bei Diensterfindung“?",
+   "order": 17
+  },
+  {
+   "id": "unit:p09c-17",
+   "type": "unit",
+   "label": "Nach Punkt 7",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 2: Welcher Prüfungspunkt folgt auf „VII. Bei freier Erfindung“?",
+   "order": 18
+  },
+  {
+   "id": "chapter:p09d",
+   "type": "chapter",
+   "label": "RP2 Schema 3: Wirksamkeit, Bindung und Korrektur einer Vergütungsregelung (§§ 12, 22, 23 ArbnErfG)",
+   "order": 4
+  },
+  {
+   "id": "unit:p09d-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "unit:p09d-1",
+   "type": "unit",
+   "label": "I. Liegt eine Vergütungsregelung vor? Wenn ja, welche?",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 2
+  },
+  {
+   "id": "unit:p09d-2",
+   "type": "unit",
+   "label": "II. Zulässigkeit: Unabdingbarkeit, § 22 ArbnErfG",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 3
+  },
+  {
+   "id": "unit:p09d-3",
+   "type": "unit",
+   "label": "III. Unwirksamkeit wegen erheblicher Unbilligkeit, § 23 ArbnErfG",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 4
+  },
+  {
+   "id": "unit:p09d-4",
+   "type": "unit",
+   "label": "IV. Anpassungsanspruch, § 12 Abs. 6 ArbnErfG",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 5
+  },
+  {
+   "id": "unit:p09d-5",
+   "type": "unit",
+   "label": "V. Abgrenzung (in der Klausur ausdrücklich ansprechen)",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 6
+  },
+  {
+   "id": "unit:p09d-6",
+   "type": "unit",
+   "label": "VI. Prozessual",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 7
+  },
+  {
+   "id": "unit:p09d-7",
+   "type": "unit",
+   "label": "Typische Fallen / Schwerpunkte mit Klausurbezug",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 8
+  },
+  {
+   "id": "unit:p09d-8",
+   "type": "unit",
+   "label": "Womit beginnt das Schema?",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Schema 3 (Wirksamkeit, Bindung und Korrektur einer Vergütungsregelung (§§ 12, 22, 23 ArbnErfG)): Mit welchem Prüfungspunkt beginnen Sie?",
+   "order": 9
+  },
+  {
+   "id": "unit:p09d-9",
+   "type": "unit",
+   "label": "Nach Punkt 1",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „I. Liegt eine Vergütungsregelung vor? Wenn ja, welche?“?",
+   "order": 10
+  },
+  {
+   "id": "unit:p09d-10",
+   "type": "unit",
+   "label": "Nach Punkt 2",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „II. Zulässigkeit: Unabdingbarkeit, § 22 ArbnErfG“?",
+   "order": 11
+  },
+  {
+   "id": "unit:p09d-11",
+   "type": "unit",
+   "label": "Nach Punkt 3",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „III. Unwirksamkeit wegen erheblicher Unbilligkeit, § 23 ArbnErfG“?",
+   "order": 12
+  },
+  {
+   "id": "unit:p09d-12",
+   "type": "unit",
+   "label": "Nach Punkt 4",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „IV. Anpassungsanspruch, § 12 Abs. 6 ArbnErfG“?",
+   "order": 13
+  },
+  {
+   "id": "unit:p09d-13",
+   "type": "unit",
+   "label": "Nach Punkt 5",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „V. Abgrenzung“?",
+   "order": 14
+  },
+  {
+   "id": "chapter:p09e",
+   "type": "chapter",
+   "label": "RP2 Kurzschema 4: Erfinderschaft, Miterfinderschaft, Erfindernennung, Vindikation, Bruchteilsgemeinschaft",
+   "order": 5
+  },
+  {
+   "id": "unit:p09e-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "chapter:p09f",
+   "type": "chapter",
+   "label": "RP2 Kurzschema 5: Schiedsstelle und Gericht",
+   "order": 6
+  },
+  {
+   "id": "unit:p09f-0",
+   "type": "unit",
+   "label": "Überblick und Obersatz",
+   "typ": "intro",
+   "level": 0,
+   "frage": "",
+   "order": 1
+  },
+  {
+   "id": "chapter:p09g",
+   "type": "chapter",
+   "label": "RP2 Definitionen: Grundbegriffe ArbnErfG",
+   "order": 7
+  },
+  {
+   "id": "unit:p09g-0",
+   "type": "unit",
+   "label": "Arbeitnehmer",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Arbeitnehmer“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p09g-1",
+   "type": "unit",
+   "label": "Erfindung i.S.d. ArbnErfG",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Erfindung i.S.d. ArbnErfG“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:p09g-2",
+   "type": "unit",
+   "label": "Technischer Verbesserungsvorschlag",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Technischer Verbesserungsvorschlag“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:p09g-3",
+   "type": "unit",
+   "label": "Qualifizierter TVV",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Qualifizierter TVV“? [G]",
+   "order": 4
+  },
+  {
+   "id": "unit:p09g-4",
+   "type": "unit",
+   "label": "Diensterfindung (gebundene Erfindung)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Diensterfindung (gebundene Erfindung)“? [G]",
+   "order": 5
+  },
+  {
+   "id": "unit:p09g-5",
+   "type": "unit",
+   "label": "Aufgaben- / Erfahrungserfindung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Aufgaben- / Erfahrungserfindung“? [R]",
+   "order": 6
+  },
+  {
+   "id": "unit:p09g-6",
+   "type": "unit",
+   "label": "Begriff gesucht: Aufgaben- / Erfahrungserfindung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Bezeichnungen für § 4 Abs. 2 Nr. 1 ArbnErfG bzw. Nr. 2.“",
+   "order": 7
+  },
+  {
+   "id": "unit:p09g-7",
+   "type": "unit",
+   "label": "Freie Erfindung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Freie Erfindung“? [G]",
+   "order": 8
+  },
+  {
+   "id": "unit:p09g-8",
+   "type": "unit",
+   "label": "Frei gewordene Diensterfindung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Frei gewordene Diensterfindung“? [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:p09g-9",
+   "type": "unit",
+   "label": "„Gemacht“ / fertige Erfindung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „„Gemacht“ / fertige Erfindung“? [R]",
+   "order": 10
+  },
+  {
+   "id": "unit:p09g-10",
+   "type": "unit",
+   "label": "Begriff gesucht: „Gemacht“ / fertige Erfindung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Eine Erfindung ist fertig, wenn die technische Lehre ausführbar ist, d. h. der Durchschnittsfachmann nach den Angaben mit Erfolgsaussicht arbeiten kann. Maßgeblich für „während der Dauer des Arbeitsverhältnisses“.“",
+   "order": 11
+  },
+  {
+   "id": "unit:p09g-11",
+   "type": "unit",
+   "label": "Ordnungsgemäße Meldung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Ordnungsgemäße Meldung“? [G]",
+   "order": 12
+  },
+  {
+   "id": "unit:p09g-12",
+   "type": "unit",
+   "label": "Inanspruchnahme / Inanspruchnahmefiktion",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Inanspruchnahme / Inanspruchnahmefiktion“? [G]",
+   "order": 13
+  },
+  {
+   "id": "unit:p09g-13",
+   "type": "unit",
+   "label": "Wirkung der Inanspruchnahme",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Wirkung der Inanspruchnahme“? [G]",
+   "order": 14
+  },
+  {
+   "id": "unit:p09g-14",
+   "type": "unit",
+   "label": "Mitteilung freier Erfindung / Bestreiten",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Mitteilung freier Erfindung / Bestreiten“? [G]",
+   "order": 15
+  },
+  {
+   "id": "unit:p09g-15",
+   "type": "unit",
+   "label": "Anbietungspflicht",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Anbietungspflicht“? [G]",
+   "order": 16
+  },
+  {
+   "id": "unit:p09g-16",
+   "type": "unit",
+   "label": "Inlandsanmeldepflicht",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Inlandsanmeldepflicht“? [G]",
+   "order": 17
+  },
+  {
+   "id": "unit:p09g-17",
+   "type": "unit",
+   "label": "Auslandsfreigabe",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Auslandsfreigabe“? [G]",
+   "order": 18
+  },
+  {
+   "id": "unit:p09g-18",
+   "type": "unit",
+   "label": "Aufgabe von Schutzrechten",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Aufgabe von Schutzrechten“? [G]",
+   "order": 19
+  },
+  {
+   "id": "unit:p09g-19",
+   "type": "unit",
+   "label": "Betriebsgeheimnis",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Betriebsgeheimnis“? [G]",
+   "order": 20
+  },
+  {
+   "id": "unit:p09g-20",
+   "type": "unit",
+   "label": "Unabdingbarkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Unabdingbarkeit“? [G]",
+   "order": 21
+  },
+  {
+   "id": "unit:p09g-21",
+   "type": "unit",
+   "label": "Leiharbeitnehmer als Erfinder",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Leiharbeitnehmer als Erfinder“? [G]",
+   "order": 22
+  },
+  {
+   "id": "unit:p09g-22",
+   "type": "unit",
+   "label": "Hochschulerfindung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Hochschulerfindung“? [G]",
+   "order": 23
+  },
+  {
+   "id": "unit:p09g-23",
+   "type": "unit",
+   "label": "Übergangsrecht",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Übergangsrecht“? [G]",
+   "order": 24
+  },
+  {
+   "id": "unit:p09g-24",
+   "type": "unit",
+   "label": "Textform",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Textform“? [G]",
+   "order": 25
+  },
+  {
+   "id": "unit:p09g-25",
+   "type": "unit",
+   "label": "Unverzüglich",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Unverzüglich“? [G]",
+   "order": 26
+  },
+  {
+   "id": "unit:p09g-26",
+   "type": "unit",
+   "label": "Arbeitnehmer-Software",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Arbeitnehmer-Software“? [G]",
+   "order": 27
+  },
+  {
+   "id": "unit:p09g-27",
+   "type": "unit",
+   "label": "Arbeitnehmer-Design",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Arbeitnehmer-Design“? [G]",
+   "order": 28
+  },
+  {
+   "id": "chapter:p09h",
+   "type": "chapter",
+   "label": "RP2 Definitionen: Vergütung",
+   "order": 8
+  },
+  {
+   "id": "unit:p09h-0",
+   "type": "unit",
+   "label": "Angemessene Vergütung (Grund)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Angemessene Vergütung (Grund)“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p09h-1",
+   "type": "unit",
+   "label": "Bemessungskriterien",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Bemessungskriterien“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:p09h-2",
+   "type": "unit",
+   "label": "Vergütungsformel",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vergütungsformel“? [RL]",
+   "order": 3
+  },
+  {
+   "id": "unit:p09h-3",
+   "type": "unit",
+   "label": "Monopolprinzip",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Monopolprinzip“? [R]",
+   "order": 4
+  },
+  {
+   "id": "unit:p09h-4",
+   "type": "unit",
+   "label": "Begriff gesucht: Monopolprinzip",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Vergütet wird nicht die Arbeitsleistung (sie ist mit dem Gehalt abgegolten), sondern die Teilhabe an den Vorteilen, die dem AG kausal aus dem rechtlichen Monopol bzw. der Vorzugsstellung zufließen. Gegenbegriff ist das Sonderleistungsprinzip.“",
+   "order": 5
+  },
+  {
+   "id": "unit:p09h-5",
+   "type": "unit",
+   "label": "Erfindungswert",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Erfindungswert“? [R]",
+   "order": 6
+  },
+  {
+   "id": "unit:p09h-6",
+   "type": "unit",
+   "label": "Begriff gesucht: Erfindungswert",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„der geldwerte Vorteil, der dem Arbeitgeber aufgrund der Diensterfindung tatsächlich zufließt“ (BGH „Abgestuftes Getriebe“, X ZR 127/99, lt. Lösung 2025-I). Gesetzlich entspricht er der „wirtschaftlichen Verwertbarkeit“ in § 9 Abs. 2 ArbnErfG.“",
+   "order": 7
+  },
+  {
+   "id": "unit:p09h-7",
+   "type": "unit",
+   "label": "Methoden der Ermittlung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Methoden der Ermittlung“? [RL]",
+   "order": 8
+  },
+  {
+   "id": "unit:p09h-8",
+   "type": "unit",
+   "label": "Lizenzanalogie",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Lizenzanalogie“? [R]",
+   "order": 9
+  },
+  {
+   "id": "unit:p09h-9",
+   "type": "unit",
+   "label": "Begriff gesucht: Lizenzanalogie",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Fiktive Nachbildung eines Lizenzvertrags, den vernünftige Parteien geschlossen hätten, wenn die Diensterfindung die Erfindung eines freien Erfinders wäre. E = Bezugsgröße (Nettoverkaufspreis ab Werk) × marktüblicher Lizenzsatz.“",
+   "order": 10
+  },
+  {
+   "id": "unit:p09h-10",
+   "type": "unit",
+   "label": "Konkrete vs. abstrakte Lizenzanalogie",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Konkrete vs. abstrakte Lizenzanalogie“? [R]",
+   "order": 11
+  },
+  {
+   "id": "unit:p09h-11",
+   "type": "unit",
+   "label": "Begriff gesucht: Konkrete vs. abstrakte Lizenzanalogie",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Konkret: Bezugsgröße und Lizenzsatz werden aus einem tatsächlich geschlossenen Lizenzvertrag über die Erfindung entnommen. Das hat Vorrang; dann „bleibt für eine abstrakte Lizenzanalogie kein Raum“ (lt. Lösung 2025-I).“",
+   "order": 12
+  },
+  {
+   "id": "unit:p09h-12",
+   "type": "unit",
+   "label": "Technisch-wirtschaftliche Bezugsgröße",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Technisch-wirtschaftliche Bezugsgröße“? [R]",
+   "order": 13
+  },
+  {
+   "id": "unit:p09h-13",
+   "type": "unit",
+   "label": "Begriff gesucht: Technisch-wirtschaftliche Bezugsgröße",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Die „technisch-wirtschaftliche (funktionelle) Einheit, welche noch von der Erfindung wesentlich geprägt bzw. in ihren Funktionen wesentlich beeinflusst wird“ (BGH „Türinnenverstärkung“, X ZR 137/07, lt. Lösung 2025-I).“",
+   "order": 14
+  },
+  {
+   "id": "unit:p09h-14",
+   "type": "unit",
+   "label": "Abstaffelung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Abstaffelung“? [RL]",
+   "order": 15
+  },
+  {
+   "id": "unit:p09h-15",
+   "type": "unit",
+   "label": "Erfindungswert bei Lizenzeinnahmen",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Erfindungswert bei Lizenzeinnahmen“? [R]",
+   "order": 16
+  },
+  {
+   "id": "unit:p09h-16",
+   "type": "unit",
+   "label": "Begriff gesucht: Erfindungswert bei Lizenzeinnahmen",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Nettolizenzeinnahme (Brutto abzüglich erfindungsfremder und -neutraler Kosten) × ca. 30 % oder Bruttolizenzeinnahme × ca. 20 %; mit den 20 % sind alle Abzüge pauschal erfasst.“",
+   "order": 17
+  },
+  {
+   "id": "unit:p09h-17",
+   "type": "unit",
+   "label": "Erfindungswert beim Verkauf",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Erfindungswert beim Verkauf“? [RL]",
+   "order": 18
+  },
+  {
+   "id": "unit:p09h-18",
+   "type": "unit",
+   "label": "Austauschvertrag / Kreuzlizenz",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Austauschvertrag / Kreuzlizenz“? [RL]",
+   "order": 19
+  },
+  {
+   "id": "unit:p09h-19",
+   "type": "unit",
+   "label": "Sperrpatent / Vorratspatent",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Sperrpatent / Vorratspatent“? [RL]",
+   "order": 20
+  },
+  {
+   "id": "unit:p09h-20",
+   "type": "unit",
+   "label": "Vergütung über die Laufzeit hinaus",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vergütung über die Laufzeit hinaus“? [RL]",
+   "order": 21
+  },
+  {
+   "id": "unit:p09h-21",
+   "type": "unit",
+   "label": "Anteilsfaktor",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Anteilsfaktor“? [RL]",
+   "order": 22
+  },
+  {
+   "id": "unit:p09h-22",
+   "type": "unit",
+   "label": "Wertzahl a (Stellung der Aufgabe)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Wertzahl a (Stellung der Aufgabe)“? [RL]",
+   "order": 23
+  },
+  {
+   "id": "unit:p09h-23",
+   "type": "unit",
+   "label": "Wertzahl b (Lösung der Aufgabe)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Wertzahl b (Lösung der Aufgabe)“? [RL]",
+   "order": 24
+  },
+  {
+   "id": "unit:p09h-24",
+   "type": "unit",
+   "label": "Berufsgeläufige Überlegungen",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Berufsgeläufige Überlegungen“? [R]",
+   "order": 25
+  },
+  {
+   "id": "unit:p09h-25",
+   "type": "unit",
+   "label": "Begriff gesucht: Berufsgeläufige Überlegungen",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Liegen vor, wenn sich der Erfinder „im Rahmen der Denkgesetze und Kenntnisse bewegt, die ihm durch Ausbildung, Weiterbildung und/oder berufliche Praxis vermittelt worden sind und die er für seine berufliche Tätigkeit haben muss“.“",
+   "order": 26
+  },
+  {
+   "id": "unit:p09h-26",
+   "type": "unit",
+   "label": "Wertzahl c (Aufgaben und Stellung)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Wertzahl c (Aufgaben und Stellung)“? [RL]",
+   "order": 27
+  },
+  {
+   "id": "unit:p09h-27",
+   "type": "unit",
+   "label": "Miterfinderanteil",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Miterfinderanteil“? [G]",
+   "order": 28
+  },
+  {
+   "id": "unit:p09h-28",
+   "type": "unit",
+   "label": "Pauschalvergütung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Pauschalvergütung“? [R]",
+   "order": 29
+  },
+  {
+   "id": "unit:p09h-29",
+   "type": "unit",
+   "label": "Begriff gesucht: Pauschalvergütung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Einmalbetrag, der die gesamte (auch künftige) Verwertung abgelten soll. Die Ungewissheit über die Zukunft ist eingepreist → § 12 Abs. 6 ArbnErfG greift nur eingeschränkt.“",
+   "order": 30
+  },
+  {
+   "id": "unit:p09h-30",
+   "type": "unit",
+   "label": "Vorläufige Vergütung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Vorläufige Vergütung“? [R]",
+   "order": 31
+  },
+  {
+   "id": "unit:p09h-31",
+   "type": "unit",
+   "label": "Begriff gesucht: Vorläufige Vergütung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Vergütung ab Benutzungsaufnahme schon vor der Erteilung, mit Risikoabschlag. Keine Rückforderung, wenn das Schutzrecht später versagt wird.“",
+   "order": 32
+  },
+  {
+   "id": "chapter:p09i",
+   "type": "chapter",
+   "label": "RP2 Definitionen: Vergütungsregelung und Korrektur",
+   "order": 9
+  },
+  {
+   "id": "unit:p09i-0",
+   "type": "unit",
+   "label": "Feststellung (Vereinbarung)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Feststellung (Vereinbarung)“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p09i-1",
+   "type": "unit",
+   "label": "Festsetzung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Festsetzung“? [G]",
+   "order": 2
+  },
+  {
+   "id": "unit:p09i-2",
+   "type": "unit",
+   "label": "Anpassung (wesentliche Änderung)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Anpassung (wesentliche Änderung)“? [G]",
+   "order": 3
+  },
+  {
+   "id": "unit:p09i-3",
+   "type": "unit",
+   "label": "„Wesentlich“ i.S.d. § 12 Abs. 6 ArbnErfG",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „„Wesentlich“ i.S.d. § 12 Abs. 6 ArbnErfG“? [R]",
+   "order": 4
+  },
+  {
+   "id": "unit:p09i-4",
+   "type": "unit",
+   "label": "Begriff gesucht: „Wesentlich“ i.S.d. § 12 Abs. 6 ArbnErfG",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Nachträgliche Veränderung, die zu einem „derart auffallenden Missverhältnis von Leistung und gesetzlichem Anspruch“ führt, „dass ein Festhalten am Grundsatz der Vertragstreue nicht mehr zumutbar erscheint“. Gewisse Veränderungen sind von vornherein in Kauf …“",
+   "order": 5
+  },
+  {
+   "id": "unit:p09i-5",
+   "type": "unit",
+   "label": "Unbilligkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Unbilligkeit“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:p09i-6",
+   "type": "unit",
+   "label": "„Erheblich unbillig“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „„Erheblich unbillig““? [R]",
+   "order": 7
+  },
+  {
+   "id": "unit:p09i-7",
+   "type": "unit",
+   "label": "Begriff gesucht: „Erheblich unbillig“",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Eine Vertragspartei wird „bereits zum Zeitpunkt ihres Abschlusses erkennbar erheblich benachteiligt“ (ex ante). In der Literatur wird oft eine Abweichung ab ca. 50 % von der angemessenen Vergütung genannt.“",
+   "order": 8
+  },
+  {
+   "id": "unit:p09i-8",
+   "type": "unit",
+   "label": "Auskunftsanspruch",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Auskunftsanspruch“? [R]",
+   "order": 9
+  },
+  {
+   "id": "unit:p09i-9",
+   "type": "unit",
+   "label": "Begriff gesucht: Auskunftsanspruch",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Aus § 242 BGB, mittlerweile zu Gewohnheitsrecht erstarkt. Voraussetzungen: Der Berechtigte ist entschuldbar über Bestehen oder Umfang seines Rechts im Ungewissen, und der Verpflichtete kann die Auskunft unschwer erteilen. Geschuldet ist eine reine …“",
+   "order": 10
+  },
+  {
+   "id": "unit:p09i-10",
+   "type": "unit",
+   "label": "Rechnungslegung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Rechnungslegung“? [R]",
+   "order": 11
+  },
+  {
+   "id": "unit:p09i-11",
+   "type": "unit",
+   "label": "Begriff gesucht: Rechnungslegung",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Weitergehender Anspruch: geordnete Zusammenstellung der Einnahmen, soweit üblich mit Belegen (§ 259 Abs. 1 BGB). Setzt eine vom AG verursachte Situation wachsenden Misstrauens voraus (BGH „Türinnenverstärkung“).“",
+   "order": 12
+  },
+  {
+   "id": "unit:p09i-12",
+   "type": "unit",
+   "label": "Verjährung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Verjährung“? [G]",
+   "order": 13
+  },
+  {
+   "id": "chapter:p09j",
+   "type": "chapter",
+   "label": "RP2 Definitionen: Erfinderrecht, Rechtsübergang, Sonstiges",
+   "order": 10
+  },
+  {
+   "id": "unit:p09j-0",
+   "type": "unit",
+   "label": "Recht auf das Patent",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Recht auf das Patent“? [G]",
+   "order": 1
+  },
+  {
+   "id": "unit:p09j-1",
+   "type": "unit",
+   "label": "Erfinder",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Erfinder“? [R]",
+   "order": 2
+  },
+  {
+   "id": "unit:p09j-2",
+   "type": "unit",
+   "label": "Begriff gesucht: Erfinder",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „Erfinder ist, „wer den Erfindungsgedanken erkennt, dessen schöpferischer Tätigkeit die Erfindung also entspringt“.“",
+   "order": 3
+  },
+  {
+   "id": "unit:p09j-3",
+   "type": "unit",
+   "label": "Miterfinder",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Was bedeutet „Miterfinder“? [R]",
+   "order": 4
+  },
+  {
+   "id": "unit:p09j-4",
+   "type": "unit",
+   "label": "Begriff gesucht: Miterfinder",
+   "typ": "mc",
+   "level": 2,
+   "frage": "Welcher Begriff ist so definiert? „„all diejenigen, die einen schöpferischen Beitrag zu der technischen Lehre der Erfindung geleistet haben“. Maßgeblich ist die gesamte unter Schutz gestellte Lehre und ihr Zustandekommen.“",
+   "order": 5
+  },
+  {
+   "id": "unit:p09j-5",
+   "type": "unit",
+   "label": "Erfindernennung / Berichtigung",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Erfindernennung / Berichtigung“? [G]",
+   "order": 6
+  },
+  {
+   "id": "unit:p09j-6",
+   "type": "unit",
+   "label": "Vindikation",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Vindikation“? [G]",
+   "order": 7
+  },
+  {
+   "id": "unit:p09j-7",
+   "type": "unit",
+   "label": "Widerrechtliche Entnahme",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Widerrechtliche Entnahme“? [G]",
+   "order": 8
+  },
+  {
+   "id": "unit:p09j-8",
+   "type": "unit",
+   "label": "Bruchteilsgemeinschaft",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Bruchteilsgemeinschaft“? [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:p09j-9",
+   "type": "unit",
+   "label": "Eingriffskondiktion (frei gewordene Erfindung)",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Eingriffskondiktion (frei gewordene Erfindung)“? [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:p09j-10",
+   "type": "unit",
+   "label": "Schiedsstelle – Zuständigkeit",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Schiedsstelle – Zuständigkeit“? [G]",
+   "order": 11
+  },
+  {
+   "id": "unit:p09j-11",
+   "type": "unit",
+   "label": "Einigungsvorschlag",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Einigungsvorschlag“? [G]",
+   "order": 12
+  },
+  {
+   "id": "unit:p09j-12",
+   "type": "unit",
+   "label": "Patentstreitkammer",
+   "typ": "mc",
+   "level": 1,
+   "frage": "Was bedeutet „Patentstreitkammer“? [G]",
+   "order": 13
+  },
+  {
    "id": "course:u01",
    "type": "course",
    "label": "Das Einheitliche Patentgericht und das Einheitspatent: Aufbau, Rechtsquellen, Übergangszeit",
    "untertitel": "Art. 6 bis 10 EPGÜ, Art. 20 bis 24 EPGÜ, Art. 83 EPGÜ mit R. 5, 5A VerfO, Präambel der VerfO und Art. 48 EPGÜ – und das Einheitspatent: EPatVO, EPatÜVO, DOEPS, R. 97 VerfO",
    "beschreibung": "Der Einstieg in das EPGÜ, Vorschrift für Vorschrift: Aufbau und Spruchkörper (Art. 6 bis 10 EPGÜ), Unionsrecht und Rechtsquellen (Art. 20 bis 24 EPGÜ), Übergangszeit, Opt-out und Altfälle (Art. 83, 32 EPGÜ, R. 5, 5A VerfO), Front-loading und Vertretung (Präambel VerfO, Art. 48 EPGÜ) – mit Roku/Dolby, Silimed/Polytech, Fives/REEL, Knaus Tabbert, bioMérieux/Labrador und Suinno/Microsoft. Das letzte Kapitel führt zum Einheitspatent: EPatVO, EPatÜVO, DOEPS und die Klage nach R. 97 VerfO (Bodycap/EPA).",
    "gebiet": "upc",
-   "order": 28
+   "order": 32
   },
   {
    "id": "chapter:u01a",
@@ -123726,7 +128220,7 @@
    "untertitel": "Art. 31 EPGÜ mit der Brüssel-Ia-VO, Art. 33 EPGÜ mit „denselben Parteien“ und den drei Optionen bei der Widerklage, der Einspruch nach R. 19 bis 21 VerfO und R. 333 VerfO",
    "beschreibung": "Vier Stufen der Zuständigkeitsprüfung vor dem EPG: internationale Zuständigkeit nach der Brüssel-Ia-VO (Sinocare/Abbott, Dyson/Dreame, NUC/Hurom), sachliche Zuständigkeit nach Art. 32 EPGÜ, die richtige Kammer nach Art. 33 EPGÜ (Barco/Yealink, Meril/Edwards, Seoul Viosys/Emporia, Pari/Philips) und die Rüge durch den Einspruch (Roku/Dolby, Vivo/Sun Patent, Sun Patent/Vivo, Netgear/Huawei).",
    "gebiet": "upc",
-   "order": 29
+   "order": 33
   },
   {
    "id": "chapter:u02a",
@@ -124230,7 +128724,7 @@
    "untertitel": "R. 4, 9, 13, 271 bis 275 VerfO, Art. 49 EPGÜ mit R. 323 VerfO, R. 333 und 355 VerfO, R. 263, 265, 313 VerfO und Art. 76 EPGÜ",
    "beschreibung": "Der Gang des Verletzungsverfahrens nach der Verfahrensordnung, Regel für Regel: Klageschrift und Anlagen (Sanofi/Amgen), CMS-Workflows und Signatur (Edwards/Meril, Avago/Tesla, SharkNinja/SEB), Zustellung in Drittstaaten (NEC/TCL), Fristverlängerung nach R. 9 VerfO (SharkNinja/SEB, bioMérieux/Labrador), Verfahrenssprache (TP-Link/Huawei, 10x/Curio), Berichterstatter und R. 333 VerfO (Huawei/Quinn Emanuel, Vivo/Sun Patent), Versäumnis (Suinno/Microsoft), Klageänderung (VMR/NJOY, Supponor/AIM), Rücknahme (Avago/Tesla, Juul/NJOY), Streithilfe (Strabag/Swarco) und rechtliches Gehör (Siemens/Hologic, DexCom/Abbott).",
    "gebiet": "upc",
-   "order": 30
+   "order": 34
   },
   {
    "id": "chapter:u03a",
@@ -124815,7 +129309,7 @@
    "untertitel": "Art. 69 EPÜ, Art. 25 bis 29 und 63 EPGÜ in der Rechtsprechung des Berufungsgerichts",
    "beschreibung": "Die Begründetheit der Verletzungsklage, Merkmal für Merkmal: Wie das Berufungsgericht den Patentanspruch auslegt (NanoString/10x, Meril/Edwards, Hefei/Grundfos, Dyson/Dreame, Amgen/Regeneron), was „Anbieten“ und mittelbare Verletzung bedeuten (Belkin/Philips, Lepu/Occlutech, Onward/Niche) und welche Einwendungen bleiben: Vorbenutzung, Erschöpfung, Geschäftsführerhaftung, FRAND (Dolby/Beko).",
    "gebiet": "upc",
-   "order": 31
+   "order": 35
   },
   {
    "id": "chapter:u04a",
@@ -125247,7 +129741,7 @@
    "untertitel": "Art. 58 bis 62 EPGÜ, R. 190 bis 213 und 262, 262A VerfO",
    "beschreibung": "Der Eilrechtsschutz vor dem EPG, Merkmal für Merkmal: hinreichende Sicherheit und Beweislast (NanoString/10x), Notwendigkeit und Zeitfaktor (Biolitec/Lightguide), Dringlichkeit (Barco/Yealink, Nokia/Sunmi), Nichtigkeitseinwand ohne Widerklage (Merz/Viatris), Reichweite der Anordnung (Dyson/Dreame), Schutzschrift und Ex-parte-Anordnungen (Ecovacs/Roborock), Beweissicherung (Centripetal/Palo Alto), Beweisvorlage nach R. 190 VerfO sowie Vertraulichkeit und Akteneinsicht (Ericsson/ASUS, EOFlow/Insulet, SharkNinja/SEB, Gowling/Boehringer).",
    "gebiet": "upc",
-   "order": 32
+   "order": 36
   },
   {
    "id": "chapter:u05a",
@@ -125751,7 +130245,7 @@
    "untertitel": "Art. 65 EPGÜ, Art. 138 EPÜ, R. 25 bis 30 und 42 bis 50 VerfO",
    "beschreibung": "Der Angriff auf den Rechtsbestand vor dem EPG: Nichtigkeitsklage bei der Zentralkammer und Widerklage vor der Lokalkammer, Klagebefugnis (Pari/Philips), Substantiierung und Verteidigung von Unteransprüchen (Fujifilm/Kodak), bedingte Widerklage (Emboline/AorticLab), die Nichtigkeitsgründe des Art. 138 EPÜ in der Rechtsprechung des Berufungsgerichts (expert/Seoul Viosys, Knaus Tabbert, NanoString/10x, Meril/Edwards, Abbott/Sinocare) sowie Änderung des Patents und Erwiderung (Meril/Edwards, VMR/NJOY), Aussetzung bei EPA-Einspruch und aufschiebende Wirkung.",
    "gebiet": "upc",
-   "order": 33
+   "order": 37
   },
   {
    "id": "chapter:u06a",
@@ -126210,7 +130704,7 @@
    "untertitel": "Unterlassung, Abhilfe, Auskunft, Schadensersatz – und wie das EPG seine Anordnungen durchsetzt",
    "beschreibung": "Was der Kläger nach festgestellter Verletzung bekommt: die Unterlassungsanordnung nach Art. 63 EPGÜ und ihre Reichweite (Dyson/Dreame), Abhilfemaßnahmen (Art. 64 EPGÜ), Auskunft (Art. 67 EPGÜ), Veröffentlichung (Art. 80 EPGÜ) und Schadensersatz mit dem gesonderten Festsetzungsverfahren (Art. 68 EPGÜ, R. 125 ff. VerfO). Dazu das System der Zwangsgelder nach Kodak/Fujifilm, die Pflichten des Adressaten bei Plattformen und Geoblocking (Lepu/Occlutech), der Rechtsweg gegen die Zwangsgeldfestsetzung (EOFlow/Insulet) und die Rückwirkung der Aufhebung.",
    "gebiet": "upc",
-   "order": 34
+   "order": 38
   },
   {
    "id": "chapter:u07a",
@@ -126696,7 +131190,7 @@
    "untertitel": "Gerichtsgebühren und Streitwert, Kostengrundentscheidung und Kostenfestsetzung, Sicherheit für die Kosten des Beklagten – und die Jahresgebühren, Lizenzbereitschaft und Registereintragungen des Einheitspatents beim EPA",
    "beschreibung": "Das Geld hinter dem Verfahren: Festgebühr und streitwertabhängige Gebühr nach R. 370 VerfO, Ermäßigung und Erstattung (Juul/NJOY, Roku/Dolby), der Streitwert nach R. 370.6 VerfO (Kodak/Fujifilm), die Kostengrundentscheidung nach Art. 69 EPGÜ mit Obergrenzen (SharkNinja, Strabag/Swarco), die Kostenfestsetzung nach R. 150 bis 157 VerfO mit ihrer Monatsfrist, die Kosten bei Erledigung nach R. 360 VerfO (Dolby/Roku) und die Prozesskostensicherheit nach Art. 69 Abs. 4 EPGÜ, R. 158 VerfO in der Linie Aarke/SodaStream, Hefei/Grundfos, Syntorr/Arthrex, La Siddhi/Athena und Suinno/Microsoft. Das vierte Kapitel wechselt vom Gericht zum EPA: Jahresgebühren des Einheitspatents nach Art. 2 GebOEPS mit Nachfrist und Erlöschen (R. 13, 14 DOEPS), 15 % Ermäßigung bei Lizenzbereitschaft (Art. 8 EPatVO, R. 12 DOEPS) und das Register für den einheitlichen Patentschutz (Art. 3 Abs. 2 EPatVO, R. 16 DOEPS).",
    "gebiet": "upc",
-   "order": 35
+   "order": 39
   },
   {
    "id": "chapter:u08a",
@@ -127296,7 +131790,7 @@
    "untertitel": "Statthaftigkeit, Frist, Beschwer, aufschiebende Wirkung, neues Vorbringen, Entscheidung und Wiederaufnahme",
    "beschreibung": "Der Weg nach Luxemburg: Welche Entscheidungen und Anordnungen des Gerichts erster Instanz frei anfechtbar sind und welche die Zulassung oder die Ermessensüberprüfung brauchen (EOFlow/Insulet), wann die Berufungsfrist beginnt (Belkin/Philips), wer beschwert ist und wie Anschlussberufung und bedingte Berufung funktionieren (Abbott/Sinocare, Emboline/AorticLab), was der Streithelfer darf (Strabag/Swarco), wann die Berufung aufschiebende Wirkung hat (Amycel, Siemens/Hologic, Philips/Belkin), was in der Berufung neu vorgebracht werden darf (Hefei/Grundfos, Meril/Edwards, ICPillar/Arm), wie das Berufungsgericht entscheidet und zurückwirkt (Kodak/Fujifilm) und wann ein rechtskräftiges Verfahren wiederaufgenommen wird (Suinno/Microsoft).",
    "gebiet": "upc",
-   "order": 36
+   "order": 40
   },
   {
    "id": "chapter:u09a",
@@ -127800,7 +132294,7 @@
    "untertitel": "Warum Art. 59 bis 69 und 80 EPGÜ dieselbe Struktur haben wie §§ 139 bis 140e PatG und §§ 18 bis 19c MarkenG",
    "beschreibung": "Die Durchsetzungsrichtlinie 2004/48/EG ist der gemeinsame Nenner: Beweisvorlage, Beweissicherung, Auskunft, einstweilige Maßnahmen, Abhilfe, Unterlassung, Schadensersatz, Kosten und Veröffentlichung stehen im EPGÜ (Art. 59 bis 69, 80), im PatG (§§ 139 bis 140e) und im MarkenG (§§ 14, 18 bis 19c). Der Kurs zeigt die Entsprechungen und wie das Berufungsgericht das EPGÜ richtlinienkonform auslegt: hinreichende Sicherheit (NanoString/10x), Beweissicherung (Centripetal/Palo Alto), Mittelspersonen und Verletzerbegriff (Belkin/Philips), Auskunft (Hurom/NUC), Kostenobergrenzen und Schadensersatz ohne Strafcharakter.",
    "gebiet": "upc",
-   "order": 37
+   "order": 41
   },
   {
    "id": "chapter:u10a",
@@ -195854,6 +200348,630 @@
    "ref": "§ 140 MarkenG"
   },
   {
+   "source": "course:k16",
+   "target": "chapter:k16a",
+   "relation": "has_chapter",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16a",
+   "target": "unit:k16a-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16a",
+   "target": "unit:k16a-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16a",
+   "target": "unit:k16a-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16b",
+   "relation": "has_chapter",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16c",
+   "relation": "has_chapter",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16d",
+   "relation": "has_chapter",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16d",
+   "target": "unit:k16d-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16d",
+   "target": "unit:k16d-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16d",
+   "target": "unit:k16d-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16d",
+   "target": "unit:k16d-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16d",
+   "target": "unit:k16d-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16e",
+   "relation": "has_chapter",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16f",
+   "relation": "has_chapter",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16g",
+   "relation": "has_chapter",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-18",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-19",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16h",
+   "relation": "has_chapter",
+   "order": 8
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16i",
+   "relation": "has_chapter",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "course:k16",
+   "target": "chapter:k16j",
+   "relation": "has_chapter",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
    "source": "course:p00",
    "target": "chapter:p00a",
    "relation": "has_chapter",
@@ -215138,6 +220256,762 @@
    "source": "unit:d03g-7e",
    "target": "step:des_schema_anmeldung.2",
    "relation": "covers"
+  },
+  {
+   "source": "course:d04",
+   "target": "chapter:d04a",
+   "relation": "has_chapter",
+   "order": 1
+  },
+  {
+   "source": "chapter:d04a",
+   "target": "unit:d04a-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:d04a",
+   "target": "unit:d04a-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:d04a",
+   "target": "unit:d04a-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:d04a",
+   "target": "unit:d04a-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "course:d04",
+   "target": "chapter:d04b",
+   "relation": "has_chapter",
+   "order": 2
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "course:d04",
+   "target": "chapter:d04c",
+   "relation": "has_chapter",
+   "order": 3
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-18",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-19",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-20",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-21",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-22",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-23",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "course:d04",
+   "target": "chapter:d04d",
+   "relation": "has_chapter",
+   "order": 4
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "course:d04",
+   "target": "chapter:d04e",
+   "relation": "has_chapter",
+   "order": 5
+  },
+  {
+   "source": "chapter:d04e",
+   "target": "unit:d04e-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "course:d04",
+   "target": "chapter:d04f",
+   "relation": "has_chapter",
+   "order": 6
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-18",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-19",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-20",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-21",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-22",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-23",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-24",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-25",
+   "relation": "has_unit",
+   "order": 26
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-26",
+   "relation": "has_unit",
+   "order": 27
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-27",
+   "relation": "has_unit",
+   "order": 28
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-28",
+   "relation": "has_unit",
+   "order": 29
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-29",
+   "relation": "has_unit",
+   "order": 30
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-30",
+   "relation": "has_unit",
+   "order": 31
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-31",
+   "relation": "has_unit",
+   "order": 32
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-32",
+   "relation": "has_unit",
+   "order": 33
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-33",
+   "relation": "has_unit",
+   "order": 34
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-34",
+   "relation": "has_unit",
+   "order": 35
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-35",
+   "relation": "has_unit",
+   "order": 36
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-36",
+   "relation": "has_unit",
+   "order": 37
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-37",
+   "relation": "has_unit",
+   "order": 38
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-38",
+   "relation": "has_unit",
+   "order": 39
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-39",
+   "relation": "has_unit",
+   "order": 40
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-40",
+   "relation": "has_unit",
+   "order": 41
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-41",
+   "relation": "has_unit",
+   "order": 42
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-42",
+   "relation": "has_unit",
+   "order": 43
+  },
+  {
+   "source": "course:d04",
+   "target": "chapter:d04g",
+   "relation": "has_chapter",
+   "order": 7
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-15",
+   "relation": "has_unit",
+   "order": 16
   },
   {
    "source": "course:e01",
@@ -250340,6 +256214,1668 @@
    "target": "eunorm:arbnerfg:7",
    "relation": "applies",
    "ref": "§ 7 ArbnErfG"
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08a",
+   "relation": "has_chapter",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08a",
+   "target": "unit:p08a-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08a",
+   "target": "unit:p08a-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08b",
+   "relation": "has_chapter",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08c",
+   "relation": "has_chapter",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08d",
+   "relation": "has_chapter",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08e",
+   "relation": "has_chapter",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-18",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-19",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-20",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-21",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-22",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-23",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08f",
+   "relation": "has_chapter",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08g",
+   "relation": "has_chapter",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "course:p08",
+   "target": "chapter:p08h",
+   "relation": "has_chapter",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-18",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-19",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-20",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-21",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-22",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-23",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-24",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09a",
+   "relation": "has_chapter",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09a",
+   "target": "unit:p09a-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09a",
+   "target": "unit:p09a-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09a",
+   "target": "unit:p09a-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09a",
+   "target": "unit:p09a-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09b",
+   "relation": "has_chapter",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09c",
+   "relation": "has_chapter",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09d",
+   "relation": "has_chapter",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09e",
+   "relation": "has_chapter",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09e",
+   "target": "unit:p09e-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09f",
+   "relation": "has_chapter",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09f",
+   "target": "unit:p09f-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09g",
+   "relation": "has_chapter",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-18",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-19",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-20",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-21",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-22",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-23",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-24",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-25",
+   "relation": "has_unit",
+   "order": 26
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-26",
+   "relation": "has_unit",
+   "order": 27
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-27",
+   "relation": "has_unit",
+   "order": 28
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09h",
+   "relation": "has_chapter",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-13",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-14",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-15",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-16",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-17",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-18",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-19",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-20",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-21",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-22",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-23",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-24",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-25",
+   "relation": "has_unit",
+   "order": 26
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-26",
+   "relation": "has_unit",
+   "order": 27
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-27",
+   "relation": "has_unit",
+   "order": 28
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-28",
+   "relation": "has_unit",
+   "order": 29
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-29",
+   "relation": "has_unit",
+   "order": 30
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-30",
+   "relation": "has_unit",
+   "order": 31
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-31",
+   "relation": "has_unit",
+   "order": 32
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09i",
+   "relation": "has_chapter",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-12",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "course:p09",
+   "target": "chapter:p09j",
+   "relation": "has_chapter",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-0",
+   "relation": "has_unit",
+   "order": 1
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-1",
+   "relation": "has_unit",
+   "order": 2
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-2",
+   "relation": "has_unit",
+   "order": 3
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-3",
+   "relation": "has_unit",
+   "order": 4
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-4",
+   "relation": "has_unit",
+   "order": 5
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-5",
+   "relation": "has_unit",
+   "order": 6
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-6",
+   "relation": "has_unit",
+   "order": 7
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-7",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-8",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-9",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-10",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-11",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-12",
+   "relation": "has_unit",
+   "order": 13
   },
   {
    "source": "course:u01",

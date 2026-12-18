@@ -55,3 +55,10 @@
   (Familien `epc`/`epcr`), `Art. 14 Abs. 1 GebO`, `Art. 12 Abs. 4 VOBK`, `R. 80.2 PCT` (nur Text). Kurs `kurse/e01_epue_paper_d.py` (Gebiet Patent, auch
   englisch: `src/knowledge/upc/en/e01.json`, `epc_knoten_*.json`), Ansicht `#/boa`. Leitentscheidungen `epc/cases*.py` werden gegen den Korpus geprüft.
   PLAYBOOK Abschnitt 18.
+- Kurse „Auswendig für die Prüfung“ (k16 NS, p08 TS, d04 RP1, p09 RP2): Top-3-Prüfungsschemata und alle Definitionen ([R]/[G]) der
+  DE-Patentanwaltsprüfung aus der Lernübersicht des Nutzers (Markdown außerhalb des Repos,
+  `~/Documents/Amtsjahr/Study_repo/DE-Prüfung/Lernübersicht_Prüfungsschemata_und_Definitionen.md`). Nach Änderungen an der Vorlage:
+  `python3 tools/import_lernuebersicht.py` (schreibt `src/knowledge/kurse/lernuebersicht.json`), dann `build.py` und `check_zitate.py`.
+  Einheiten baut `kurse/_lu.py` (Schema je Gliederungspunkt als intro + Reihenfolge-Drill, je Definition eine MC-Frage, bei [R] die
+  Umkehrfrage); Zitate ohne Gesetz qualifiziert `_lu._qualifier` (§ → Hauptgesetz des Teils, sonst BGB; Art. → GGV bzw. EPÜ),
+  Sonderfälle in `_lu.FIXES`.

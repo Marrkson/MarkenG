@@ -313,9 +313,9 @@
    "source": 359,
    "course": 41,
    "chapter": 249,
-   "unit": 3065
+   "unit": 3289
   },
-  "kanten": 26285
+  "kanten": 26509
  },
  "nodes": [
   {
@@ -107580,6 +107580,15 @@
    "order": 10
   },
   {
+   "id": "unit:k16b-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Widerspruch gegen die Eintragung einer Marke (§§ 42, 43, 9, 12 MarkenG)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 1 (Widerspruch gegen die Eintragung einer Marke (§§ 42, 43, 9, 12 MarkenG)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 11
+  },
+  {
    "id": "chapter:k16c",
    "type": "chapter",
    "label": "NS Schema 2: Beschwerde zum BPatG (§§ 66 ff. MarkenG) / Erinnerung (§ 64), mit Wiedereinsetzung (§ 91)",
@@ -107694,6 +107703,15 @@
    "order": 12
   },
   {
+   "id": "unit:k16c-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Beschwerde zum BPatG (§§ 66 ff. MarkenG) / Erinnerung (§ 64), mit Wiedereinsetzung (§ 91)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 2 (Beschwerde zum BPatG (§§ 66 ff. MarkenG) / Erinnerung (§ 64), mit Wiedereinsetzung (§ 91)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 13
+  },
+  {
    "id": "chapter:k16d",
    "type": "chapter",
    "label": "NS Schema 3: Nichtbenutzungseinrede und rechtserhaltende Benutzung (§ 43 Abs. 1, § 26, § 25, § 49 MarkenG; Art. 18 UMV)",
@@ -107743,6 +107761,15 @@
    "level": 0,
    "frage": "",
    "order": 5
+  },
+  {
+   "id": "unit:k16d-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Nichtbenutzungseinrede und rechtserhaltende Benutzung (§ 43 Abs. 1, § 26, § 25, § 49 MarkenG; Art. 18 UMV)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 3 (Nichtbenutzungseinrede und rechtserhaltende Benutzung (§ 43 Abs. 1, § 26, § 25, § 49 MarkenG; Art. 18 UMV)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 6
   },
   {
    "id": "chapter:k16e",
@@ -107823,6 +107850,69 @@
    "order": 8
   },
   {
+   "id": "unit:k16e-k0",
+   "type": "unit",
+   "label": "Marke / markenfähiges Zeichen",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Marke / markenfähiges Zeichen“. [G]",
+   "order": 9
+  },
+  {
+   "id": "unit:k16e-k1",
+   "type": "unit",
+   "label": "Entstehung des Markenschutzes",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Entstehung des Markenschutzes“. [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:k16e-k2",
+   "type": "unit",
+   "label": "Verkehrsgeltung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Verkehrsgeltung“. [R]",
+   "order": 11
+  },
+  {
+   "id": "unit:k16e-k3",
+   "type": "unit",
+   "label": "Geschäftliche Bezeichnungen / Unternehmenskennzeichen",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Geschäftliche Bezeichnungen / Unternehmenskennzeichen“. [G]",
+   "order": 12
+  },
+  {
+   "id": "unit:k16e-k4",
+   "type": "unit",
+   "label": "Zeitrang",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Zeitrang“. [G]",
+   "order": 13
+  },
+  {
+   "id": "unit:k16e-k5",
+   "type": "unit",
+   "label": "Inhaberschaft",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Inhaberschaft“. [G]",
+   "order": 14
+  },
+  {
+   "id": "unit:k16e-k6",
+   "type": "unit",
+   "label": "Vermutung der Rechtsinhaberschaft / Rechtsnachfolger im Verfahren",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vermutung der Rechtsinhaberschaft / Rechtsnachfolger im Verfahren“. [G]",
+   "order": 15
+  },
+  {
    "id": "chapter:k16f",
    "type": "chapter",
    "label": "NS Definitionen: Absolute Schutzhindernisse und Löschungsgründe",
@@ -107899,6 +107989,60 @@
    "level": 1,
    "frage": "Was bedeutet „Agentenmarke“? [G]",
    "order": 8
+  },
+  {
+   "id": "unit:k16f-k0",
+   "type": "unit",
+   "label": "Unterscheidungskraft",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Unterscheidungskraft“. [R]",
+   "order": 9
+  },
+  {
+   "id": "unit:k16f-k1",
+   "type": "unit",
+   "label": "Beschreibende Angaben",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Beschreibende Angaben“. [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:k16f-k2",
+   "type": "unit",
+   "label": "Gattungsbezeichnung / übliche Bezeichnung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Gattungsbezeichnung / übliche Bezeichnung“. [G]",
+   "order": 11
+  },
+  {
+   "id": "unit:k16f-k3",
+   "type": "unit",
+   "label": "Verkehrsdurchsetzung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Verkehrsdurchsetzung“. [G]",
+   "order": 12
+  },
+  {
+   "id": "unit:k16f-k4",
+   "type": "unit",
+   "label": "Bösgläubige Anmeldung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Bösgläubige Anmeldung“. [R]",
+   "order": 13
+  },
+  {
+   "id": "unit:k16f-k5",
+   "type": "unit",
+   "label": "Agentenmarke",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Agentenmarke“. [G]",
+   "order": 14
   },
   {
    "id": "chapter:k16g",
@@ -108087,6 +108231,105 @@
    "order": 20
   },
   {
+   "id": "unit:k16g-k0",
+   "type": "unit",
+   "label": "Doppelidentität",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Doppelidentität“. [G]",
+   "order": 21
+  },
+  {
+   "id": "unit:k16g-k1",
+   "type": "unit",
+   "label": "Verwechslungsgefahr / Wechselwirkung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Verwechslungsgefahr / Wechselwirkung“. [R]",
+   "order": 22
+  },
+  {
+   "id": "unit:k16g-k2",
+   "type": "unit",
+   "label": "Gedankliches In-Verbindung-Bringen",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Gedankliches In-Verbindung-Bringen“. [R]",
+   "order": 23
+  },
+  {
+   "id": "unit:k16g-k3",
+   "type": "unit",
+   "label": "Waren-/Dienstleistungsähnlichkeit",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Waren-/Dienstleistungsähnlichkeit“. [R]",
+   "order": 24
+  },
+  {
+   "id": "unit:k16g-k4",
+   "type": "unit",
+   "label": "Kennzeichnungskraft",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Kennzeichnungskraft“. [R]",
+   "order": 25
+  },
+  {
+   "id": "unit:k16g-k5",
+   "type": "unit",
+   "label": "Maßgeblicher Verkehrskreis / Durchschnittsverbraucher",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Maßgeblicher Verkehrskreis / Durchschnittsverbraucher“. [R]",
+   "order": 26
+  },
+  {
+   "id": "unit:k16g-k6",
+   "type": "unit",
+   "label": "Zeichenähnlichkeit / Gesamteindruck / Prägung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Zeichenähnlichkeit / Gesamteindruck / Prägung“. [R]",
+   "order": 27
+  },
+  {
+   "id": "unit:k16g-k7",
+   "type": "unit",
+   "label": "Neutralisierung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Neutralisierung“. [R]",
+   "order": 28
+  },
+  {
+   "id": "unit:k16g-k8",
+   "type": "unit",
+   "label": "Komplexe Markenähnlichkeit",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Komplexe Markenähnlichkeit“. [R]",
+   "order": 29
+  },
+  {
+   "id": "unit:k16g-k9",
+   "type": "unit",
+   "label": "Bekannte Marke",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Bekannte Marke“. [R]",
+   "order": 30
+  },
+  {
+   "id": "unit:k16g-k10",
+   "type": "unit",
+   "label": "Ältere nicht eingetragene Rechte im Widerspruch/Nichtigkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Ältere nicht eingetragene Rechte im Widerspruch/Nichtigkeit“. [G]",
+   "order": 31
+  },
+  {
    "id": "chapter:k16h",
    "type": "chapter",
    "label": "NS Definitionen: Benutzung",
@@ -108165,6 +108408,51 @@
    "order": 8
   },
   {
+   "id": "unit:k16h-k0",
+   "type": "unit",
+   "label": "Ernsthafte (rechtserhaltende) Benutzung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Ernsthafte (rechtserhaltende) Benutzung“. [R]",
+   "order": 9
+  },
+  {
+   "id": "unit:k16h-k1",
+   "type": "unit",
+   "label": "Benutzung mit Zustimmung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Benutzung mit Zustimmung“. [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:k16h-k2",
+   "type": "unit",
+   "label": "Benutzung in abweichender Form",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Benutzung in abweichender Form“. [G]",
+   "order": 11
+  },
+  {
+   "id": "unit:k16h-k3",
+   "type": "unit",
+   "label": "Benutzungsschonfrist",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Benutzungsschonfrist“. [R]",
+   "order": 12
+  },
+  {
+   "id": "unit:k16h-k4",
+   "type": "unit",
+   "label": "Teilbenutzung / „erweiterte Minimallösung“",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Teilbenutzung / „erweiterte Minimallösung““. [R]",
+   "order": 13
+  },
+  {
    "id": "chapter:k16i",
    "type": "chapter",
    "label": "NS Definitionen: Verletzung (ergänzend, 4 Klausuren)",
@@ -108232,6 +108520,42 @@
    "level": 2,
    "frage": "Welcher Begriff ist so definiert? „Eine unberechtigte Verwarnung aus einem Kennzeichenrecht kann ein rechtswidriger und schuldhafter Eingriff in den eingerichteten und ausgeübten Gewerbebetrieb sein (§ 823 Abs. 1 BGB) und zu Schadensersatz verpflichten (BGH, Beschl. v. 15.07.2005 – GSZ 1/04) …“",
    "order": 7
+  },
+  {
+   "id": "unit:k16i-k0",
+   "type": "unit",
+   "label": "Benutzung im geschäftlichen Verkehr",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Benutzung im geschäftlichen Verkehr“. [R]",
+   "order": 8
+  },
+  {
+   "id": "unit:k16i-k1",
+   "type": "unit",
+   "label": "Markenmäßige Benutzung / Beeinträchtigung der Herkunftsfunktion",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Markenmäßige Benutzung / Beeinträchtigung der Herkunftsfunktion“. [R]",
+   "order": 9
+  },
+  {
+   "id": "unit:k16i-k2",
+   "type": "unit",
+   "label": "Schranke beschreibende Benutzung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Schranke beschreibende Benutzung“. [G]",
+   "order": 10
+  },
+  {
+   "id": "unit:k16i-k3",
+   "type": "unit",
+   "label": "Unberechtigte Schutzrechtsverwarnung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Unberechtigte Schutzrechtsverwarnung“. [R]",
+   "order": 11
   },
   {
    "id": "chapter:k16j",
@@ -108355,6 +108679,78 @@
    "level": 2,
    "frage": "Welcher Begriff ist so definiert? „Es bedarf „stets besonderer Umstände“, insbesondere eines Verhaltens, das mit der prozessualen Sorgfalt nicht zu vereinbaren ist. Beispiel: Interessen werden in einer nach anerkannten Beurteilungsgesichtspunkten aussichtslosen Situation durchgesetzt, etwa ein …“",
    "order": 13
+  },
+  {
+   "id": "unit:k16j-k0",
+   "type": "unit",
+   "label": "Zustellung durch Einschreiben",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Zustellung durch Einschreiben“. [G]",
+   "order": 14
+  },
+  {
+   "id": "unit:k16j-k1",
+   "type": "unit",
+   "label": "Öffentliche Zustellung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Öffentliche Zustellung“. [G]",
+   "order": 15
+  },
+  {
+   "id": "unit:k16j-k2",
+   "type": "unit",
+   "label": "Fristberechnung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Fristberechnung“. [G]",
+   "order": 16
+  },
+  {
+   "id": "unit:k16j-k3",
+   "type": "unit",
+   "label": "Wiedereinsetzung „ohne Verschulden“",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Wiedereinsetzung „ohne Verschulden““. [R]",
+   "order": 17
+  },
+  {
+   "id": "unit:k16j-k4",
+   "type": "unit",
+   "label": "Beschwer",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Beschwer“. [R]",
+   "order": 18
+  },
+  {
+   "id": "unit:k16j-k5",
+   "type": "unit",
+   "label": "Unselbständige Anschlussbeschwerde",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Unselbständige Anschlussbeschwerde“. [R]",
+   "order": 19
+  },
+  {
+   "id": "unit:k16j-k6",
+   "type": "unit",
+   "label": "Wesentlicher Verfahrensmangel",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Wesentlicher Verfahrensmangel“. [R]",
+   "order": 20
+  },
+  {
+   "id": "unit:k16j-k7",
+   "type": "unit",
+   "label": "Kostenauferlegung aus Billigkeit",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Kostenauferlegung aus Billigkeit“. [R]",
+   "order": 21
   },
   {
    "id": "course:p00",
@@ -113355,6 +113751,15 @@
    "order": 16
   },
   {
+   "id": "unit:d04b-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Rechtsbeständigkeit eines Designs / Erfolgsaussichten eines Nichtigkeitsangriffs",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 1 (Rechtsbeständigkeit eines Designs / Erfolgsaussichten eines Nichtigkeitsangriffs): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 17
+  },
+  {
    "id": "chapter:d04c",
    "type": "chapter",
    "label": "RP1 Schema 2: Verletzung eines Designs / Ansprüche des Rechtsinhabers",
@@ -113577,6 +113982,15 @@
    "order": 24
   },
   {
+   "id": "unit:d04c-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Verletzung eines Designs / Ansprüche des Rechtsinhabers",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 2 (Verletzung eines Designs / Ansprüche des Rechtsinhabers): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 25
+  },
+  {
    "id": "chapter:d04d",
    "type": "chapter",
    "label": "RP1 Schema 3: Erlangung von Designschutz / Analyse der Schutzrechtslage (Beratung „was können wir noch schützen?“)",
@@ -113716,6 +114130,15 @@
    "level": 2,
    "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „F. Aufrechterhaltung / Verwaltung“?",
    "order": 15
+  },
+  {
+   "id": "unit:d04d-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Erlangung von Designschutz / Analyse der Schutzrechtslage (Beratung „was können wir noch schützen?“)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 3 (Erlangung von Designschutz / Analyse der Schutzrechtslage (Beratung „was können wir noch schützen?“)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 16
   },
   {
    "id": "chapter:d04e",
@@ -114126,6 +114549,312 @@
    "order": 43
   },
   {
+   "id": "unit:d04f-k0",
+   "type": "unit",
+   "label": "Design (DE)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Design (DE)“. [G]",
+   "order": 44
+  },
+  {
+   "id": "unit:d04f-k1",
+   "type": "unit",
+   "label": "Geschmacksmuster (EU)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Geschmacksmuster (EU)“. [G]",
+   "order": 45
+  },
+  {
+   "id": "unit:d04f-k2",
+   "type": "unit",
+   "label": "Erzeugnis",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Erzeugnis“. [G]",
+   "order": 46
+  },
+  {
+   "id": "unit:d04f-k3",
+   "type": "unit",
+   "label": "Komplexes Erzeugnis",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Komplexes Erzeugnis“. [G]",
+   "order": 47
+  },
+  {
+   "id": "unit:d04f-k4",
+   "type": "unit",
+   "label": "Bestimmungsgemäße Verwendung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Bestimmungsgemäße Verwendung“. [G]",
+   "order": 48
+  },
+  {
+   "id": "unit:d04f-k5",
+   "type": "unit",
+   "label": "Rechtsinhaber",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Rechtsinhaber“. [G]",
+   "order": 49
+  },
+  {
+   "id": "unit:d04f-k6",
+   "type": "unit",
+   "label": "Neuheit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Neuheit“. [G]",
+   "order": 50
+  },
+  {
+   "id": "unit:d04f-k7",
+   "type": "unit",
+   "label": "Eigenart",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Eigenart“. [G]",
+   "order": 51
+  },
+  {
+   "id": "unit:d04f-k8",
+   "type": "unit",
+   "label": "Offenbarung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Offenbarung“. [G]",
+   "order": 52
+  },
+  {
+   "id": "unit:d04f-k9",
+   "type": "unit",
+   "label": "„Betreffender Sektor“ (Fachkreise)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „„Betreffender Sektor“ (Fachkreise)“. [R]",
+   "order": 53
+  },
+  {
+   "id": "unit:d04f-k10",
+   "type": "unit",
+   "label": "Neuheitsschonfrist",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Neuheitsschonfrist“. [G]",
+   "order": 54
+  },
+  {
+   "id": "unit:d04f-k11",
+   "type": "unit",
+   "label": "Informierter Benutzer",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Informierter Benutzer“. [R]",
+   "order": 55
+  },
+  {
+   "id": "unit:d04f-k12",
+   "type": "unit",
+   "label": "Gesamteindruck / „déjà-vu“",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Gesamteindruck / „déjà-vu““. [R]",
+   "order": 56
+  },
+  {
+   "id": "unit:d04f-k13",
+   "type": "unit",
+   "label": "Grad der Gestaltungsfreiheit",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Grad der Gestaltungsfreiheit“. [R]",
+   "order": 57
+  },
+  {
+   "id": "unit:d04f-k14",
+   "type": "unit",
+   "label": "Wechselwirkung / Musterdichte",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Wechselwirkung / Musterdichte“. [R]",
+   "order": 58
+  },
+  {
+   "id": "unit:d04f-k15",
+   "type": "unit",
+   "label": "Schutzumfang (Bemessung)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Schutzumfang (Bemessung)“. [R]",
+   "order": 59
+  },
+  {
+   "id": "unit:d04f-k16",
+   "type": "unit",
+   "label": "Schutzumfang (Gesetz)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Schutzumfang (Gesetz)“. [G]",
+   "order": 60
+  },
+  {
+   "id": "unit:d04f-k17",
+   "type": "unit",
+   "label": "Vorbekannter Formenschatz",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Vorbekannter Formenschatz“. [R]",
+   "order": 61
+  },
+  {
+   "id": "unit:d04f-k18",
+   "type": "unit",
+   "label": "Schutzgegenstand",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Schutzgegenstand“. [G]",
+   "order": 62
+  },
+  {
+   "id": "unit:d04f-k19",
+   "type": "unit",
+   "label": "Einheitlicher Schutzgegenstand",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Einheitlicher Schutzgegenstand“. [R]",
+   "order": 63
+  },
+  {
+   "id": "unit:d04f-k20",
+   "type": "unit",
+   "label": "Ausschließlich technisch bedingt",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Ausschließlich technisch bedingt“. [R]",
+   "order": 64
+  },
+  {
+   "id": "unit:d04f-k21",
+   "type": "unit",
+   "label": "Must-fit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Must-fit“. [G]",
+   "order": 65
+  },
+  {
+   "id": "unit:d04f-k22",
+   "type": "unit",
+   "label": "Sichtbarkeit von Bauelementen",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Sichtbarkeit von Bauelementen“. [G]",
+   "order": 66
+  },
+  {
+   "id": "unit:d04f-k23",
+   "type": "unit",
+   "label": "Reparaturklausel",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Reparaturklausel“. [G]",
+   "order": 67
+  },
+  {
+   "id": "unit:d04f-k24",
+   "type": "unit",
+   "label": "Nicht eingetragenes GGM",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Nicht eingetragenes GGM“. [G]",
+   "order": 68
+  },
+  {
+   "id": "unit:d04f-k25",
+   "type": "unit",
+   "label": "Nachahmung (beim nicht eingetragenen GGM)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Nachahmung (beim nicht eingetragenen GGM)“. [G]",
+   "order": 69
+  },
+  {
+   "id": "unit:d04f-k26",
+   "type": "unit",
+   "label": "Benutzung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Benutzung“. [G]",
+   "order": 70
+  },
+  {
+   "id": "unit:d04f-k27",
+   "type": "unit",
+   "label": "Erschöpfung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Erschöpfung“. [G]",
+   "order": 71
+  },
+  {
+   "id": "unit:d04f-k28",
+   "type": "unit",
+   "label": "Vorbenutzungsrecht",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vorbenutzungsrecht“. [G]",
+   "order": 72
+  },
+  {
+   "id": "unit:d04f-k29",
+   "type": "unit",
+   "label": "Vermutung der Rechtsgültigkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vermutung der Rechtsgültigkeit“. [G]",
+   "order": 73
+  },
+  {
+   "id": "unit:d04f-k30",
+   "type": "unit",
+   "label": "Recht auf das Design / Arbeitnehmerdesign",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Recht auf das Design / Arbeitnehmerdesign“. [G]",
+   "order": 74
+  },
+  {
+   "id": "unit:d04f-k31",
+   "type": "unit",
+   "label": "Formelle Berechtigung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Formelle Berechtigung“. [G]",
+   "order": 75
+  },
+  {
+   "id": "unit:d04f-k32",
+   "type": "unit",
+   "label": "Sammelanmeldung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Sammelanmeldung“. [G]",
+   "order": 76
+  },
+  {
+   "id": "unit:d04f-k33",
+   "type": "unit",
+   "label": "Anmeldetag",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Anmeldetag“. [G]",
+   "order": 77
+  },
+  {
    "id": "chapter:d04g",
    "type": "chapter",
    "label": "RP1 Definitionen: Allgemeine Begriffe (Anspruchs- und Verfahrensrecht)",
@@ -114274,6 +115003,96 @@
    "level": 1,
    "frage": "Was bedeutet „Unverzüglich“? [G]",
    "order": 16
+  },
+  {
+   "id": "unit:d04g-k0",
+   "type": "unit",
+   "label": "Wiederholungsgefahr",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Wiederholungsgefahr“. [R]",
+   "order": 17
+  },
+  {
+   "id": "unit:d04g-k1",
+   "type": "unit",
+   "label": "Erstbegehungsgefahr",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Erstbegehungsgefahr“. [R]",
+   "order": 18
+  },
+  {
+   "id": "unit:d04g-k2",
+   "type": "unit",
+   "label": "Fahrlässigkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Fahrlässigkeit“. [G]",
+   "order": 19
+  },
+  {
+   "id": "unit:d04g-k3",
+   "type": "unit",
+   "label": "Vorsatz",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Vorsatz“. [R]",
+   "order": 20
+  },
+  {
+   "id": "unit:d04g-k4",
+   "type": "unit",
+   "label": "Lizenzanalogie / Verletzergewinn",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Lizenzanalogie / Verletzergewinn“. [G]",
+   "order": 21
+  },
+  {
+   "id": "unit:d04g-k5",
+   "type": "unit",
+   "label": "Abmahnung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Abmahnung“. [R]",
+   "order": 22
+  },
+  {
+   "id": "unit:d04g-k6",
+   "type": "unit",
+   "label": "Berechtigungsanfrage",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Berechtigungsanfrage“. [R]",
+   "order": 23
+  },
+  {
+   "id": "unit:d04g-k7",
+   "type": "unit",
+   "label": "Dringlichkeit (Verfügungsgrund)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Dringlichkeit (Verfügungsgrund)“. [R]",
+   "order": 24
+  },
+  {
+   "id": "unit:d04g-k8",
+   "type": "unit",
+   "label": "Sofortiges Anerkenntnis",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Sofortiges Anerkenntnis“. [G]",
+   "order": 25
+  },
+  {
+   "id": "unit:d04g-k9",
+   "type": "unit",
+   "label": "Unverzüglich",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Unverzüglich“. [G]",
+   "order": 26
   },
   {
    "id": "course:e01",
@@ -125397,6 +126216,15 @@
    "order": 18
   },
   {
+   "id": "unit:p08b-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Patentfähigkeit (Neuheit, erfinderische Tätigkeit) – PatG / EPÜ / GebrMG",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 1 (Patentfähigkeit (Neuheit, erfinderische Tätigkeit) – PatG / EPÜ / GebrMG): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 19
+  },
+  {
    "id": "chapter:p08c",
    "type": "chapter",
    "label": "TS Schema 2: Einspruch gegen ein deutsches Patent (§§ 59–62 PatG)",
@@ -125547,6 +126375,15 @@
    "order": 16
   },
   {
+   "id": "unit:p08c-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Einspruch gegen ein deutsches Patent (§§ 59–62 PatG)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 2 (Einspruch gegen ein deutsches Patent (§§ 59–62 PatG)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 17
+  },
+  {
    "id": "chapter:p08d",
    "type": "chapter",
    "label": "TS Schema 3: Wirksamkeit der Priorität (Art. 4 PVÜ, §§ 40, 41 PatG, Art. 87–89 EPÜ, § 6 GebrMG)",
@@ -125695,6 +126532,15 @@
    "level": 2,
    "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „5. Dieselbe Erfindung“?",
    "order": 16
+  },
+  {
+   "id": "unit:p08d-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Wirksamkeit der Priorität (Art. 4 PVÜ, §§ 40, 41 PatG, Art. 87–89 EPÜ, § 6 GebrMG)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 3 (Wirksamkeit der Priorität (Art. 4 PVÜ, §§ 40, 41 PatG, Art. 87–89 EPÜ, § 6 GebrMG)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 17
   },
   {
    "id": "chapter:p08e",
@@ -125919,6 +126765,168 @@
    "order": 24
   },
   {
+   "id": "unit:p08e-k0",
+   "type": "unit",
+   "label": "Patentfähige Erfindung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Patentfähige Erfindung“. [G]",
+   "order": 25
+  },
+  {
+   "id": "unit:p08e-k1",
+   "type": "unit",
+   "label": "Erfindung / Technik",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Erfindung / Technik“. [R]",
+   "order": 26
+  },
+  {
+   "id": "unit:p08e-k2",
+   "type": "unit",
+   "label": "„als solche“",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „„als solche““. [G]",
+   "order": 27
+  },
+  {
+   "id": "unit:p08e-k3",
+   "type": "unit",
+   "label": "Neuheit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Neuheit“. [G]",
+   "order": 28
+  },
+  {
+   "id": "unit:p08e-k4",
+   "type": "unit",
+   "label": "Stand der Technik (Patent)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Stand der Technik (Patent)“. [G]",
+   "order": 29
+  },
+  {
+   "id": "unit:p08e-k5",
+   "type": "unit",
+   "label": "Ältere Rechte (fiktiver SdT)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Ältere Rechte (fiktiver SdT)“. [G]",
+   "order": 30
+  },
+  {
+   "id": "unit:p08e-k6",
+   "type": "unit",
+   "label": "Stand der Technik (GebrM)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Stand der Technik (GebrM)“. [G]",
+   "order": 31
+  },
+  {
+   "id": "unit:p08e-k7",
+   "type": "unit",
+   "label": "Neuheitsschonfrist GebrM",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Neuheitsschonfrist GebrM“. [G]",
+   "order": 32
+  },
+  {
+   "id": "unit:p08e-k8",
+   "type": "unit",
+   "label": "Unschädliche Offenbarung (Patent)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Unschädliche Offenbarung (Patent)“. [G]",
+   "order": 33
+  },
+  {
+   "id": "unit:p08e-k9",
+   "type": "unit",
+   "label": "Öffentlich zugänglich / Öffentlichkeit",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Öffentlich zugänglich / Öffentlichkeit“. [R]",
+   "order": 34
+  },
+  {
+   "id": "unit:p08e-k10",
+   "type": "unit",
+   "label": "Offenkundige Vorbenutzung (Darlegung)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Offenkundige Vorbenutzung (Darlegung)“. [R]",
+   "order": 35
+  },
+  {
+   "id": "unit:p08e-k11",
+   "type": "unit",
+   "label": "Offenbarung („unmittelbar und eindeutig“)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Offenbarung („unmittelbar und eindeutig“)“. [R]",
+   "order": 36
+  },
+  {
+   "id": "unit:p08e-k12",
+   "type": "unit",
+   "label": "Erfinderische Tätigkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Erfinderische Tätigkeit“. [G]",
+   "order": 37
+  },
+  {
+   "id": "unit:p08e-k13",
+   "type": "unit",
+   "label": "Erfinderischer Schritt (GebrM)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Erfinderischer Schritt (GebrM)“. [R]",
+   "order": 38
+  },
+  {
+   "id": "unit:p08e-k14",
+   "type": "unit",
+   "label": "Fachmann",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Fachmann“. [R]",
+   "order": 39
+  },
+  {
+   "id": "unit:p08e-k15",
+   "type": "unit",
+   "label": "Gewerbliche Anwendbarkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Gewerbliche Anwendbarkeit“. [G]",
+   "order": 40
+  },
+  {
+   "id": "unit:p08e-k16",
+   "type": "unit",
+   "label": "Medizinische Indikation (Stoffschutz)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Medizinische Indikation (Stoffschutz)“. [G]",
+   "order": 41
+  },
+  {
+   "id": "unit:p08e-k17",
+   "type": "unit",
+   "label": "Ausführbarkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Ausführbarkeit“. [G]",
+   "order": 42
+  },
+  {
    "id": "chapter:p08f",
    "type": "chapter",
    "label": "TS Definitionen: Einspruch (Schema 2)",
@@ -126033,6 +127041,96 @@
    "order": 12
   },
   {
+   "id": "unit:p08f-k0",
+   "type": "unit",
+   "label": "Einspruchsfrist / -berechtigung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Einspruchsfrist / -berechtigung“. [G]",
+   "order": 13
+  },
+  {
+   "id": "unit:p08f-k1",
+   "type": "unit",
+   "label": "Widerrufsgründe",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Widerrufsgründe“. [G]",
+   "order": 14
+  },
+  {
+   "id": "unit:p08f-k2",
+   "type": "unit",
+   "label": "Substantiierung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Substantiierung“. [R]",
+   "order": 15
+  },
+  {
+   "id": "unit:p08f-k3",
+   "type": "unit",
+   "label": "Widerrechtliche Entnahme",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Widerrechtliche Entnahme“. [G]",
+   "order": 16
+  },
+  {
+   "id": "unit:p08f-k4",
+   "type": "unit",
+   "label": "Unzulässige Erweiterung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Unzulässige Erweiterung“. [G]",
+   "order": 17
+  },
+  {
+   "id": "unit:p08f-k5",
+   "type": "unit",
+   "label": "Beitritt",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Beitritt“. [G]",
+   "order": 18
+  },
+  {
+   "id": "unit:p08f-k6",
+   "type": "unit",
+   "label": "„Einspruch gilt als nicht erhoben“",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „„Einspruch gilt als nicht erhoben““. [G]",
+   "order": 19
+  },
+  {
+   "id": "unit:p08f-k7",
+   "type": "unit",
+   "label": "Nachanmelderecht",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Nachanmelderecht“. [G]",
+   "order": 20
+  },
+  {
+   "id": "unit:p08f-k8",
+   "type": "unit",
+   "label": "Fortsetzung von Amts wegen",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Fortsetzung von Amts wegen“. [G]",
+   "order": 21
+  },
+  {
+   "id": "unit:p08f-k9",
+   "type": "unit",
+   "label": "Beschwer",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Beschwer“. [R]",
+   "order": 22
+  },
+  {
    "id": "chapter:p08g",
    "type": "chapter",
    "label": "TS Definitionen: Priorität (Schema 3)",
@@ -126127,6 +127225,87 @@
    "level": 1,
    "frage": "Was bedeutet „Mehrfach-/Teilpriorität“? [G]",
    "order": 10
+  },
+  {
+   "id": "unit:p08g-k0",
+   "type": "unit",
+   "label": "Prioritätsrecht (Unionspriorität)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Prioritätsrecht (Unionspriorität)“. [G]",
+   "order": 11
+  },
+  {
+   "id": "unit:p08g-k1",
+   "type": "unit",
+   "label": "Vorschriftsmäßige Hinterlegung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vorschriftsmäßige Hinterlegung“. [G]",
+   "order": 12
+  },
+  {
+   "id": "unit:p08g-k2",
+   "type": "unit",
+   "label": "Prioritätswirkung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Prioritätswirkung“. [G]",
+   "order": 13
+  },
+  {
+   "id": "unit:p08g-k3",
+   "type": "unit",
+   "label": "Prioritätsfrist",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Prioritätsfrist“. [G]",
+   "order": 14
+  },
+  {
+   "id": "unit:p08g-k4",
+   "type": "unit",
+   "label": "Innere Priorität",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Innere Priorität“. [G]",
+   "order": 15
+  },
+  {
+   "id": "unit:p08g-k5",
+   "type": "unit",
+   "label": "Rücknahmefiktion",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Rücknahmefiktion“. [G]",
+   "order": 16
+  },
+  {
+   "id": "unit:p08g-k6",
+   "type": "unit",
+   "label": "„Dieselbe Erfindung“",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „„Dieselbe Erfindung““. [R]",
+   "order": 17
+  },
+  {
+   "id": "unit:p08g-k7",
+   "type": "unit",
+   "label": "Erstanmeldung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Erstanmeldung“. [G]",
+   "order": 18
+  },
+  {
+   "id": "unit:p08g-k8",
+   "type": "unit",
+   "label": "Mehrfach-/Teilpriorität",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Mehrfach-/Teilpriorität“. [G]",
+   "order": 19
   },
   {
    "id": "chapter:p08h",
@@ -126360,6 +127539,195 @@
    "order": 25
   },
   {
+   "id": "unit:p08h-k0",
+   "type": "unit",
+   "label": "Recht auf das Patent",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Recht auf das Patent“. [G]",
+   "order": 26
+  },
+  {
+   "id": "unit:p08h-k1",
+   "type": "unit",
+   "label": "Anmelderfiktion",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Anmelderfiktion“. [G]",
+   "order": 27
+  },
+  {
+   "id": "unit:p08h-k2",
+   "type": "unit",
+   "label": "Vindikation",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vindikation“. [G]",
+   "order": 28
+  },
+  {
+   "id": "unit:p08h-k3",
+   "type": "unit",
+   "label": "Miterfinder",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Miterfinder“. [R]",
+   "order": 29
+  },
+  {
+   "id": "unit:p08h-k4",
+   "type": "unit",
+   "label": "Diensterfindung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Diensterfindung“. [G]",
+   "order": 30
+  },
+  {
+   "id": "unit:p08h-k5",
+   "type": "unit",
+   "label": "Wiedereinsetzung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Wiedereinsetzung“. [G]",
+   "order": 31
+  },
+  {
+   "id": "unit:p08h-k6",
+   "type": "unit",
+   "label": "Weiterbehandlung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Weiterbehandlung“. [G]",
+   "order": 32
+  },
+  {
+   "id": "unit:p08h-k7",
+   "type": "unit",
+   "label": "Weiterbenutzungsrecht",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Weiterbenutzungsrecht“. [G]",
+   "order": 33
+  },
+  {
+   "id": "unit:p08h-k8",
+   "type": "unit",
+   "label": "Vorbenutzungsrecht",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vorbenutzungsrecht“. [G]",
+   "order": 34
+  },
+  {
+   "id": "unit:p08h-k9",
+   "type": "unit",
+   "label": "Benutzungshandlungen",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Benutzungshandlungen“. [G]",
+   "order": 35
+  },
+  {
+   "id": "unit:p08h-k10",
+   "type": "unit",
+   "label": "Mittelbare Patentverletzung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Mittelbare Patentverletzung“. [G]",
+   "order": 36
+  },
+  {
+   "id": "unit:p08h-k11",
+   "type": "unit",
+   "label": "Schutzbereich",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Schutzbereich“. [G]",
+   "order": 37
+  },
+  {
+   "id": "unit:p08h-k12",
+   "type": "unit",
+   "label": "Äquivalenz",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Äquivalenz“. [R]",
+   "order": 38
+  },
+  {
+   "id": "unit:p08h-k13",
+   "type": "unit",
+   "label": "Erschöpfung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Erschöpfung“. [R]",
+   "order": 39
+  },
+  {
+   "id": "unit:p08h-k14",
+   "type": "unit",
+   "label": "Entschädigungsanspruch",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Entschädigungsanspruch“. [G]",
+   "order": 40
+  },
+  {
+   "id": "unit:p08h-k15",
+   "type": "unit",
+   "label": "Unterlassung / Schadensersatz",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Unterlassung / Schadensersatz“. [G]",
+   "order": 41
+  },
+  {
+   "id": "unit:p08h-k16",
+   "type": "unit",
+   "label": "Berechtigungsanfrage vs. Abmahnung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Berechtigungsanfrage vs. Abmahnung“. [R]",
+   "order": 42
+  },
+  {
+   "id": "unit:p08h-k17",
+   "type": "unit",
+   "label": "Abzweigung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Abzweigung“. [G]",
+   "order": 43
+  },
+  {
+   "id": "unit:p08h-k18",
+   "type": "unit",
+   "label": "Löschungsgründe GebrM",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Löschungsgründe GebrM“. [G]",
+   "order": 44
+  },
+  {
+   "id": "unit:p08h-k19",
+   "type": "unit",
+   "label": "Teilanmeldung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Teilanmeldung“. [G]",
+   "order": 45
+  },
+  {
+   "id": "unit:p08h-k20",
+   "type": "unit",
+   "label": "Rechtliches Gehör",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Rechtliches Gehör“. [G]",
+   "order": 46
+  },
+  {
    "id": "course:p09",
    "type": "course",
    "label": "RP2 auswendig: Schemata und Definitionen",
@@ -126523,6 +127891,15 @@
    "level": 2,
    "frage": "Schema 1: Welcher Prüfungspunkt folgt auf „D. Hilfsansprüche: Auskunft und Rechnungslegung“?",
    "order": 12
+  },
+  {
+   "id": "unit:p09b-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Anspruch auf angemessene Vergütung, § 9 Abs. 1 ArbnErfG (Grund und Höhe)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 1 (Anspruch auf angemessene Vergütung, § 9 Abs. 1 ArbnErfG (Grund und Höhe)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 13
   },
   {
    "id": "chapter:p09c",
@@ -126693,6 +128070,15 @@
    "order": 18
   },
   {
+   "id": "unit:p09c-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Rechtszuordnung der Erfindung – Diensterfindung, Meldung, Inanspruchnahme, Freiwerden",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 2 (Rechtszuordnung der Erfindung – Diensterfindung, Meldung, Inanspruchnahme, Freiwerden): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 19
+  },
+  {
    "id": "chapter:p09d",
    "type": "chapter",
    "label": "RP2 Schema 3: Wirksamkeit, Bindung und Korrektur einer Vergütungsregelung (§§ 12, 22, 23 ArbnErfG)",
@@ -126823,6 +128209,15 @@
    "level": 2,
    "frage": "Schema 3: Welcher Prüfungspunkt folgt auf „V. Abgrenzung“?",
    "order": 14
+  },
+  {
+   "id": "unit:p09d-k",
+   "type": "unit",
+   "label": "Schema aus dem Kopf: Wirksamkeit, Bindung und Korrektur einer Vergütungsregelung (§§ 12, 22, 23 ArbnErfG)",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Schema 3 (Wirksamkeit, Bindung und Korrektur einer Vergütungsregelung (§§ 12, 22, 23 ArbnErfG)): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge.",
+   "order": 15
   },
   {
    "id": "chapter:p09e",
@@ -127111,6 +128506,240 @@
    "level": 1,
    "frage": "Was bedeutet „Arbeitnehmer-Design“? [G]",
    "order": 28
+  },
+  {
+   "id": "unit:p09g-k0",
+   "type": "unit",
+   "label": "Arbeitnehmer",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Arbeitnehmer“. [G]",
+   "order": 29
+  },
+  {
+   "id": "unit:p09g-k1",
+   "type": "unit",
+   "label": "Erfindung i.S.d. ArbnErfG",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Erfindung i.S.d. ArbnErfG“. [G]",
+   "order": 30
+  },
+  {
+   "id": "unit:p09g-k2",
+   "type": "unit",
+   "label": "Technischer Verbesserungsvorschlag",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Technischer Verbesserungsvorschlag“. [G]",
+   "order": 31
+  },
+  {
+   "id": "unit:p09g-k3",
+   "type": "unit",
+   "label": "Qualifizierter TVV",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Qualifizierter TVV“. [G]",
+   "order": 32
+  },
+  {
+   "id": "unit:p09g-k4",
+   "type": "unit",
+   "label": "Diensterfindung (gebundene Erfindung)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Diensterfindung (gebundene Erfindung)“. [G]",
+   "order": 33
+  },
+  {
+   "id": "unit:p09g-k5",
+   "type": "unit",
+   "label": "Aufgaben- / Erfahrungserfindung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Aufgaben- / Erfahrungserfindung“. [R]",
+   "order": 34
+  },
+  {
+   "id": "unit:p09g-k6",
+   "type": "unit",
+   "label": "Freie Erfindung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Freie Erfindung“. [G]",
+   "order": 35
+  },
+  {
+   "id": "unit:p09g-k7",
+   "type": "unit",
+   "label": "Frei gewordene Diensterfindung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Frei gewordene Diensterfindung“. [G]",
+   "order": 36
+  },
+  {
+   "id": "unit:p09g-k8",
+   "type": "unit",
+   "label": "„Gemacht“ / fertige Erfindung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „„Gemacht“ / fertige Erfindung“. [R]",
+   "order": 37
+  },
+  {
+   "id": "unit:p09g-k9",
+   "type": "unit",
+   "label": "Ordnungsgemäße Meldung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Ordnungsgemäße Meldung“. [G]",
+   "order": 38
+  },
+  {
+   "id": "unit:p09g-k10",
+   "type": "unit",
+   "label": "Inanspruchnahme / Inanspruchnahmefiktion",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Inanspruchnahme / Inanspruchnahmefiktion“. [G]",
+   "order": 39
+  },
+  {
+   "id": "unit:p09g-k11",
+   "type": "unit",
+   "label": "Wirkung der Inanspruchnahme",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Wirkung der Inanspruchnahme“. [G]",
+   "order": 40
+  },
+  {
+   "id": "unit:p09g-k12",
+   "type": "unit",
+   "label": "Mitteilung freier Erfindung / Bestreiten",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Mitteilung freier Erfindung / Bestreiten“. [G]",
+   "order": 41
+  },
+  {
+   "id": "unit:p09g-k13",
+   "type": "unit",
+   "label": "Anbietungspflicht",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Anbietungspflicht“. [G]",
+   "order": 42
+  },
+  {
+   "id": "unit:p09g-k14",
+   "type": "unit",
+   "label": "Inlandsanmeldepflicht",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Inlandsanmeldepflicht“. [G]",
+   "order": 43
+  },
+  {
+   "id": "unit:p09g-k15",
+   "type": "unit",
+   "label": "Auslandsfreigabe",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Auslandsfreigabe“. [G]",
+   "order": 44
+  },
+  {
+   "id": "unit:p09g-k16",
+   "type": "unit",
+   "label": "Aufgabe von Schutzrechten",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Aufgabe von Schutzrechten“. [G]",
+   "order": 45
+  },
+  {
+   "id": "unit:p09g-k17",
+   "type": "unit",
+   "label": "Betriebsgeheimnis",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Betriebsgeheimnis“. [G]",
+   "order": 46
+  },
+  {
+   "id": "unit:p09g-k18",
+   "type": "unit",
+   "label": "Unabdingbarkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Unabdingbarkeit“. [G]",
+   "order": 47
+  },
+  {
+   "id": "unit:p09g-k19",
+   "type": "unit",
+   "label": "Leiharbeitnehmer als Erfinder",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Leiharbeitnehmer als Erfinder“. [G]",
+   "order": 48
+  },
+  {
+   "id": "unit:p09g-k20",
+   "type": "unit",
+   "label": "Hochschulerfindung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Hochschulerfindung“. [G]",
+   "order": 49
+  },
+  {
+   "id": "unit:p09g-k21",
+   "type": "unit",
+   "label": "Übergangsrecht",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Übergangsrecht“. [G]",
+   "order": 50
+  },
+  {
+   "id": "unit:p09g-k22",
+   "type": "unit",
+   "label": "Textform",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Textform“. [G]",
+   "order": 51
+  },
+  {
+   "id": "unit:p09g-k23",
+   "type": "unit",
+   "label": "Unverzüglich",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Unverzüglich“. [G]",
+   "order": 52
+  },
+  {
+   "id": "unit:p09g-k24",
+   "type": "unit",
+   "label": "Arbeitnehmer-Software",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Arbeitnehmer-Software“. [G]",
+   "order": 53
+  },
+  {
+   "id": "unit:p09g-k25",
+   "type": "unit",
+   "label": "Arbeitnehmer-Design",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Arbeitnehmer-Design“. [G]",
+   "order": 54
   },
   {
    "id": "chapter:p09h",
@@ -127407,6 +129036,213 @@
    "order": 32
   },
   {
+   "id": "unit:p09h-k0",
+   "type": "unit",
+   "label": "Angemessene Vergütung (Grund)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Angemessene Vergütung (Grund)“. [G]",
+   "order": 33
+  },
+  {
+   "id": "unit:p09h-k1",
+   "type": "unit",
+   "label": "Bemessungskriterien",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Bemessungskriterien“. [G]",
+   "order": 34
+  },
+  {
+   "id": "unit:p09h-k2",
+   "type": "unit",
+   "label": "Vergütungsformel",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vergütungsformel“. [RL]",
+   "order": 35
+  },
+  {
+   "id": "unit:p09h-k3",
+   "type": "unit",
+   "label": "Monopolprinzip",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Monopolprinzip“. [R]",
+   "order": 36
+  },
+  {
+   "id": "unit:p09h-k4",
+   "type": "unit",
+   "label": "Erfindungswert",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Erfindungswert“. [R]",
+   "order": 37
+  },
+  {
+   "id": "unit:p09h-k5",
+   "type": "unit",
+   "label": "Methoden der Ermittlung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Methoden der Ermittlung“. [RL]",
+   "order": 38
+  },
+  {
+   "id": "unit:p09h-k6",
+   "type": "unit",
+   "label": "Lizenzanalogie",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Lizenzanalogie“. [R]",
+   "order": 39
+  },
+  {
+   "id": "unit:p09h-k7",
+   "type": "unit",
+   "label": "Konkrete vs. abstrakte Lizenzanalogie",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Konkrete vs. abstrakte Lizenzanalogie“. [R]",
+   "order": 40
+  },
+  {
+   "id": "unit:p09h-k8",
+   "type": "unit",
+   "label": "Technisch-wirtschaftliche Bezugsgröße",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Technisch-wirtschaftliche Bezugsgröße“. [R]",
+   "order": 41
+  },
+  {
+   "id": "unit:p09h-k9",
+   "type": "unit",
+   "label": "Abstaffelung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Abstaffelung“. [RL]",
+   "order": 42
+  },
+  {
+   "id": "unit:p09h-k10",
+   "type": "unit",
+   "label": "Erfindungswert bei Lizenzeinnahmen",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Erfindungswert bei Lizenzeinnahmen“. [R]",
+   "order": 43
+  },
+  {
+   "id": "unit:p09h-k11",
+   "type": "unit",
+   "label": "Erfindungswert beim Verkauf",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Erfindungswert beim Verkauf“. [RL]",
+   "order": 44
+  },
+  {
+   "id": "unit:p09h-k12",
+   "type": "unit",
+   "label": "Austauschvertrag / Kreuzlizenz",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Austauschvertrag / Kreuzlizenz“. [RL]",
+   "order": 45
+  },
+  {
+   "id": "unit:p09h-k13",
+   "type": "unit",
+   "label": "Sperrpatent / Vorratspatent",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Sperrpatent / Vorratspatent“. [RL]",
+   "order": 46
+  },
+  {
+   "id": "unit:p09h-k14",
+   "type": "unit",
+   "label": "Vergütung über die Laufzeit hinaus",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vergütung über die Laufzeit hinaus“. [RL]",
+   "order": 47
+  },
+  {
+   "id": "unit:p09h-k15",
+   "type": "unit",
+   "label": "Anteilsfaktor",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Anteilsfaktor“. [RL]",
+   "order": 48
+  },
+  {
+   "id": "unit:p09h-k16",
+   "type": "unit",
+   "label": "Wertzahl a (Stellung der Aufgabe)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Wertzahl a (Stellung der Aufgabe)“. [RL]",
+   "order": 49
+  },
+  {
+   "id": "unit:p09h-k17",
+   "type": "unit",
+   "label": "Wertzahl b (Lösung der Aufgabe)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Wertzahl b (Lösung der Aufgabe)“. [RL]",
+   "order": 50
+  },
+  {
+   "id": "unit:p09h-k18",
+   "type": "unit",
+   "label": "Berufsgeläufige Überlegungen",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Berufsgeläufige Überlegungen“. [R]",
+   "order": 51
+  },
+  {
+   "id": "unit:p09h-k19",
+   "type": "unit",
+   "label": "Wertzahl c (Aufgaben und Stellung)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Wertzahl c (Aufgaben und Stellung)“. [RL]",
+   "order": 52
+  },
+  {
+   "id": "unit:p09h-k20",
+   "type": "unit",
+   "label": "Miterfinderanteil",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Miterfinderanteil“. [G]",
+   "order": 53
+  },
+  {
+   "id": "unit:p09h-k21",
+   "type": "unit",
+   "label": "Pauschalvergütung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Pauschalvergütung“. [R]",
+   "order": 54
+  },
+  {
+   "id": "unit:p09h-k22",
+   "type": "unit",
+   "label": "Vorläufige Vergütung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Vorläufige Vergütung“. [R]",
+   "order": 55
+  },
+  {
    "id": "chapter:p09i",
    "type": "chapter",
    "label": "RP2 Definitionen: Vergütungsregelung und Korrektur",
@@ -127530,6 +129366,87 @@
    "order": 13
   },
   {
+   "id": "unit:p09i-k0",
+   "type": "unit",
+   "label": "Feststellung (Vereinbarung)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Feststellung (Vereinbarung)“. [G]",
+   "order": 14
+  },
+  {
+   "id": "unit:p09i-k1",
+   "type": "unit",
+   "label": "Festsetzung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Festsetzung“. [G]",
+   "order": 15
+  },
+  {
+   "id": "unit:p09i-k2",
+   "type": "unit",
+   "label": "Anpassung (wesentliche Änderung)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Anpassung (wesentliche Änderung)“. [G]",
+   "order": 16
+  },
+  {
+   "id": "unit:p09i-k3",
+   "type": "unit",
+   "label": "„Wesentlich“ i.S.d. § 12 Abs. 6 ArbnErfG",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „„Wesentlich“ i.S.d. § 12 Abs. 6 ArbnErfG“. [R]",
+   "order": 17
+  },
+  {
+   "id": "unit:p09i-k4",
+   "type": "unit",
+   "label": "Unbilligkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Unbilligkeit“. [G]",
+   "order": 18
+  },
+  {
+   "id": "unit:p09i-k5",
+   "type": "unit",
+   "label": "„Erheblich unbillig“",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „„Erheblich unbillig““. [R]",
+   "order": 19
+  },
+  {
+   "id": "unit:p09i-k6",
+   "type": "unit",
+   "label": "Auskunftsanspruch",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Auskunftsanspruch“. [R]",
+   "order": 20
+  },
+  {
+   "id": "unit:p09i-k7",
+   "type": "unit",
+   "label": "Rechnungslegung",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Rechnungslegung“. [R]",
+   "order": 21
+  },
+  {
+   "id": "unit:p09i-k8",
+   "type": "unit",
+   "label": "Verjährung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Verjährung“. [G]",
+   "order": 22
+  },
+  {
    "id": "chapter:p09j",
    "type": "chapter",
    "label": "RP2 Definitionen: Erfinderrecht, Rechtsübergang, Sonstiges",
@@ -127651,6 +129568,105 @@
    "level": 1,
    "frage": "Was bedeutet „Patentstreitkammer“? [G]",
    "order": 13
+  },
+  {
+   "id": "unit:p09j-k0",
+   "type": "unit",
+   "label": "Recht auf das Patent",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Recht auf das Patent“. [G]",
+   "order": 14
+  },
+  {
+   "id": "unit:p09j-k1",
+   "type": "unit",
+   "label": "Erfinder",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Erfinder“. [R]",
+   "order": 15
+  },
+  {
+   "id": "unit:p09j-k2",
+   "type": "unit",
+   "label": "Miterfinder",
+   "typ": "karte",
+   "level": 2,
+   "frage": "Definieren Sie „Miterfinder“. [R]",
+   "order": 16
+  },
+  {
+   "id": "unit:p09j-k3",
+   "type": "unit",
+   "label": "Erfindernennung / Berichtigung",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Erfindernennung / Berichtigung“. [G]",
+   "order": 17
+  },
+  {
+   "id": "unit:p09j-k4",
+   "type": "unit",
+   "label": "Vindikation",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Vindikation“. [G]",
+   "order": 18
+  },
+  {
+   "id": "unit:p09j-k5",
+   "type": "unit",
+   "label": "Widerrechtliche Entnahme",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Widerrechtliche Entnahme“. [G]",
+   "order": 19
+  },
+  {
+   "id": "unit:p09j-k6",
+   "type": "unit",
+   "label": "Bruchteilsgemeinschaft",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Bruchteilsgemeinschaft“. [G]",
+   "order": 20
+  },
+  {
+   "id": "unit:p09j-k7",
+   "type": "unit",
+   "label": "Eingriffskondiktion (frei gewordene Erfindung)",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Eingriffskondiktion (frei gewordene Erfindung)“. [G]",
+   "order": 21
+  },
+  {
+   "id": "unit:p09j-k8",
+   "type": "unit",
+   "label": "Schiedsstelle – Zuständigkeit",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Schiedsstelle – Zuständigkeit“. [G]",
+   "order": 22
+  },
+  {
+   "id": "unit:p09j-k9",
+   "type": "unit",
+   "label": "Einigungsvorschlag",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Einigungsvorschlag“. [G]",
+   "order": 23
+  },
+  {
+   "id": "unit:p09j-k10",
+   "type": "unit",
+   "label": "Patentstreitkammer",
+   "typ": "karte",
+   "level": 1,
+   "frage": "Definieren Sie „Patentstreitkammer“. [G]",
+   "order": 24
   },
   {
    "id": "course:u01",
@@ -200438,6 +202454,12 @@
    "order": 10
   },
   {
+   "source": "chapter:k16b",
+   "target": "unit:k16b-k",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
    "source": "course:k16",
    "target": "chapter:k16c",
    "relation": "has_chapter",
@@ -200516,6 +202538,12 @@
    "order": 12
   },
   {
+   "source": "chapter:k16c",
+   "target": "unit:k16c-k",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
    "source": "course:k16",
    "target": "chapter:k16d",
    "relation": "has_chapter",
@@ -200550,6 +202578,12 @@
    "target": "unit:k16d-4",
    "relation": "has_unit",
    "order": 5
+  },
+  {
+   "source": "chapter:k16d",
+   "target": "unit:k16d-k",
+   "relation": "has_unit",
+   "order": 6
   },
   {
    "source": "course:k16",
@@ -200606,6 +202640,48 @@
    "order": 8
   },
   {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-k0",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-k1",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-k2",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-k3",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-k4",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-k5",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:k16e",
+   "target": "unit:k16e-k6",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
    "source": "course:k16",
    "target": "chapter:k16f",
    "relation": "has_chapter",
@@ -200658,6 +202734,42 @@
    "target": "unit:k16f-7",
    "relation": "has_unit",
    "order": 8
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-k0",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-k1",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-k2",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-k3",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-k4",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:k16f",
+   "target": "unit:k16f-k5",
+   "relation": "has_unit",
+   "order": 14
   },
   {
    "source": "course:k16",
@@ -200786,6 +202898,72 @@
    "order": 20
   },
   {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k0",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k1",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k2",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k3",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k4",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k5",
+   "relation": "has_unit",
+   "order": 26
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k6",
+   "relation": "has_unit",
+   "order": 27
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k7",
+   "relation": "has_unit",
+   "order": 28
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k8",
+   "relation": "has_unit",
+   "order": 29
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k9",
+   "relation": "has_unit",
+   "order": 30
+  },
+  {
+   "source": "chapter:k16g",
+   "target": "unit:k16g-k10",
+   "relation": "has_unit",
+   "order": 31
+  },
+  {
    "source": "course:k16",
    "target": "chapter:k16h",
    "relation": "has_chapter",
@@ -200840,6 +203018,36 @@
    "order": 8
   },
   {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-k0",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-k1",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-k2",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-k3",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:k16h",
+   "target": "unit:k16h-k4",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
    "source": "course:k16",
    "target": "chapter:k16i",
    "relation": "has_chapter",
@@ -200886,6 +203094,30 @@
    "target": "unit:k16i-6",
    "relation": "has_unit",
    "order": 7
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-k0",
+   "relation": "has_unit",
+   "order": 8
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-k1",
+   "relation": "has_unit",
+   "order": 9
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-k2",
+   "relation": "has_unit",
+   "order": 10
+  },
+  {
+   "source": "chapter:k16i",
+   "target": "unit:k16i-k3",
+   "relation": "has_unit",
+   "order": 11
   },
   {
    "source": "course:k16",
@@ -200970,6 +203202,54 @@
    "target": "unit:k16j-12",
    "relation": "has_unit",
    "order": 13
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k0",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k1",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k2",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k3",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k4",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k5",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k6",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:k16j",
+   "target": "unit:k16j-k7",
+   "relation": "has_unit",
+   "order": 21
   },
   {
    "source": "course:p00",
@@ -220390,6 +222670,12 @@
    "order": 16
   },
   {
+   "source": "chapter:d04b",
+   "target": "unit:d04b-k",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
    "source": "course:d04",
    "target": "chapter:d04c",
    "relation": "has_chapter",
@@ -220540,6 +222826,12 @@
    "order": 24
   },
   {
+   "source": "chapter:d04c",
+   "target": "unit:d04c-k",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
    "source": "course:d04",
    "target": "chapter:d04d",
    "relation": "has_chapter",
@@ -220634,6 +222926,12 @@
    "target": "unit:d04d-14",
    "relation": "has_unit",
    "order": 15
+  },
+  {
+   "source": "chapter:d04d",
+   "target": "unit:d04d-k",
+   "relation": "has_unit",
+   "order": 16
   },
   {
    "source": "course:d04",
@@ -220912,6 +223210,210 @@
    "order": 43
   },
   {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k0",
+   "relation": "has_unit",
+   "order": 44
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k1",
+   "relation": "has_unit",
+   "order": 45
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k2",
+   "relation": "has_unit",
+   "order": 46
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k3",
+   "relation": "has_unit",
+   "order": 47
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k4",
+   "relation": "has_unit",
+   "order": 48
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k5",
+   "relation": "has_unit",
+   "order": 49
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k6",
+   "relation": "has_unit",
+   "order": 50
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k7",
+   "relation": "has_unit",
+   "order": 51
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k8",
+   "relation": "has_unit",
+   "order": 52
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k9",
+   "relation": "has_unit",
+   "order": 53
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k10",
+   "relation": "has_unit",
+   "order": 54
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k11",
+   "relation": "has_unit",
+   "order": 55
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k12",
+   "relation": "has_unit",
+   "order": 56
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k13",
+   "relation": "has_unit",
+   "order": 57
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k14",
+   "relation": "has_unit",
+   "order": 58
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k15",
+   "relation": "has_unit",
+   "order": 59
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k16",
+   "relation": "has_unit",
+   "order": 60
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k17",
+   "relation": "has_unit",
+   "order": 61
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k18",
+   "relation": "has_unit",
+   "order": 62
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k19",
+   "relation": "has_unit",
+   "order": 63
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k20",
+   "relation": "has_unit",
+   "order": 64
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k21",
+   "relation": "has_unit",
+   "order": 65
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k22",
+   "relation": "has_unit",
+   "order": 66
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k23",
+   "relation": "has_unit",
+   "order": 67
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k24",
+   "relation": "has_unit",
+   "order": 68
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k25",
+   "relation": "has_unit",
+   "order": 69
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k26",
+   "relation": "has_unit",
+   "order": 70
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k27",
+   "relation": "has_unit",
+   "order": 71
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k28",
+   "relation": "has_unit",
+   "order": 72
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k29",
+   "relation": "has_unit",
+   "order": 73
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k30",
+   "relation": "has_unit",
+   "order": 74
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k31",
+   "relation": "has_unit",
+   "order": 75
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k32",
+   "relation": "has_unit",
+   "order": 76
+  },
+  {
+   "source": "chapter:d04f",
+   "target": "unit:d04f-k33",
+   "relation": "has_unit",
+   "order": 77
+  },
+  {
    "source": "course:d04",
    "target": "chapter:d04g",
    "relation": "has_chapter",
@@ -221012,6 +223514,66 @@
    "target": "unit:d04g-15",
    "relation": "has_unit",
    "order": 16
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k0",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k1",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k2",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k3",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k4",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k5",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k6",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k7",
+   "relation": "has_unit",
+   "order": 24
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k8",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
+   "source": "chapter:d04g",
+   "target": "unit:d04g-k9",
+   "relation": "has_unit",
+   "order": 26
   },
   {
    "source": "course:e01",
@@ -256348,6 +258910,12 @@
    "order": 18
   },
   {
+   "source": "chapter:p08b",
+   "target": "unit:p08b-k",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
    "source": "course:p08",
    "target": "chapter:p08c",
    "relation": "has_chapter",
@@ -256450,6 +259018,12 @@
    "order": 16
   },
   {
+   "source": "chapter:p08c",
+   "target": "unit:p08c-k",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
    "source": "course:p08",
    "target": "chapter:p08d",
    "relation": "has_chapter",
@@ -256550,6 +259124,12 @@
    "target": "unit:p08d-15",
    "relation": "has_unit",
    "order": 16
+  },
+  {
+   "source": "chapter:p08d",
+   "target": "unit:p08d-k",
+   "relation": "has_unit",
+   "order": 17
   },
   {
    "source": "course:p08",
@@ -256702,6 +259282,114 @@
    "order": 24
   },
   {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k0",
+   "relation": "has_unit",
+   "order": 25
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k1",
+   "relation": "has_unit",
+   "order": 26
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k2",
+   "relation": "has_unit",
+   "order": 27
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k3",
+   "relation": "has_unit",
+   "order": 28
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k4",
+   "relation": "has_unit",
+   "order": 29
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k5",
+   "relation": "has_unit",
+   "order": 30
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k6",
+   "relation": "has_unit",
+   "order": 31
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k7",
+   "relation": "has_unit",
+   "order": 32
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k8",
+   "relation": "has_unit",
+   "order": 33
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k9",
+   "relation": "has_unit",
+   "order": 34
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k10",
+   "relation": "has_unit",
+   "order": 35
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k11",
+   "relation": "has_unit",
+   "order": 36
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k12",
+   "relation": "has_unit",
+   "order": 37
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k13",
+   "relation": "has_unit",
+   "order": 38
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k14",
+   "relation": "has_unit",
+   "order": 39
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k15",
+   "relation": "has_unit",
+   "order": 40
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k16",
+   "relation": "has_unit",
+   "order": 41
+  },
+  {
+   "source": "chapter:p08e",
+   "target": "unit:p08e-k17",
+   "relation": "has_unit",
+   "order": 42
+  },
+  {
    "source": "course:p08",
    "target": "chapter:p08f",
    "relation": "has_chapter",
@@ -256780,6 +259468,66 @@
    "order": 12
   },
   {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k0",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k1",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k2",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k3",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k4",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k5",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k6",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k7",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k8",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:p08f",
+   "target": "unit:p08f-k9",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
    "source": "course:p08",
    "target": "chapter:p08g",
    "relation": "has_chapter",
@@ -256844,6 +259592,60 @@
    "target": "unit:p08g-9",
    "relation": "has_unit",
    "order": 10
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k0",
+   "relation": "has_unit",
+   "order": 11
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k1",
+   "relation": "has_unit",
+   "order": 12
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k2",
+   "relation": "has_unit",
+   "order": 13
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k3",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k4",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k5",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k6",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k7",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p08g",
+   "target": "unit:p08g-k8",
+   "relation": "has_unit",
+   "order": 19
   },
   {
    "source": "course:p08",
@@ -257002,6 +259804,132 @@
    "order": 25
   },
   {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k0",
+   "relation": "has_unit",
+   "order": 26
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k1",
+   "relation": "has_unit",
+   "order": 27
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k2",
+   "relation": "has_unit",
+   "order": 28
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k3",
+   "relation": "has_unit",
+   "order": 29
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k4",
+   "relation": "has_unit",
+   "order": 30
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k5",
+   "relation": "has_unit",
+   "order": 31
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k6",
+   "relation": "has_unit",
+   "order": 32
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k7",
+   "relation": "has_unit",
+   "order": 33
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k8",
+   "relation": "has_unit",
+   "order": 34
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k9",
+   "relation": "has_unit",
+   "order": 35
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k10",
+   "relation": "has_unit",
+   "order": 36
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k11",
+   "relation": "has_unit",
+   "order": 37
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k12",
+   "relation": "has_unit",
+   "order": 38
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k13",
+   "relation": "has_unit",
+   "order": 39
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k14",
+   "relation": "has_unit",
+   "order": 40
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k15",
+   "relation": "has_unit",
+   "order": 41
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k16",
+   "relation": "has_unit",
+   "order": 42
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k17",
+   "relation": "has_unit",
+   "order": 43
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k18",
+   "relation": "has_unit",
+   "order": 44
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k19",
+   "relation": "has_unit",
+   "order": 45
+  },
+  {
+   "source": "chapter:p08h",
+   "target": "unit:p08h-k20",
+   "relation": "has_unit",
+   "order": 46
+  },
+  {
    "source": "course:p09",
    "target": "chapter:p09a",
    "relation": "has_chapter",
@@ -257108,6 +260036,12 @@
    "target": "unit:p09b-11",
    "relation": "has_unit",
    "order": 12
+  },
+  {
+   "source": "chapter:p09b",
+   "target": "unit:p09b-k",
+   "relation": "has_unit",
+   "order": 13
   },
   {
    "source": "course:p09",
@@ -257224,6 +260158,12 @@
    "order": 18
   },
   {
+   "source": "chapter:p09c",
+   "target": "unit:p09c-k",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
    "source": "course:p09",
    "target": "chapter:p09d",
    "relation": "has_chapter",
@@ -257312,6 +260252,12 @@
    "target": "unit:p09d-13",
    "relation": "has_unit",
    "order": 14
+  },
+  {
+   "source": "chapter:p09d",
+   "target": "unit:p09d-k",
+   "relation": "has_unit",
+   "order": 15
   },
   {
    "source": "course:p09",
@@ -257512,6 +260458,162 @@
    "order": 28
   },
   {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k0",
+   "relation": "has_unit",
+   "order": 29
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k1",
+   "relation": "has_unit",
+   "order": 30
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k2",
+   "relation": "has_unit",
+   "order": 31
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k3",
+   "relation": "has_unit",
+   "order": 32
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k4",
+   "relation": "has_unit",
+   "order": 33
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k5",
+   "relation": "has_unit",
+   "order": 34
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k6",
+   "relation": "has_unit",
+   "order": 35
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k7",
+   "relation": "has_unit",
+   "order": 36
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k8",
+   "relation": "has_unit",
+   "order": 37
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k9",
+   "relation": "has_unit",
+   "order": 38
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k10",
+   "relation": "has_unit",
+   "order": 39
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k11",
+   "relation": "has_unit",
+   "order": 40
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k12",
+   "relation": "has_unit",
+   "order": 41
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k13",
+   "relation": "has_unit",
+   "order": 42
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k14",
+   "relation": "has_unit",
+   "order": 43
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k15",
+   "relation": "has_unit",
+   "order": 44
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k16",
+   "relation": "has_unit",
+   "order": 45
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k17",
+   "relation": "has_unit",
+   "order": 46
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k18",
+   "relation": "has_unit",
+   "order": 47
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k19",
+   "relation": "has_unit",
+   "order": 48
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k20",
+   "relation": "has_unit",
+   "order": 49
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k21",
+   "relation": "has_unit",
+   "order": 50
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k22",
+   "relation": "has_unit",
+   "order": 51
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k23",
+   "relation": "has_unit",
+   "order": 52
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k24",
+   "relation": "has_unit",
+   "order": 53
+  },
+  {
+   "source": "chapter:p09g",
+   "target": "unit:p09g-k25",
+   "relation": "has_unit",
+   "order": 54
+  },
+  {
    "source": "course:p09",
    "target": "chapter:p09h",
    "relation": "has_chapter",
@@ -257710,6 +260812,144 @@
    "order": 32
   },
   {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k0",
+   "relation": "has_unit",
+   "order": 33
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k1",
+   "relation": "has_unit",
+   "order": 34
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k2",
+   "relation": "has_unit",
+   "order": 35
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k3",
+   "relation": "has_unit",
+   "order": 36
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k4",
+   "relation": "has_unit",
+   "order": 37
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k5",
+   "relation": "has_unit",
+   "order": 38
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k6",
+   "relation": "has_unit",
+   "order": 39
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k7",
+   "relation": "has_unit",
+   "order": 40
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k8",
+   "relation": "has_unit",
+   "order": 41
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k9",
+   "relation": "has_unit",
+   "order": 42
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k10",
+   "relation": "has_unit",
+   "order": 43
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k11",
+   "relation": "has_unit",
+   "order": 44
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k12",
+   "relation": "has_unit",
+   "order": 45
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k13",
+   "relation": "has_unit",
+   "order": 46
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k14",
+   "relation": "has_unit",
+   "order": 47
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k15",
+   "relation": "has_unit",
+   "order": 48
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k16",
+   "relation": "has_unit",
+   "order": 49
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k17",
+   "relation": "has_unit",
+   "order": 50
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k18",
+   "relation": "has_unit",
+   "order": 51
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k19",
+   "relation": "has_unit",
+   "order": 52
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k20",
+   "relation": "has_unit",
+   "order": 53
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k21",
+   "relation": "has_unit",
+   "order": 54
+  },
+  {
+   "source": "chapter:p09h",
+   "target": "unit:p09h-k22",
+   "relation": "has_unit",
+   "order": 55
+  },
+  {
    "source": "course:p09",
    "target": "chapter:p09i",
    "relation": "has_chapter",
@@ -257794,6 +261034,60 @@
    "order": 13
   },
   {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k0",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k1",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k2",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k3",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k4",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k5",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k6",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k7",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:p09i",
+   "target": "unit:p09i-k8",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
    "source": "course:p09",
    "target": "chapter:p09j",
    "relation": "has_chapter",
@@ -257876,6 +261170,72 @@
    "target": "unit:p09j-12",
    "relation": "has_unit",
    "order": 13
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k0",
+   "relation": "has_unit",
+   "order": 14
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k1",
+   "relation": "has_unit",
+   "order": 15
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k2",
+   "relation": "has_unit",
+   "order": 16
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k3",
+   "relation": "has_unit",
+   "order": 17
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k4",
+   "relation": "has_unit",
+   "order": 18
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k5",
+   "relation": "has_unit",
+   "order": 19
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k6",
+   "relation": "has_unit",
+   "order": 20
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k7",
+   "relation": "has_unit",
+   "order": 21
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k8",
+   "relation": "has_unit",
+   "order": 22
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k9",
+   "relation": "has_unit",
+   "order": 23
+  },
+  {
+   "source": "chapter:p09j",
+   "target": "unit:p09j-k10",
+   "relation": "has_unit",
+   "order": 24
   },
   {
    "source": "course:u01",

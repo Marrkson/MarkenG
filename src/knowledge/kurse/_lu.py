@@ -14,7 +14,7 @@ import json
 import re
 from pathlib import Path
 
-from ._helpers import intro, mc
+from ._helpers import intro, karte, mc
 from ..gesetze import resolve
 
 DATA = json.loads((Path(__file__).with_name("lernuebersicht.json")).read_text(encoding="utf-8"))
@@ -46,6 +46,56 @@ def _flat(s, limit=MAXOPT):
     s = re.sub(r"\*\*(.+?)\*\*", r"\1", s).replace("\n", " ")
     s = re.sub(r"\s+", " ", s).strip()
     return s if len(s) <= limit else s[:limit].rsplit(" ", 1)[0].rstrip(",;:") + " …"
+
+
+STOP = set("""aber alle allem allen aller alles also andere anderen anderer anderes auch auf aus bei beim bereits bzw dabei daher damit dann darf dass davon dazu deren derer dessen diese diesem diesen dieser dieses durch eine einem einen einer eines etwa falls ferner für gegen gegenüber hierbei hinaus insbesondere jede jedem jeden jeder jedes jedoch kann kein keine keinem keinen keiner können müssen nach nicht noch nur oder ohne sein seine seinem seinen seiner selbst sich sind soll sowie über unter vgl vom von vor während weil welche welchem welchen welcher wenn werden wird wobei worden zwar zwischen beziehungsweise jeweils regelmäßig grundsätzlich mindestens solche solchen solcher gilt liegt vorliegt
+sinne verschiedene tatsächlich bestimmten bestimmte gesetzes gesetz begriff begriffe fundstelle beispiel beispiele klausur siehe definition definiert definiere einzelfall
+haben hatte einer eines muss gemäß bereits wurde wurden würde lässt daraus darauf dadurch hierzu sodass soweit""".split())
+
+
+def _kern(definition):
+    """Kerndefinition: der erste Satz (Abkürzungen wie „z.B.“, „i.S.d.“, „Abs.“ zählen nicht als Satzende); Zusätze danach
+    (Beispiele, Fundstellen, Klausurhinweise) liefern keine Schlüsselwörter, solange der erste Satz genug hergibt."""
+    for m in re.finditer(r"[.!?]“?\s+(?=[A-ZÄÖÜ„])", definition):
+        wort = re.search(r"(\S*)$", definition[:m.start()]).group(1)
+        if len(wort) > 3 and "." not in wort:
+            return definition[:m.end()]
+    return definition
+
+
+def _stichworte(definition, begriff, n=8):
+    """Bis zu n Schlüsselwörter der Definition für den Abgleich in der Abfragekarte: inhaltstragende Wörter (ab 5 Buchstaben), ohne
+    Füllwörter, Gesetzeskürzel und Wörter des gesuchten Begriffs selbst; in der Reihenfolge des Textes."""
+    kern = _kern(definition)
+    if kern != definition and len(re.findall(r"[A-Za-zÄÖÜäöüß]{5,}", kern)) >= 5:
+        definition = kern
+    t = re.sub(r"\*\*|\[[A-Z]+\]", " ", definition)
+    t = re.sub(r"(?:§§?|Art\.|R\.|Rn\.)\s*[\d\w.,–\- ]*?(?=[;:)(]|$|\s[A-ZÄÖÜa-zäöü]{4,})", " ", t)
+    eigen = {w.lower()[:6] for w in re.findall(r"[A-Za-zÄÖÜäöüß]{4,}", begriff)}
+    out = []
+    for w in re.findall(r"[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß-]{4,}", t):
+        w = w.strip("-")
+        k = w.lower()
+        if len(w) < 5 or (w[0].islower() and len(w) < 8) or k in STOP or w in PARAS or k[:6] in eigen or any(k[:6] == o.lower()[:6] for o in out):
+            continue
+        out.append(w)
+    # lange und großgeschriebene Wörter (Substantive) tragen den Inhalt; bei Überzahl die längsten, Reihenfolge des Textes bleibt
+    if len(out) > n:
+        keep = set(sorted(out, key=lambda w: (w[0].isupper(), len(w)), reverse=True)[:n])
+        out = [w for w in out if w in keep]
+    return out
+
+
+def _unterpunkte(text):
+    """Nummerierte Unterpunkte eines Schemablocks („1. **Statthaftigkeit:** …“) als kurze Stichzeile „1. Statthaftigkeit“."""
+    out = []
+    for m in re.finditer(r"^(\d+)\.\s+(.+)$", text, re.M):
+        z = m.group(2)
+        b = re.match(r"\*\*(.+?)\*\*", z)
+        z = b.group(1) if b else re.split(r"[:;(]|\s[–-]\s", z)[0]
+        z = re.sub(r"\*\*", "", z).strip().rstrip(":.,")
+        out.append(f"{m.group(1)}. {_flat(z, 70)}")
+    return out
 
 
 def _kurztitel(t):
@@ -145,6 +195,21 @@ def kurs(kid, teil, gebiet, law, titel, untertitel, farbe, beschreibung, art_law
                 o, r = _shuffle(kurz[i + 1], _pick(kurz, {kurz[i], kurz[i + 1]}, 3, key), key)
                 ein.append(mc(f"{cid}-{n + 1 + i}", f"Nach Punkt {i + 1}", Q(f"{snr}: Welcher Prüfungspunkt folgt auf „{kurz[i]}“?"),
                               [Q(x) for x in o], r, [Q("**Reihenfolge:** " + " → ".join(kurz))], level=2, abschnitt="Drill: Reihenfolge"))
+        if len(punkte) >= 3:
+            zeilen, sw = [], []
+            for b in (b for b in s["bloecke"] if b["punkt"]):
+                k = _kurztitel(b["titel"])
+                zeilen.append(f"**{k}**")
+                sw += _stichworte(re.sub(r"^[A-Z0-9IVX]+\.\s*", "", k), "", 1)
+                for u in _unterpunkte(b["text"]):
+                    zeilen.append(f"   {u}")
+                    sw += _stichworte(u, "", 1)
+            ein.append(karte(f"{cid}-k", f"Schema aus dem Kopf: {Q(sname)}",
+                             Q(f"{snr} ({sname}): Nennen Sie die Prüfungspunkte mit Unterpunkten in der richtigen Reihenfolge."),
+                             [Q("\n".join(zeilen))], stichworte=list(dict.fromkeys(sw)), level=2,
+                             merke="Erst die Gliederung, dann der Inhalt: Wer die Reihenfolge sicher kann, vergisst in der Klausur keinen Punkt. "
+                                   "Die Einzelheiten stehen in den Einheiten davor.",
+                             abschnitt="Abfragekarte: Schema aus dem Kopf"))
         kapitel.append(dict(id=cid, titel=Q(f"{teil} {snr}: {sname}"), einheiten=ein))
 
     # ------------------------------------------------------------ Definitionen
@@ -174,6 +239,14 @@ def kurs(kid, teil, gebiet, law, titel, untertitel, farbe, beschreibung, art_law
                 ein.append(mc(f"{cid}-{len(ein)}", Q(f"Begriff gesucht: {_flat(i['begriff'], 40)}"),
                               Q(f"Welcher Begriff ist so definiert? „{_flat(i['definition'], 260)}“"), [Q(x) for x in o], r, loes,
                               merke=merke, level=2, abschnitt="Umkehrfrage [R]"))
+        for j, i in enumerate(g["items"]):
+            tag = i.get("tag") or ""
+            loes = [Q(f"**{i['begriff']}:** {i['definition']}"), Q(f"Quelle: {i['quelle']}")]
+            if i.get("klausur"):
+                loes.append(Q(f"In der Klausur: {i['klausur']}"))
+            ein.append(karte(f"{cid}-k{j}", Q(i["begriff"]), Q(f"Definieren Sie „{i['begriff']}“." + (f" [{tag}]" if tag else "")), loes,
+                             stichworte=_stichworte(i["definition"], i["begriff"]), merke=TAGTEXT.get(tag, ""),
+                             level=2 if tag == "R" else 1, abschnitt="Abfragekarten: selbst formulieren"))
         kapitel.append(dict(id=cid, titel=Q(f"{teil} Definitionen: {re.sub(r'^[A-Za-z0-9IVX]+[.)]\s*', '', g['gruppe'])}"), einheiten=ein))
 
     n_def = len(alle)

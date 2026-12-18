@@ -59,6 +59,10 @@
   DE-Patentanwaltsprüfung aus der Lernübersicht des Nutzers (Markdown außerhalb des Repos,
   `~/Documents/Amtsjahr/Study_repo/DE-Prüfung/Lernübersicht_Prüfungsschemata_und_Definitionen.md`). Nach Änderungen an der Vorlage:
   `python3 tools/import_lernuebersicht.py` (schreibt `src/knowledge/kurse/lernuebersicht.json`), dann `build.py` und `check_zitate.py`.
+- Einheitentyp `karte` (Abfragekarte, `_helpers.karte`): Frage, Antwort wird getippt oder diktiert (Web Speech API, de-DE; sonst
+  Tastaturmikrofon), Aufdecken, Abgleich mit `stichworte`, Selbstbewertung nicht gewusst / teilweise / gewusst. Zählt in `QUIZ` und
+  damit in Wiederholung und Fortschritt; „teilweise“ speichert richtig mit n=0 (morgen wieder fällig). Die LU-Kurse haben je Definition
+  und je Schema eine Karte (`_lu._stichworte`, `_lu._unterpunkte`). Nur deutsche Oberfläche: die englische App enthält keine Karten.
   Einheiten baut `kurse/_lu.py` (Schema je Gliederungspunkt als intro + Reihenfolge-Drill, je Definition eine MC-Frage, bei [R] die
   Umkehrfrage); Zitate ohne Gesetz qualifiziert `_lu._qualifier` (§ → Hauptgesetz des Teils, sonst BGB; Art. → GGV bzw. EPÜ),
   Sonderfälle in `_lu.FIXES`.

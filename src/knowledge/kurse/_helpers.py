@@ -34,6 +34,14 @@ def mc(id, titel, frage, optionen, richtig, loesung, sachverhalt="", merke="", l
                     cases=list(cases), step=step, distinctions=list(distinctions)), abschnitt)
 
 
+def karte(id, titel, frage, loesung, stichworte=(), merke="", level=1, concepts=(), norms=(), cases=(), abschnitt=""):
+    """Abfragekarte (aktives Erinnern): Frage, die Antwort wird aus dem Gedächtnis getippt oder diktiert, danach aufgedeckt und selbst
+    bewertet (nicht gewusst / teilweise / gewusst); läuft in der Wiederholung wie fall und mc. loesung: Musterlösung (Absätze);
+    stichworte: einzelne Wörter, die die App in der Antwort sucht und als Bewertungsvorschlag zählt."""
+    return _ab(dict(id=id, typ="karte", titel=titel, frage=frage, loesung=list(loesung), stichworte=list(stichworte), merke=merke,
+                    level=level, concepts=list(concepts), norms=list(norms), cases=list(cases), step=None, distinctions=[]), abschnitt)
+
+
 def frage(frage, antwort, loesung, merke="", titel="", abwandlung="", optionen=None, level=None, concepts=(), norms=(), cases=(), step=None):
     """Ein Schritt einer Fallkette, genau ein Prüfungspunkt. antwort: True/False (Ja/Nein) oder, mit `optionen`, der Index der
     richtigen Option. `abwandlung`: ein Satz, der den Sachverhalt für diese und die folgenden Fragen ändert („Wie wäre es, wenn …“)."""

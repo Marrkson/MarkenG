@@ -272,6 +272,16 @@ h3{font-size:16px;margin:14px 0 6px;font-weight:600}
 .answers.kgr{grid-template-columns:1fr 1fr 1fr}
 .answers.kgr .ans{justify-content:center;font-size:15px;padding:13px 8px}
 .ans.sugg{border-style:dashed;border-color:var(--brand)}
+.pk-merk{font-size:17px;line-height:1.65;margin-top:8px}.pk-merk mark{background:var(--tip-soft);color:var(--tip);border-radius:4px;padding:0 3px;font-weight:600}
+.pk-cue{margin:0 0 12px;padding:12px 14px;border-radius:var(--r-md);border:1px dashed var(--line);line-height:1.9}
+.pk-cue .gap{display:inline-block;border-bottom:2px solid var(--tip);height:1.1em;vertical-align:baseline}
+.pk-cue .ini{display:inline-block;margin:0 6px 2px 0;padding:0 9px;border-radius:999px;border:1px solid var(--line);font-size:13px;white-space:nowrap}
+.pk-steps{display:flex;gap:6px;margin:10px 0 2px}.pk-steps i{flex:1;height:4px;border-radius:2px;background:var(--line)}.pk-steps i.on{background:var(--tip)}
+.pk-how{margin:8px 0 0;padding-left:20px}.pk-how li{margin:4px 0}
+.tag.lern-r{background:var(--tip-soft);color:var(--tip)}.tag.lern-g{background:var(--brand-soft);color:var(--brand-deep)}
+.lern{font-size:11px;font-weight:700;margin-left:6px;padding:1px 7px;border-radius:999px;white-space:nowrap}
+.lern.r{background:var(--tip-soft);color:var(--tip)}.lern.g{background:var(--brand-soft);color:var(--brand-deep)}
+.kw span.norm{font-weight:700}
 .loes p{margin:0 0 10px;line-height:1.6;white-space:pre-line}
 .intro p{font-size:17px;line-height:1.65;white-space:pre-line}
 #result{animation:rise .22s var(--ease)}
@@ -504,6 +514,9 @@ const QUIZ = e => e.typ==='fall'||e.typ==='mc'||e.typ==='karte';
 const TYPE = {fall:['fall','Fall'], mc:['quiz','Wissensfrage'], intro:['intro','Einführung'], schema:['schema','Prüfungsschema']};
 TYPE.karte=['definition','Abfragekarte'];
 const LEVEL = ['','Basics','Fortgeschritten','Examen'];
+// Lernübersicht: [R] auswendig, [G] steht im Gesetz (Fundstelle zählt, Inhalt grob)
+const LERN = {R:['r','auswendig','Auswendig lernen: steht nicht im Gesetz'], G:['g','§ Fundstelle','Steht im Gesetz: Fundstelle kennen, Inhalt grob']};
+const lernTag = e => LERN[e.lern] ? `<span class="tag lern-${LERN[e.lern][0]}">${e.lern==='G'?ic('norm','s'):ic('merke','s')}${LERN[e.lern][2]}</span>` : '';
 const nn = n => String(n).padStart(2,'0');
 const normNode = r => { let m=r.match(/^Art\. (\d+[a-z]?)(?:[ (].*)? (\S+)$/); if(m&&LAW.eukeys[m[2]]) return byId.get('eunorm:'+LAW.eukeys[m[2]]+':'+m[1]);
   m=r.match(/^(?:R\.|Regel|Rule) (\d+[A-Za-z]?)(?:\.\d+)*(?:\([a-z0-9]+\))*(?: .*)? (\S+)$/); if(m&&LAW.rulekeys[m[2]]) return byId.get('eunorm:'+LAW.rulekeys[m[2]]+':'+m[1]); if(m&&LAW.eukeys[m[2]]) return byId.get('eunorm:'+LAW.eukeys[m[2]]+':'+m[1].toUpperCase());
@@ -785,7 +798,7 @@ function bnav(){ const h=location.hash||'#/'; const item=(href,icn,l)=>`<a href=
   document.getElementById('bnav').innerHTML=item('#/','tab-kurse','Kurse')+item('#/wdh','tab-wdh','Wiederholen')+item('#/profil','tab-profil','Profil')+item('#/didaktik','tab-konzept','Konzept');
   const fab=document.getElementById('fab'); const on=h.startsWith('#/suche')||h.startsWith('#/karte'); fab.classList.toggle('active',on); fab.innerHTML=ic('suche'); if(on) fab.setAttribute('aria-current','page'); else fab.removeAttribute('aria-current'); }
 function route(){ const h=decodeURIComponent(location.hash||'#/').replace(/^#\//,''); const [v,a,b]=h.split('/'); window.scrollTo(0,0); if(settle()) Store.save(P); bnav();
-  radar(); ({'':vHome,kurse:vKurse,kurs:vKurs,lernen:vLernen,wdh:vWdh,profil:vProfil,didaktik:vDidaktik,ende:vEnde,suche:vSuche,karte:vKarte,epg:vEpg,boa:vBoa,bpatg:vPat}[v]||vHome)(a,b); top.classList.toggle('scrolled', scrollY>8); notice(); }
+  radar(); ({'':vHome,pauken:vPauk,kurse:vKurse,kurs:vKurs,lernen:vLernen,wdh:vWdh,profil:vProfil,didaktik:vDidaktik,ende:vEnde,suche:vSuche,karte:vKarte,epg:vEpg,boa:vBoa,bpatg:vPat}[v]||vHome)(a,b); top.classList.toggle('scrolled', scrollY>8); notice(); }
 window.addEventListener('hashchange',route);
 
 function nextUnit(){ if(P.last&&UNIT.has(P.last)){ const i=UNITS.findIndex(e=>e.id===P.last); for(let j=i+1;j<UNITS.length;j++) if(!P.u[UNITS[j].id]) return UNITS[j]; } return UNITS.find(e=>!P.u[e.id])||UNITS[0]; }
@@ -796,7 +809,7 @@ function lcard(k){ const {p,all} = kmeta(k);
   return `<a class="lcard glass" href="#/kurs/${k.id}" style="--c:${esc(k.farbe)}"><div class="cthumb">${ic(kIcon(k))}</div><div class="b"><span class="tag ${p.pct===100?'ok':p.done?'brand':''}">${p.pct===100?'Abgeschlossen':p.done?'In Arbeit':'Kurs '+nn(k.nr)}</span><div class="t">${esc(k.titel)}</div><div class="m">${ic('fall','s')}${all} Einheiten · ${p.ok} gelöst</div><div class="bar ${p.pct===100?'ok':''}"><i style="width:${p.pct}%"></i></div></div></a>`; }
 const viewPref = () => { try{ return localStorage.getItem('mgk_view')||'list'; }catch(e){ return 'list'; } };
 function unitRow(e, sub, kq){ const s=st(e); const [icn,label]=TYPE[e.typ]||TYPE.fall;
-  return `<a class="row${kq?' kq':''}" href="#/lernen/${e.id}"><span class="ty ${e.typ}" title="${label}">${ic(icn,'m')}</span><div class="b"><div class="t">${esc(e.titel)}${e.level?`<span class="lvl">${LEVEL[e.level]}</span>`:''}</div>${sub?`<div class="s">${esc(sub)}</div>`:''}</div><span class="st ${s}">${s==='ok'?ic('richtig','m'):s==='bad'?ic('falsch','m'):ic('offen','m')}</span></a>`; }
+  return `<a class="row${kq?' kq':''}" href="#/lernen/${e.id}"><span class="ty ${e.typ}" title="${label}">${ic(icn,'m')}</span><div class="b"><div class="t">${esc(e.titel)}${LERN[e.lern]?`<span class="lern ${LERN[e.lern][0]}">${LERN[e.lern][1]}</span>`:e.level?`<span class="lvl">${LEVEL[e.level]}</span>`:''}</div>${sub?`<div class="s">${esc(sub)}</div>`:''}</div><span class="st ${s}">${s==='ok'?ic('richtig','m'):s==='bad'?ic('falsch','m'):ic('offen','m')}</span></a>`; }
 const nodeRow = (n, sub) => { const [icn]=[CHIP_ICON[n.type]||'begriff']; const label = n.type==='case' ? n.court+' „'+n.name+'“' : n.label; return `<a class="row" href="#/karte/${encodeURIComponent(n.id)}"><span class="ty ${n.type==='step'||n.type==='schema'?'schema':n.type==='unit'?'fall':''}">${ic(icn,'m')}</span><div class="b"><div class="t">${esc(label)}</div>${sub?`<div class="s">${sub}</div>`:''}</div>${weak(n.id)?'<span class="rd" title="Lernradar"></span>':''}<span class="chev">${ic('weiter','m')}</span></a>`; };
 
 function vHome(){
@@ -871,7 +884,7 @@ function vKurs(id){
     <div class="mrow">${ic('schema','m')}<span>${k.kapitel.length} Kapitel · ${nF} Fälle${nQ?` · ${nQ} Wissensfragen`:''}</span></div>
     <div class="mrow">${ic('richtig','m')}<span class="mono">${p.ok} von ${p.total} gelöst</span>${dueK?`<span>·</span><span>${dueK} fällig</span>`:''}</div><div class="bar ${p.pct===100?'ok':''}" style="margin-top:8px"><i style="width:${p.pct}%"></i></div>
     <div class="actrow"><a class="btn primary" href="#/lernen/${(u.find(e=>!P.u[e.id])||u[0]).id}">${ic('weiter','m')}${p.done?'Fortsetzen':'Starten'}</a><a class="iconbtn lg" href="#/wdh" aria-label="Wiederholen" title="Wiederholen">${ic('tab-wdh')}</a><a class="iconbtn lg" href="navigator/" aria-label="Lernnavigator" title="Lernnavigator">${ic('suche')}</a></div></div></article>
-  <div class="sh"><h2>Kapitel</h2><span class="meta mono">${p.ok}/${p.total}</span></div>
+  ${paukBox(k.id)}<div class="sh"><h2>Kapitel</h2><span class="meta mono">${p.ok}/${p.total}</span></div>
   ${k.kapitel.map((c,i)=>{ const cp=progOf(c.einheiten.filter(QUIZ)); return `<div class="glass chap" style="margin-top:0"><div class="h"><span class="n mono">${i+1}</span><div class="b"><div class="t">${esc(c.titel)}</div><div class="bar ${cp.pct===100?'ok':''}"><i style="width:${cp.pct}%"></i></div></div><span class="meta mono">${cp.ok}/${cp.total}</span></div><div class="list" style="padding-top:0">${chapUnits(c)}</div></div>`; }).join('')}`;
 }
 // Kapitelliste: Zwischenüberschrift je Abschnitt (Absatz/Tatbestandsmerkmal), Fallketten unter ihrem Falltitel
@@ -897,7 +910,7 @@ function vLernen(id){
   else if(e.typ==='schema'){ const s=byId.get('schema:'+e.schema); body=`<span class="tag brand">${ic('schema','s')}Prüfungsschema</span><h1>${esc(e.titel)}</h1>${e.text?`<p class="lead">${md(e.text)}</p>`:''}<div class="glass card"><div class="meta" style="margin-bottom:8px">${txt(s?s.beschreibung:'')}</div>${schemaTree('schema:'+e.schema)}</div><div class="actions" style="margin-top:20px"><button class="btn primary block" id="ok">Gelesen, weiter${ic('weiter','m')}</button></div>`; }
   else if(e.typ==='karte'){
     const prev=P.u[e.id]; const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-    body=`<div class="tags" style="margin:0"><span class="tag brand">${ic('definition','s')}Abfragekarte</span>${lvl?`<span class="tag">${lvl}</span>`:''}${prev?`<span class="tag ${prev.r?'ok':'bad'}">${ic(prev.r?'richtig':'falsch','s')}zuletzt ${prev.r?(prev.n?'gewusst':'teilweise'):'nicht gewusst'}</span>`:''}</div><h1>${esc(e.titel)}</h1><div class="frage">${txt(e.frage)}</div>
+    body=`<div class="tags" style="margin:0"><span class="tag brand">${ic('definition','s')}Abfragekarte</span>${e.lern?lernTag(e):lvl?`<span class="tag">${lvl}</span>`:''}${prev?`<span class="tag ${prev.r?'ok':'bad'}">${ic(prev.r?'richtig':'falsch','s')}zuletzt ${prev.r?(prev.n?'gewusst':'teilweise'):'nicht gewusst'}</span>`:''}</div><h1>${esc(e.titel)}</h1><div class="frage">${txt(e.frage)}</div>
       <div id="kfront"><textarea id="kin" class="kin" rows="5" placeholder="Aus dem Gedächtnis: tippen oder diktieren …" aria-label="Deine Antwort"></textarea>
       <div class="kact">${SR?`<button class="btn" id="kmic" type="button">${ic('mikrofon','m')}<span>Diktieren</span></button>`:''}<button class="btn primary" id="kshow" type="button">Aufdecken${ic('weiter','m')}</button></div>
       <p class="meta" id="khint" style="margin:4px 0 0">Erst selbst formulieren, dann aufdecken. <span class="kbd">⌘/Strg + Enter</span> deckt auf.${SR?'':' Diktieren geht über das Mikrofon der Tastatur.'}</p></div>
@@ -907,7 +920,7 @@ function vLernen(id){
   }
   else {
     const prev=P.u[e.id];
-    body=`<div class="tags" style="margin:0"><span class="tag brand">${ic(icn,'s')}${label}</span>${lvl?`<span class="tag">${lvl}</span>`:''}${prev?`<span class="tag ${prev.r?'ok':'bad'}">${ic(prev.r?'richtig':'falsch','s')}zuletzt ${prev.r?'richtig':'falsch'}</span>`:''}</div>${e.gruppe?caseHead(e,c):`<h1>${esc(e.titel)}</h1>${e.sachverhalt?`<div class="box sv"><div class="k">${ic('sachverhalt','s')}Sachverhalt</div>${txt(e.sachverhalt)}</div>`:''}`}<div class="frage">${txt(e.frage)}</div>
+    body=`<div class="tags" style="margin:0"><span class="tag brand">${ic(icn,'s')}${label}</span>${e.lern?lernTag(e):lvl?`<span class="tag">${lvl}</span>`:''}${prev?`<span class="tag ${prev.r?'ok':'bad'}">${ic(prev.r?'richtig':'falsch','s')}zuletzt ${prev.r?'richtig':'falsch'}</span>`:''}</div>${e.gruppe?caseHead(e,c):`<h1>${esc(e.titel)}</h1>${e.sachverhalt?`<div class="box sv"><div class="k">${ic('sachverhalt','s')}Sachverhalt</div>${txt(e.sachverhalt)}</div>`:''}`}<div class="frage">${txt(e.frage)}</div>
       <div class="answers ${e.typ==='fall'?'yn':''}" id="answers">${e.typ==='fall'?`<button class="ans" data-v="1">Ja</button><button class="ans" data-v="0">Nein</button>`:e.optionen.map((o,i)=>`<button class="ans" data-v="${i}"><span class="mono" style="color:var(--muted)">${i+1}</span>${txt(o)}</button>`).join('')}</div>
       <div id="result" hidden><div id="fb"></div><div class="glass card"><div class="eyebrow">${ic('loesung','s')}Lösung</div><div class="loes" style="margin-top:8px">${e.loesung.map(p=>`<p>${md(p)}</p>`).join('')}</div>${e.merke?`<div class="box merke"><div class="k">${ic('merke','s')}Merke</div>${md(e.merke)}</div>`:''}${refs}</div><div class="actions" style="margin-top:16px">${nextBtn}</div></div>`;
   }
@@ -927,40 +940,143 @@ function vLernen(id){
 }
 // Abfragekarte: Antwort tippen oder diktieren (Web Speech API, de-DE), aufdecken, Schlüsselbegriffe abgleichen, selbst bewerten.
 // Nicht gewusst = falsch (morgen wieder fällig), Teilweise = richtig ohne Intervallsprung (morgen wieder), Gewusst = richtig (1, 3, 7 … Tage)
-const kfold = s => String(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const kfold = s => String(s||'').toLowerCase().replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s*prozent\b/g,' %').replace(/(\d)%/g,'$1 %').replace(/(§+|\bart\.?|\bnr\.?)\s*(?=\d)/g, m=>m.replace(/[\s.]+/g,'').replace(/§§/,'§'));
 const kstem = w => { const f=kfold(w); return f.length>7 ? f.slice(0,Math.max(6,f.length-3)) : f.length>5 ? f.slice(0,f.length-1) : f; };
-function karte(e, idx, c){
-  const kin=document.getElementById('kin'), show=document.getElementById('kshow'), mic=document.getElementById('kmic'); let rec=null, shown=false;
+const isNorm = w => /^(§|Art\.|RL Nr\.|Nr\.)\s*\d/.test(w);
+// Norm-Stichwort („§ 3“, „Art. 19“): Zahl darf nicht weiterlaufen (§ 3 ≠ § 30)
+const khit = (w, fa) => { if(isNorm(w)){ const f=kfold(w).replace(/^rl\s*/,'').split(' ')[0]; return new RegExp(f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![0-9])').test(fa); } return kstem(w).split(/\s+/).every(p=>fa.includes(p)); };
+// Fundstelle [G]: Bestandteile einzeln abgleichen („§ 3“, „Abs. 1“, „S. 2“, „PatG“); auch ausgeschrieben oder diktiert („Paragraf 3 Absatz 1“)
+const NLAW = [[/patentgesetz/g,'patg'],[/markengesetz/g,'markeng'],[/designgesetz/g,'designg'],[/gebrauchsmustergesetz/g,'gebrmg'],[/arbeitnehmererfind\w*gesetz/g,'arbnerfg'],[/b(ü|ue)rgerliche[sn]? gesetzbuch/g,'bgb'],[/zivilprozessordnung/g,'zpo'],[/grundgesetz/g,'gg']];
+const nfold = s => { let t=String(s||'').toLowerCase().replace(/\u2060/g,'').replace(/ß/g,'ss'); NLAW.forEach(([a,b])=>{ t=t.replace(a,b); });
+  return t.replace(/paragra(?:ph|f)(?:en)?/g,'§').replace(/\bartikel\b/g,'art').replace(/\bunterabsatz\b/g,'uabs').replace(/\babsatz\b/g,'abs').replace(/\bsatz\b/g,'s').replace(/\b(?:nummer|ziffer|ziff)\b/g,'nr').replace(/\balternative\b/g,'alt').replace(/\b(?:richtlinien?|rl)\b/g,' ').replace(/§+/g,'§').replace(/(§|\b(?:art|uabs|abs|s|nr|alt))[\s.]*(?=\d)/g,'$1'); };
+const ntoks = s => nfold(s).split(/[\s,;()\/]+/).map(t=>t.replace(/[–-]\d.*$/,'').replace(/\.+$/,'')).filter(Boolean);
+const nhit = (w, toks) => { const c=ntoks(w); return /^(§|art)/.test(c[0]) ? c.every(t=>toks.includes(t)) : toks.includes(c[0]); };
+function karte(e, idx, c, opt){
+  const kin=document.getElementById('kin'), show=document.getElementById('kshow'), mic=document.getElementById('kmic'), hint=document.getElementById('khint'); let shown=false;
+  // ---- Diktieren (Web Speech API, de-DE). Jede Äußerung wird an der Cursorstelle eingefügt; Tippen oder Löschen während des Diktats
+  // verschiebt nur die Einfügestelle, das Diktat läuft weiter. Jeder Start nimmt eine frische Instanz; Ereignisse alter Instanzen
+  // werden verworfen. iPhone/iPad und Safari: ohne „continuous“ (dort liefert es doppelte Ergebnisse), stattdessen Neustart nach jeder Pause.
   const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-  const stopRec=()=>{ if(rec){ try{ rec.stop(); }catch(_){} } };
-  if(mic) mic.onclick=()=>{ if(rec){ stopRec(); return; }
-    rec=new SR(); rec.lang='de-DE'; rec.continuous=true; rec.interimResults=true; const base=kin.value.trim()?kin.value.replace(/\s*$/,' '):'';
-    rec.onresult=ev=>{ let t=''; for(let i=0;i<ev.results.length;i++) t+=ev.results[i][0].transcript; kin.value=base+t.trim(); };
-    rec.onerror=ev=>{ document.getElementById('khint').textContent = ev.error==='not-allowed'||ev.error==='service-not-allowed' ? 'Kein Zugriff auf das Mikrofon. Bitte in den Browser-Einstellungen erlauben oder das Mikrofon der Tastatur nutzen.' : ev.error==='no-speech' ? 'Nichts gehört. Noch einmal auf „Diktieren“ tippen.' : 'Diktieren hat nicht geklappt ('+ev.error+'). Das Mikrofon der Tastatur geht immer.'; };
-    rec.onend=()=>{ rec=null; mic.classList.remove('rec'); mic.querySelector('span').textContent='Diktieren'; };
-    try{ rec.start(); mic.classList.add('rec'); mic.querySelector('span').textContent='Stopp'; }catch(_){ rec=null; } };
+  const SAFARI=/iP(hone|ad|od)/.test(navigator.userAgent)||(/Safari\//.test(navigator.userAgent)&&!/Chrom|Android/.test(navigator.userAgent));
+  let rec=null, on=false, seg=null, nres=0, fails=0, t0=0;
+  const label=t=>{ if(mic) mic.querySelector('span').textContent=t; };
+  const ui=st=>{ on=st; if(mic){ mic.classList.toggle('rec',st); label(st?'Stopp':'Diktieren'); } };
+  const anchor=()=>{ const v=kin.value, a=kin.selectionStart??v.length, b=kin.selectionEnd??a; const pre=v.slice(0,a); return {pre: pre&&!/\s$/.test(pre)?pre+' ':pre, post:v.slice(b)}; };
+  const kill=()=>{ const r=rec; rec=null; if(r){ r.onresult=r.onend=r.onerror=null; try{ r.abort(); }catch(_){ try{ r.stop(); }catch(__){} } } };
+  const stopRec=()=>{ ui(false); if(rec){ const r=rec; rec=null; r.onresult=null; r.onerror=null; r.onend=null; try{ r.stop(); }catch(_){} } };
+  const listen=()=>{ kill(); const r=new SR(); rec=r; r.lang='de-DE'; r.continuous=!SAFARI; r.interimResults=true; nres=0; seg={from:0,...anchor()}; t0=Date.now();
+    r.onresult=ev=>{ if(r!==rec) return; nres=ev.results.length; let t=''; for(let i=seg.from;i<ev.results.length;i++) t+=ev.results[i][0].transcript;
+      t=t.replace(/^\s+/,''); if(!t) return; kin.value=seg.pre+t+seg.post; const pos=(seg.pre+t).length; try{ kin.setSelectionRange(pos,pos); }catch(_){} fails=0; };
+    r.onerror=ev=>{ if(r!==rec) return; if(ev.error==='not-allowed'||ev.error==='service-not-allowed'){ on=false; hint.textContent='Kein Zugriff auf das Mikrofon. Bitte in den Einstellungen erlauben oder das Mikrofon der Tastatur nutzen.'; }
+      else if(ev.error==='audio-capture'){ on=false; hint.textContent='Kein Mikrofon gefunden. Das Mikrofon der Tastatur geht immer.'; }
+      else if(ev.error!=='no-speech'&&ev.error!=='aborted') hint.textContent='Diktieren unterbrochen ('+ev.error+'). Einfach noch einmal auf „Diktieren“ tippen.'; };
+    r.onend=()=>{ if(r!==rec) return; rec=null;
+      if(on){ fails = Date.now()-t0<800 ? fails+1 : 0; if(fails<3){ setTimeout(()=>{ if(on&&!rec) listen(); }, 150); return; } hint.textContent='Diktieren hat aufgehört. Noch einmal auf „Diktieren“ tippen.'; }
+      ui(false); };
+    try{ r.start(); }catch(_){ rec=null; ui(false); hint.textContent='Diktieren ließ sich nicht starten. Das Mikrofon der Tastatur geht immer.'; } };
+  if(mic) mic.onclick=()=>{ if(on){ stopRec(); return; } fails=0; ui(true); listen(); };
+  // Manuelle Änderung während des Diktats: alles bisher Gesagte bleibt, wie es jetzt dasteht; Neues kommt an die Cursorstelle
+  kin.addEventListener('input', ev=>{ if(rec&&ev.isTrusted) seg={from:nres,...anchor()}; });
+  kin.addEventListener('click', ()=>{ if(rec) seg={from:nres,...anchor()}; });
   const reveal=()=>{ if(shown) return; shown=true; stopRec(); const a=kin.value.trim(); const fa=kfold(a);
-    const kw=(e.stichworte||[]).map(w=>({w, hit: !!a && kstem(w).split(/\s+/).every(p=>fa.includes(p))})); const n=kw.filter(x=>x.hit).length; const q=kw.length?n/kw.length:0;
-    const parts=kw.filter(x=>x.hit).flatMap(x=>kstem(x.w).split(/\s+/)).filter(p=>p.length>=3);
+    const GK=e.lern==='G', nt=GK?ntoks(a):null;
+    const kw=(e.stichworte||[]).map(w=>GK?{w, norm:true, head:/^(§|Art|RL)/.test(w), hit: !!a && nhit(w,nt)}:{w, norm:isNorm(w), hit: !!a && khit(w,fa)}); const n=kw.filter(x=>x.hit).length;
+    const inh=kw.filter(x=>!x.norm), q=inh.length?inh.filter(x=>x.hit).length/inh.length:0, nh=kw.some(x=>x.norm&&x.hit), hasNorm=kw.some(x=>x.norm);
+    const parts=kw.filter(x=>x.hit&&!x.norm).flatMap(x=>kstem(x.w).split(/\s+/)).filter(p=>p.length>=3);
     const mine=a.split(/([\p{L}\p{N}]+)/u).map((t,i)=>i%2&&parts.some(p=>kfold(t).startsWith(p)||(p.length>=6&&kfold(t).includes(p)))?`<mark>${esc(t)}</mark>`:esc(t)).join('');
-    document.getElementById('kcmp').innerHTML = a ? `<div class="glass card"><div class="eyebrow">${ic('fall','s')}Deine Antwort</div><div class="kmine" style="margin-top:8px">${mine}</div>${kw.length?`<div class="meta" style="margin-top:12px">Schlüsselbegriffe der Musterlösung: <b class="mono">${n}/${kw.length}</b> genannt</div><div class="kw">${kw.map(x=>`<span class="${x.hit?'hit':''}">${esc(x.w)}</span>`).join('')}</div>`:''}</div>`
+    document.getElementById('kcmp').innerHTML = a ? `<div class="glass card"><div class="eyebrow">${ic('fall','s')}Deine Antwort</div><div class="kmine" style="margin-top:8px">${mine}</div>${kw.length?`<div class="meta" style="margin-top:12px">${GK?`Fundstelle: <b class="mono">${n}/${kw.length}</b> Bestandteile richtig`:`${hasNorm?`Fundstelle <b>${nh?'richtig':'nicht genannt'}</b> · `:''}Schlagworte: <b class="mono">${n}/${kw.length}</b> genannt${n<kw.length?' · es fehlen die grauen':''}`}</div><div class="kw">${kw.map(x=>`<span class="${x.hit?'hit':''}${x.norm?' norm':''}">${esc(x.w)}</span>`).join('')}</div>`:''}</div>`
       : `<div class="glass card"><div class="meta">Keine Antwort eingegeben. Lies die Musterlösung und bewerte dich ehrlich.</div></div>`;
     document.getElementById('kfront').hidden=true; document.getElementById('result').hidden=false;
-    const sugg = !a ? 0 : q>=.75 ? 2 : q>=.4 ? 1 : 0; const sb=document.querySelector(`#kgrade .ans[data-g="${sugg}"]`); if(sb&&kw.length&&a){ sb.classList.add('sugg'); sb.title='Vorschlag nach den Schlüsselbegriffen'; }
+    // [G]: Fundstelle zählt am meisten, Inhalt reicht grob; [R]: Inhalt möglichst vollständig
+    // [G]: nur die Fundstelle zählt (alle Bestandteile = gewusst, Paragraf/Artikel allein = teilweise); [R]: alle Schlagworte = gewusst
+    const sugg = !a ? 0 : GK ? (kw.every(x=>x.hit) ? 2 : kw.some(x=>x.head)&&kw.filter(x=>x.head).every(x=>x.hit) ? 1 : 0) : hasNorm ? (nh ? (q>=.25?2:1) : (q>=.5?1:0)) : q>=.99 ? 2 : q>=.5 ? 1 : 0;
+    const sb=document.querySelector(`#kgrade .ans[data-g="${sugg}"]`); if(sb&&kw.length&&a){ sb.classList.add('sugg'); sb.title='Vorschlag nach Fundstelle und Schlüsselbegriffen'; }
     document.getElementById('result').scrollIntoView({behavior:'smooth',block:'start'}); };
-  const grade=g=>{ if(!shown) return; const prev=P.u[e.id]; record(e.id, g>0); if(g===1){ P.u[e.id].n=0; Store.save(P); }
+  const grade=g=>{ if(!shown) return;
+    if(opt&&opt.grade){ document.querySelectorAll('#kgrade .ans').forEach(b=>{ b.disabled=true; b.classList.remove('sugg'); if(+b.dataset.g===g) b.classList.add(g===2?'right':g===1?'sel':'wrong'); }); opt.grade(g); return; }
+    const pk=e.lern?kOf(e):null;
+    record(e.id, g>0); if(g===1) P.u[e.id].n=0; if(pk!==null) P.u[e.id].k = g===2 ? 3 : Math.max(1,Math.min(2,pk)); Store.save(P);
     radar(); document.querySelectorAll('#kgrade .ans').forEach(b=>{ b.disabled=true; b.classList.remove('sugg'); if(+b.dataset.g===g) b.classList.add(g===2?'right':g===1?'sel':'wrong'); });
     const ok=g===2; const x=todayXp(); const msg = g===2 ? 'Gewusst. Nächste Abfrage in '+INT[Math.min(P.u[e.id].n,INT.length-1)]+' Tagen.' : g===1 ? 'Teilweise. Die Karte kommt morgen wieder.' : 'Nicht gewusst. Die Karte kommt morgen wieder.';
     document.getElementById('fb').innerHTML=`<div class="box ${ok?'ok':g===1?'merke':'bad'}" style="margin-top:14px"><div class="fb">${ic(ok?'richtig':g===1?'tipp':'falsch')}<span>${msg}</span><span class="tag ${g?'ok':'bad'} xp mono">+${g?10:2} XP</span></div><div class="dayxp"><span>Heute <b class="mono">${Math.min(x,GOAL)}/${GOAL}</b> XP${x>=GOAL?' · Tagesziel erreicht':''}</span><div class="bar ${x>=GOAL?'ok':''}"><i style="width:${Math.min(100,x/GOAL*100)}%"></i></div></div></div>`;
     document.getElementById('knext').hidden=false; top.querySelector('.pill').textContent=`${idx+1}/${c.einheiten.length}`; celebrate(); };
   show.onclick=reveal; document.querySelectorAll('#kgrade .ans').forEach(b=>b.onclick=()=>grade(+b.dataset.g));
   kin.onkeydown=ev=>{ if(ev.key==='Enter'&&(ev.metaKey||ev.ctrlKey)){ ev.preventDefault(); reveal(); } };
-  document.onkeydown=ev=>{ if(!location.hash.startsWith('#/lernen')||ev.target===kin) return; const nx=document.getElementById('knext');
+  document.onkeydown=ev=>{ if(!/^#\/(lernen|pauken)/.test(location.hash)||ev.target===kin) return; const nx=document.getElementById('knext');
     if(nx&&!nx.hidden){ if(ev.key==='Enter'||ev.key==='ArrowRight'){ const a=nx.querySelector('.btn'); if(a) a.click(); } return; }
     if(shown&&/^[1-3]$/.test(ev.key)) grade(+ev.key-1); else if(!shown&&ev.key===' '){ ev.preventDefault(); reveal(); } };
-  window.addEventListener('hashchange', stopRec, {once:true});
+  window.addEventListener('hashchange', ()=>{ on=false; kill(); }, {once:true});
   if(matchMedia('(hover:hover)').matches) kin.focus();
+  if(!opt&&e.lern) hint.insertAdjacentHTML('afterend', `<p class="meta" style="margin:8px 0 0"><a href="#/pauken/${e.kurs}/${e.lern}">${e.lern==='R'?'Schrittweise einprägen: zum Definitionen-Trainer':'Alle Fundstellen am Stück: zum Trainer'}</a></p>`);
 }
+// ---------- Definitionen-Trainer (#/pauken/<Kurs|alle>/<R|G>) ----------
+// Abrufen statt Lesen, in kleinen Portionen, bis es sitzt: neue Karte einprägen, dann Lückentext (Schlagworte fehlen), Anfangsbuchstaben,
+// frei aus dem Kopf. Jede Stufe erst nach ein paar anderen Karten; „teilweise“ und „nicht gewusst“ kommen in derselben Runde wieder.
+// Frei abgerufen = raus aus der Runde, wieder fällig morgen, dann nach 3, 7, 14, 30, 60 Tagen. Stufe je Karte: P.u[id].k (1–3).
+const PAUK_NEW=5, PAUK_MAX=12, STUFE=['Einprägen','Lückentext','Anfangsbuchstaben','Frei aus dem Kopf'];
+let PS=null;
+const paukAll = (scope,kind) => UNITS.filter(e=>e.typ==='karte'&&e.lern===kind&&(scope==='alle'||e.kurs===scope));
+const kOf = e => { const v=P.u[e.id]; return !v ? 0 : v.k!=null ? v.k : (v.r===1&&v.n>0 ? 3 : 1); };
+const paukDue = e => !!P.u[e.id] && (kOf(e)<3 || due(e));
+const paukStat = (scope,kind) => { const a=paukAll(scope,kind); return {a, neu:a.filter(e=>!P.u[e.id]), due:a.filter(paukDue), fest:a.filter(e=>P.u[e.id]&&!paukDue(e))}; };
+const paukTitel = kind => kind==='R' ? 'Definitionen auswendig' : 'Fundstellen im Gesetz';
+function paukBox(scope){ const row=kind=>{ const s=paukStat(scope,kind); return s.a.length?`<a class="row" href="#/pauken/${scope}/${kind}"><span class="ty">${ic(kind==='R'?'definition':'norm','m')}</span><div class="b"><div class="t">${paukTitel(kind)} ${kind==='R'?'[R]':'[G]'}</div><div class="s">${s.due.length} fällig · ${s.neu.length} neu · ${s.fest.length} sitzen</div></div><span class="chev">${ic('weiter','m')}</span></a>`:''; };
+  const h=row('R')+row('G'); return h?`<div class="sh"><h2>Definitionen-Trainer</h2></div><div class="glass list" style="margin-bottom:16px">${h}</div>`:''; }
+const pmark = (s, f) => esc(s).replace(/\*\*(.+?)\*\*/g, (m,x)=>f(x));
+function vPauk(scope, kind){ scope=scope||'alle'; kind=kind==='G'?'G':'R'; const key=scope+'/'+kind;
+  if(PS&&PS.key===key&&PS.q.length) return paukCard();
+  const s=paukStat(scope,kind); const R=kind==='R'; chrome('Trainer', scope==='alle'?'#/wdh':`#/kurs/${scope}`, streakPill());
+  const fin = PS&&PS.key===key&&PS.fin ? PS : null; if(fin) PS=null;
+  const d=[...s.due].sort((a,b)=>P.u[a.id].d-P.u[b.id].d).slice(0,PAUK_MAX); const neu=s.neu.slice(0,Math.max(0,Math.min(PAUK_NEW,PAUK_MAX-d.length)));
+  const extra=[...s.fest].sort((a,b)=>P.u[a.id].d-P.u[b.id].d).slice(0,8); const q = d.length||neu.length ? [...d,...neu] : extra;
+  main.innerHTML=`${fin?`<div class="box ok" style="margin-top:0"><div class="fb">${ic('feier')}<span>Runde geschafft: <b>${fin.done.length}</b> ${fin.done.length===1?'Karte':'Karten'} ${R?'frei abgerufen':'richtig verortet'}, ${fin.tries} Versuche.</span></div></div>`:''}
+  <div class="tags" style="margin:0"><span class="tag ${R?'lern-r':'lern-g'}">${R?'[R] auswendig':'[G] im Gesetz'}</span>${scope!=='alle'&&KURS.get(scope)?`<span class="tag">${esc(KURS.get(scope).titel)}</span>`:''}</div><h1>${paukTitel(kind)}</h1>
+  <p class="lead">${R?'Kompakte Merksätze mit den Schlagworten der Entscheidungen. Geprüft wird, ob du alle Schlagworte nennst.':'Hier zählt nur, wo es steht: Paragraf, Absatz, Satz, Nummer und Gesetz.'}</p>
+  <div class="stats"><div class="stat glass"><b class="mono">${s.due.length}</b><span>${ic('faellig','s')}fällig</span></div><div class="stat glass"><b class="mono">${s.neu.length}</b><span>${ic('intro','s')}neu</span></div><div class="stat glass"><b class="mono">${s.fest.length}</b><span>${ic('richtig','s')}sitzen</span></div></div>
+  ${q.length?`<button class="btn primary block" id="pkstart">${d.length||neu.length?`Runde starten: ${d.length?d.length+' fällig':''}${d.length&&neu.length?' + ':''}${neu.length?neu.length+' neu':''}`:`Nichts fällig. Trotzdem üben (${q.length})`}${ic('weiter','m')}</button>`:`<div class="glass card empty">${ic('tab-wdh')}<div>Keine Karten in diesem Bereich.</div></div>`}
+  <div class="glass card" style="margin-top:16px"><div class="eyebrow">${ic('tipp','s')}So lernst du hier</div><ol class="pk-how">${R?`<li><b>Einprägen:</b> Merksatz lesen, Schlagworte sind markiert.</li><li><b>Lückentext:</b> Die Schlagworte fehlen, du ergänzt sie.</li><li><b>Anfangsbuchstaben:</b> Nur noch die ersten Buchstaben der Schlagworte.</li><li><b>Frei:</b> Nur der Begriff. Tippen oder diktieren, dann aufdecken.</li>`:`<li><b>Einprägen:</b> Fundstelle und Wortlaut ansehen.</li><li><b>Abrufen:</b> Norm aus dem Kopf nennen, zum Beispiel „§ 3 Abs. 1 S. 2 PatG“.</li>`}<li>Was noch nicht sitzt, kommt in derselben Runde wieder. Was sitzt, kommt morgen, dann nach 3, 7, 14, 30 und 60 Tagen.</li><li>Je Runde höchstens ${PAUK_NEW} neue Karten: lieber täglich kurz als selten lang.</li></ol></div>`;
+  const b=document.getElementById('pkstart'); if(b) b.onclick=()=>{ PS={key,scope,kind,q:q.map(e=>e.id),k:{},lapse:new Set(),done:[],tries:0,n0:q.length}; paukCard(); window.scrollTo(0,0); };
+  document.onkeydown=ev=>{ if(location.hash.startsWith('#/pauken')&&ev.key==='Enter'&&b&&!PS) b.click(); }; celebrate();
+}
+function paukCard(){ const S=PS, id=S.q[0], e=UNIT.get(id), G=S.kind==='G'; if(!e){ S.q.shift(); return S.q.length?paukCard():paukEnd(); }
+  if(!(id in S.k)) S.k[id] = P.u[id] ? (G?3:Math.max(1,kOf(e))) : 0;
+  const k=S.k[id]; chrome('Trainer', S.scope==='alle'?'#/wdh':`#/kurs/${S.scope}`, `<span class="pill mono">noch ${S.q.length}</span>`);
+  const bar=`<div class="bar" style="margin:2px 0 16px"><i style="width:${Math.round(S.done.length/Math.max(1,S.n0)*100)}%"></i></div>`;
+  const tags=`<div class="tags" style="margin:0"><span class="tag ${G?'lern-g':'lern-r'}">${G?'[G] Fundstelle':'[R] auswendig'}</span><span class="tag">${G?(k?'Abrufen':'Einprägen'):`${k?`Stufe ${k}/3 · `:''}${STUFE[k]}`}</span></div>`;
+  const quelle=(e.loesung||[]).find(x=>/^Quelle:/.test(x));
+  if(k===0){
+    main.innerHTML=`${bar}${tags}<h1>${esc(e.titel)}</h1><div class="glass card"><div class="eyebrow">${ic('merke','s')}${G?'Fundstelle':'Merksatz'}</div>${G?`<div class="loes" style="margin-top:8px">${e.loesung.slice(0,2).map(p=>`<p>${md(p)}</p>`).join('')}</div>`:`<div class="pk-merk">${pmark(e.kurz||'', x=>`<mark>${x}</mark>`)}</div>${quelle?`<p class="meta" style="margin:10px 0 0">${md(quelle)}</p>`:''}`}</div>
+      <p class="meta" style="margin:12px 0 0">${G?'Einmal im Gesetz aufschlagen hilft. Die Abfrage kommt gleich in dieser Runde.':'Einmal laut lesen und auf die markierten Schlagworte achten. Danach sind sie verdeckt.'}</p><div class="actions" style="margin-top:16px"><button class="btn primary block" id="pkgo">${G?'Weiter':'Verdecken und abrufen'}${ic('weiter','m')}</button></div>`;
+    document.getElementById('pkgo').onclick=()=>{ if(G){ S.k[id]=3; S.q.shift(); S.q.splice(Math.min(3,S.q.length),0,id); } else S.k[id]=1; paukCard(); window.scrollTo(0,0); };
+    document.onkeydown=ev=>{ if(location.hash.startsWith('#/pauken')&&(ev.key==='Enter'||ev.key===' ')){ ev.preventDefault(); const g=document.getElementById('pkgo'); if(g) g.click(); } }; return; }
+  const sw=e.stichworte||[]; const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  const cue = G ? '' : k===1 ? `<div class="pk-cue">${pmark(e.kurz||'', x=>`<span class="gap" style="width:${Math.min(16,Math.max(4,x.length*.8)).toFixed(1)}ch"></span>`)}</div>`
+    : k===2 ? `<div class="pk-cue">${sw.map(w=>`<span class="ini">${esc(w.split(/\s+/).map(t=>t.replace(/^[^\p{L}\p{N}]*/u,'')).filter(Boolean).map(t=>t[0]+'…').join(' '))}</span>`).join('')}</div>`
+    : `<p class="meta" style="margin:0 0 10px">${sw.length} Schlagworte gesucht.</p>`;
+  main.innerHTML=`${bar}${tags}${G?'':`<div class="pk-steps">${[1,2,3].map(i=>`<i class="${i<=k?'on':''}"></i>`).join('')}</div>`}<h1>${esc(e.titel)}</h1><div class="frage">${G?'Wo steht das? Norm so genau wie möglich.':k===1?'Ergänze die fehlenden Schlagworte (oder sprich den ganzen Satz).':k===2?'Formuliere die Definition. Die Anfangsbuchstaben der Schlagworte helfen.':'Definiere aus dem Kopf, mit allen Schlagworten.'}</div>
+    <div id="kfront">${cue}<textarea id="kin" class="kin" rows="${G?2:5}" style="${G?'min-height:64px':''}" placeholder="${G?'z. B. § 3 Abs. 1 S. 2 PatG':'Aus dem Gedächtnis: tippen oder diktieren …'}" aria-label="Deine Antwort"></textarea>
+    <div class="kact">${SR?`<button class="btn" id="kmic" type="button">${ic('mikrofon','m')}<span>Diktieren</span></button>`:''}<button class="btn primary" id="kshow" type="button">Aufdecken${ic('weiter','m')}</button></div>
+    <p class="meta" id="khint" style="margin:4px 0 0">Erst abrufen, dann aufdecken. <span class="kbd">⌘/Strg + Enter</span> deckt auf.</p></div>
+    <div id="result" hidden><div id="kcmp"></div><div class="glass card"><div class="eyebrow">${ic('loesung','s')}${G?'Fundstelle und Wortlaut':'Merksatz'}</div>${G?`<div class="loes" style="margin-top:8px">${e.loesung.map(p=>`<p>${md(p)}</p>`).join('')}</div>`:`<div class="pk-merk">${pmark(e.kurz||'', x=>`<mark>${x}</mark>`)}</div><div class="loes" style="margin-top:10px">${e.loesung.slice(1).map(p=>`<p class="meta">${md(p)}</p>`).join('')}</div>`}</div>
+    <div id="kgrade"><div class="meta" style="margin:16px 0 0">${G?'Hast du die Norm getroffen?':'Hast du alle Schlagworte genannt?'}</div><div class="answers kgr"><button class="ans" data-g="0"><span class="mono" style="color:var(--muted)">1</span>Nicht gewusst</button><button class="ans" data-g="1"><span class="mono" style="color:var(--muted)">2</span>Teilweise</button><button class="ans" data-g="2"><span class="mono" style="color:var(--muted)">3</span>${G?'Getroffen':'Vollständig'}</button></div></div>
+    <div id="fb"></div><div class="actions" id="knext" hidden style="margin-top:16px"><button class="btn primary block" id="pknext">Weiter${ic('weiter','m')}</button></div></div>`;
+  karte(e, 0, null, {grade:paukGrade});
+}
+function paukGrade(g){ const S=PS, id=S.q.shift(), G=S.kind==='G', prev=P.u[id]; let k=S.k[id], fin=false, msg;
+  const back=n=>S.q.splice(Math.min(n,S.q.length),0,id);
+  if(g===2){ if(k>=3) fin=true; else { k++; back(3); msg=`Sitzt. Die Karte kommt in dieser Runde noch einmal, eine Stufe schwerer: ${STUFE[k]}.`; } }
+  else if(g===1){ S.lapse.add(id); back(3); msg=G?'Fast. Fundstelle noch einmal ansehen; die Karte kommt gleich wieder.':'Fast. Die fehlenden Schlagworte ansehen; die Karte kommt gleich wieder.'; }
+  else { S.lapse.add(id); const k0=k; k=G?3:Math.max(1,k-1); back(2); msg=(G?'Noch nicht. Fundstelle ansehen':'Noch nicht. Merksatz noch einmal lesen')+'; die Karte kommt gleich wieder'+(k<k0?', eine Stufe leichter.':'.'); }
+  S.k[id]=k; S.tries++;
+  if(fin){ const fresh=!prev||prev.r!==1||S.lapse.has(id)||(prev.k!=null&&prev.k<3); const n=fresh?0:Math.min((prev.n||0)+1,INT.length-1); P.u[id]={r:1,d:DAY(),n,k:3}; S.done.push(id);
+    msg=`${G?'Getroffen':'Frei abgerufen'}. Nächste Abfrage ${n?'in '+INT[n]+' Tagen':'morgen'}.`; }
+  else P.u[id]={r:0,d:DAY(),n:0,k};
+  const xp=g===2?10:g===1?5:2; addXp(xp); Store.save(P); radar();
+  const x=todayXp(); document.getElementById('fb').innerHTML=`<div class="box ${g===2?'ok':g===1?'merke':'bad'}" style="margin-top:14px"><div class="fb">${ic(g===2?'richtig':g===1?'tipp':'falsch')}<span>${msg}</span><span class="tag ${g?'ok':'bad'} xp mono">+${xp} XP</span></div><div class="dayxp"><span>Heute <b class="mono">${Math.min(x,GOAL)}/${GOAL}</b> XP${x>=GOAL?' · Tagesziel erreicht':''}</span><div class="bar ${x>=GOAL?'ok':''}"><i style="width:${Math.min(100,x/GOAL*100)}%"></i></div></div></div>`;
+  const nx=document.getElementById('knext'); nx.hidden=false; document.getElementById('pknext').onclick=()=>{ if(S.q.length) paukCard(); else paukEnd(); window.scrollTo(0,0); };
+  nx.scrollIntoView({behavior:'smooth',block:'center'}); celebrate();
+}
+function paukEnd(){ const S=PS; S.fin=true; S.q=[]; vPauk(S.scope,S.kind); }
 // Fallkette: Falltitel, Fortschritt der Fragen, gemeinsamer Sachverhalt, Abwandlungen bis zu dieser Frage
 function caseHead(e,c){ const q=c.einheiten.filter(x=>x.gruppe&&x.gruppe.id===e.gruppe.id); const abw=q.filter(x=>x.abwandlung&&x.schritt<=e.schritt);
   return `<h1>${esc(e.gruppe.titel)}</h1><div class="meta">Frage ${e.schritt} von ${e.gruppe.n}</div><div class="dots">${q.map(x=>`<i class="${x===e?'cur':st(x)==='ok'?'ok':st(x)==='bad'?'bad':''}"></i>`).join('')}</div>
@@ -975,7 +1091,7 @@ function vEnde(cid){
 }
 function vWdh(){
   chrome('Wiederholen','',streakPill()); const d=UNITS.filter(due); const wrong=UNITS.filter(e=>st(e)==='bad');
-  main.innerHTML=`<p class="lead" style="margin-top:4px">Falsch beantwortete Fälle und solche, deren Wiederholungsintervall abgelaufen ist (1, 3, 7, 14, 30, 60 Tage nach jeder richtigen Antwort).</p>
+  main.innerHTML=`${paukBox('alle')}<p class="lead" style="margin-top:4px">Falsch beantwortete Fälle und solche, deren Wiederholungsintervall abgelaufen ist (1, 3, 7, 14, 30, 60 Tage nach jeder richtigen Antwort).</p>
   <div class="stats"><div class="stat glass"><b class="mono">${d.length}</b><span>${ic('faellig','s')}fällig</span></div><div class="stat glass"><b class="mono">${wrong.length}</b><span>${ic('falsch','s')}falsch</span></div><div class="stat glass"><b class="mono">${UNITS.filter(e=>st(e)==='ok').length}</b><span>${ic('richtig','s')}gelöst</span></div></div>
   ${d.length?`<a class="btn primary block" href="#/lernen/${d[0].id}">Wiederholung starten${ic('weiter','m')}</a><div class="glass list" style="margin-top:12px">${d.map(e=>unitRow(e, KURS.get(e.kurs).titel)).join('')}</div>`:`<div class="glass card empty">${ic('tab-wdh')}<div><b>Nichts fällig.</b> ${goalMet()?'Tagesziel ist erreicht, der Streak steht.':`Noch ${GOAL-todayXp()} XP bis zum Tagesziel, dann wächst dein Streak.`}</div></div>`}
   ${radarSection()}`;

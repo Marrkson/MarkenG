@@ -14,6 +14,7 @@ import json
 import re
 from pathlib import Path
 
+from . import lu_merk
 from ._helpers import intro, karte, mc
 from ..gesetze import resolve
 
@@ -83,6 +84,95 @@ def _stichworte(definition, begriff, n=8):
     if len(out) > n:
         keep = set(sorted(out, key=lambda w: (w[0].isupper(), len(w)), reverse=True)[:n])
         out = [w for w in out if w in keep]
+    return out
+
+
+_FUND = {}
+_fp = Path(__file__).with_name("lu_fundstellen.json")
+if _fp.exists():
+    for _r in json.loads(_fp.read_text(encoding="utf-8")):
+        if _r.get("wortlaut") and _r["status"] in ("wörtlich", "inhaltlich", "anderer Abs.", "prüfen"):
+            _FUND.setdefault((_r["teil"], _r["begriff"]), []).append(_r)
+_ARTLAW = {"GGV", "EPÜ", "GG", "PVÜ", "UMV"}
+_VERGRL = {x["nr"]: x for x in json.loads((Path(__file__).resolve().parents[3] / "data" / "arbnerfg_vergrl.json").read_text(encoding="utf-8"))["nummern"]}
+
+
+def _gesetz(i):
+    """[G] und [RL]: steht im Gesetz bzw. in den Vergütungsrichtlinien; dort zählt die Fundstelle, der Inhalt nur grob."""
+    return (i.get("tag") or "") in ("G", "RL")
+
+
+def _fundstelle(i):
+    """Erste Fundstelle aus der Quellenangabe („**[G]** § 3 Abs. 1 S. 1 PatG; Art. 54 …“ -> „§ 3 Abs. 1 S. 1 PatG“)."""
+    if i.get("tag") == "RL":
+        m = re.search(r"Nr\.\s*(\d+)", i["quelle"])
+        if m:
+            return f"RL Nr. {m.group(1)}"
+    for t in (i["quelle"], i["definition"]):
+        t = re.sub(r"\*\*|\[[A-Z/]+\]", " ", t)
+        m = re.search(r"(?:§§?|Art\.|RL Nr\.|Nr\.)\s*\d[^;()]*", t)
+        if m:
+            return re.sub(r"\s+", " ", re.split(r"\.\s+[A-ZÄÖÜ„]|,\s+(?:Begriff|Inhalt|Bemessung)|\s[–-]\s|\s/\s", m.group(0))[0]).strip(" .,:")
+    return i["quelle"]
+
+
+def _normnr(f):
+    """„§ 3 Abs. 1 S. 1 PatG“ -> „§ 3“ (für Abgleich und Ablenker)."""
+    m = re.match(r"(§§?|Art\.|RL Nr\.|Nr\.)\s*(\d+[a-z]?)", f)
+    return f"{m.group(1).replace('§§', '§')} {m.group(2)}" if m else f
+
+
+def _unverlinkt(s):
+    """Zitat als reiner Text (Wortverbinder nach §/Art.): in Antwortoptionen der Fundstellenfrage, damit ein Tipp auf die Option
+    sie auswählt und nicht die Norm öffnet; verlinkt ist die Fundstelle in der Lösung."""
+    return re.sub(r"(§+|\bArt(?=\.)|\bNr(?=\.))", lambda m: m.group(1) + "\u2060", s)
+
+
+def _normteile(fs):
+    """Fundstelle in Prüfpunkte zerlegen: „§ 3 Abs. 1 S. 2 PatG“ -> ["§ 3", "Abs. 1", "S. 2", "PatG"].
+    Bei Aufzählungen („Abs. 1, 2“, „Nr. 1–3“) zählt die erste Zahl; die volle Fundstelle steht in der Lösung."""
+    fs = fs.split(":")[0]
+    out = []
+    for m in re.finditer(r"(§§?|Art\.|RL Nr\.|UAbs\.|Abs\.|S\.|Nr\.|Alt\.)\s*(\d+[a-z]?(?:\s[A-F]\b)?)|\b([A-ZÄÖÜ][A-Za-zÄÖÜäöü]*(?:G|O|VO|Ü|V|B|ZV))\b", fs):
+        t = m.group(3) or f"{m.group(1).replace('§§', '§')} {m.group(2)}"
+        if t not in out:
+            out.append(t)
+    return out
+
+
+def _normstich(fs, Q):
+    """Stichwort der Fundstelle mit Gesetz („§ 1 DesignG“); die App vergleicht nur „§ 1“."""
+    lw = re.search(r"\s([A-ZÄÖÜ][A-Za-zÄÖÜäöü]*(?:G|O|VO|Ü|V|B|ZV|RL))$", fs)
+    t = _normnr(fs)
+    return t if t.startswith("RL") else f"{t} {lw.group(1)}" if lw else Q(t)
+
+
+def _wortlaut(teil, i, law, art_law, n=2, maxlen=700):
+    """Amtlicher Wortlaut der zitierten Normen (tools/check_lu_fundstellen.py, gesetze-im-internet.de, EUR-Lex, epo.org)."""
+    out, seen = [], set()
+    if i.get("tag") == "RL":
+        m = re.search(r"Nr\.\s*(\d+)", i["quelle"])
+        x = _VERGRL.get(m.group(1)) if m else None
+        if x:
+            w = " ".join(x["absaetze"])
+            w = w if len(w) <= maxlen else w[:maxlen].rsplit(" ", 1)[0] + " …"
+            return [f"**Wortlaut RL Nr. {x['nr']} ({x['titel']}):** „{w}“"]
+        return []
+    for r in _FUND.get((teil, i["begriff"]), []):
+        art = r["law"] in _ARTLAW
+        nr = r["nr"].replace("§", " § ") if "§" in r["nr"] else r["nr"]
+        z = f"{'Art.' if art or '§' in r['nr'] else '§'} {nr}{' Abs. ' + r['abs'] if r.get('abs') else ''} {r['law']}"
+        if (r["law"], r["nr"]) in seen:
+            continue
+        seen.add((r["law"], r["nr"]))
+        w = r["wortlaut"]
+        w = w if len(w) <= maxlen else w[:maxlen].rsplit(" ", 1)[0] + " …"
+        # Wortlaut als Zitat ohne Verlinkung: Verweise darin („§ 73 Abs. 2 des Patentgesetzes“) meinen oft ein anderes Gesetz;
+        # ein Wortverbinder nach §/Art. verhindert, dass App und check_zitate sie als Zitate lesen. Verlinkt ist die Fundstelle darüber.
+        w = re.sub(r"(§+|\bArt(?=ikel|\.)|\bRegel(?=\s+\d))", lambda m: m.group(1) + "\u2060", w)
+        out.append(_qualifier(law, art_law)(f"**Wortlaut {z}:**") + " " + f"„{w}“")
+        if len(out) >= n:
+            break
     return out
 
 
@@ -213,14 +303,28 @@ def kurs(kid, teil, gebiet, law, titel, untertitel, farbe, beschreibung, art_law
         kapitel.append(dict(id=cid, titel=Q(f"{teil} {snr}: {sname}"), einheiten=ein))
 
     # ------------------------------------------------------------ Definitionen
+    # Je Gruppe zuerst die [R]-Begriffe (auswendig: Bedeutung, Umkehrfrage, Abfragekarte zum Ausformulieren), dann die [G]/[RL]-Begriffe
+    # (im Gesetz: Fundstelle, Bedeutung grob, Abfragekarte „Wo steht es?“ mit dem amtlichen Wortlaut). IDs: die bisherigen laufenden
+    # Nummern (Bedeutung, Umkehrfrage) und cid-k<j> (Karte [R]) bleiben, damit der Lernstand erhalten bleibt; neu sind cid-f<j>
+    # (Fundstellenfrage) und cid-g<j> (Karte [G]).
     alle = [i for g in d["definitionen"] for i in g["items"]]
+    fund_teil = [_fundstelle(i) for i in alle if _gesetz(i)]
     for g in d["definitionen"]:
         cid = kid + next(letters)
-        ein = []
+        ids, n = {}, 0
+        for i in g["items"]:
+            ids[(i["begriff"], "def")] = f"{cid}-{n}"
+            n += 1
+            if (i.get("tag") or "") == "R":
+                ids[(i["begriff"], "rev")] = f"{cid}-{n}"
+                n += 1
         defs_g = [_flat(i["definition"]) for i in g["items"]]
         defs_a = [_flat(i["definition"]) for i in alle]
-        for i in g["items"]:
+        rq, rk, gq, gk = [], [], [], []
+        for j, i in enumerate(g["items"]):
             key = cid + i["begriff"]
+            tag = i.get("tag") or ""
+            lern = "G" if _gesetz(i) else "R"
             richtig = _flat(i["definition"])
             dist = _pick(defs_g, {richtig}, 3, key)
             if len(dist) < 3:
@@ -229,29 +333,54 @@ def kurs(kid, teil, gebiet, law, titel, untertitel, farbe, beschreibung, art_law
             loes = [Q(f"**{i['begriff']}:** {i['definition']}"), Q(f"Quelle: {i['quelle']}")]
             if i.get("klausur"):
                 loes.append(Q(f"In der Klausur: {i['klausur']}"))
-            tag = i.get("tag") or ""
-            merke = TAGTEXT.get(tag, "")
-            ein.append(mc(f"{cid}-{len(ein)}", Q(i["begriff"]), Q(f"Was bedeutet „{i['begriff']}“?" + (f" [{tag}]" if tag else "")),
-                          [Q(x) for x in o], r, loes, merke=merke, level=2 if tag == "R" else 1, abschnitt="Definition"))
-            if tag == "R":
-                begriffe = [x["begriff"] for x in g["items"]] + [x["begriff"] for x in alle]
-                o, r = _shuffle(i["begriff"], _pick(begriffe, {i["begriff"]}, 3, key + "rev"), key + "rev")
-                ein.append(mc(f"{cid}-{len(ein)}", Q(f"Begriff gesucht: {_flat(i['begriff'], 40)}"),
-                              Q(f"Welcher Begriff ist so definiert? „{_flat(i['definition'], 260)}“"), [Q(x) for x in o], r, loes,
-                              merke=merke, level=2, abschnitt="Umkehrfrage [R]"))
-        for j, i in enumerate(g["items"]):
-            tag = i.get("tag") or ""
-            loes = [Q(f"**{i['begriff']}:** {i['definition']}"), Q(f"Quelle: {i['quelle']}")]
-            if i.get("klausur"):
-                loes.append(Q(f"In der Klausur: {i['klausur']}"))
-            ein.append(karte(f"{cid}-k{j}", Q(i["begriff"]), Q(f"Definieren Sie „{i['begriff']}“." + (f" [{tag}]" if tag else "")), loes,
-                             stichworte=_stichworte(i["definition"], i["begriff"]), merke=TAGTEXT.get(tag, ""),
-                             level=2 if tag == "R" else 1, abschnitt="Abfragekarten: selbst formulieren"))
+            merke = TAGTEXT.get(tag, TAGTEXT["G"] if lern == "G" else TAGTEXT["R"])
+            if lern == "R":
+                rq.append(mc(ids[(i["begriff"], "def")], Q(i["begriff"]), Q(f"Was bedeutet „{i['begriff']}“? [R]"),
+                             [Q(x) for x in o], r, loes, merke=merke, level=2, abschnitt="Auswendig [R]: erkennen"))
+                if (i["begriff"], "rev") in ids:
+                    begriffe = [x["begriff"] for x in g["items"]] + [x["begriff"] for x in alle]
+                    o2, r2 = _shuffle(i["begriff"], _pick(begriffe, {i["begriff"]}, 3, key + "rev"), key + "rev")
+                    rq.append(mc(ids[(i["begriff"], "rev")], Q(f"Begriff gesucht: {_flat(i['begriff'], 40)}"),
+                                 Q(f"Welcher Begriff ist so definiert? „{_flat(i['definition'], 260)}“"), [Q(x) for x in o2], r2, loes,
+                                 merke=merke, level=2, abschnitt="Auswendig [R]: erkennen"))
+                mk = lu_merk.karten(teil, i["begriff"])
+                if not mk:
+                    print(f"  Hinweis: kein Merksatz für [R] {teil}|{i['begriff']} (lu_merk.py)")
+                    mk = [(i["begriff"], i["definition"], _stichworte(i["definition"], i["begriff"]))]
+                nk = len(mk)
+                for m, (mt, kurz, sw) in enumerate(mk):
+                    lk = [Q(f"**Merksatz:** {kurz}")] + ([Q(f"**Ausführlich:** {i['definition']}")] if m == 0 and _flat(kurz) != _flat(i["definition"]) else []) + loes[1:]
+                    e = karte(f"{cid}-k{j}" + ("" if m == 0 else chr(96 + m)), Q(mt),
+                              Q(f"Definieren Sie „{mt.strip('„“')}“ – auswendig, mit allen Schlagworten."), lk,
+                              stichworte=[Q(x) for x in sw], merke=merke, level=2, abschnitt="Auswendig [R]: selbst formulieren")
+                    e["kurz"] = Q(kurz)
+                    rk.append(e)
+                for e in (rq[-2:] if (i["begriff"], "rev") in ids else rq[-1:]) + rk[-nk:]:
+                    e["lern"] = "R"
+                continue
+            # [G] / [RL]: Fundstelle zuerst
+            fs = _fundstelle(i)
+            wl = _wortlaut(teil, i, law, art_law)
+            loes_g = [Q(f"**Fundstelle:** {fs}")] + wl + [Q(f"**Kurz:** {i['definition']}")] + loes[1:]
+            fd = _pick([f for f in fund_teil if _normnr(f) != _normnr(fs)], {fs}, 3, key + "fs")
+            o3, r3 = _shuffle(fs, fd, key + "fs")
+            gq.append(mc(f"{cid}-f{j}", Q(f"Fundstelle: {i['begriff']}"), Q(f"Wo steht „{i['begriff']}“ im Gesetz?" + (f" [{tag}]" if tag else "")),
+                         [_unverlinkt(Q(x)) for x in o3], r3, loes_g, merke=merke, level=1, abschnitt="Im Gesetz [G]: Fundstelle und Inhalt"))
+            gq.append(mc(ids[(i["begriff"], "def")], Q(i["begriff"]), Q(f"Was bedeutet „{i['begriff']}“ ungefähr?" + (f" [{tag}]" if tag else "")),
+                         [Q(x) for x in o], r, loes_g, merke=merke, level=1, abschnitt="Im Gesetz [G]: Fundstelle und Inhalt"))
+            gk.append(karte(f"{cid}-g{j}", Q(i["begriff"]), Q(f"Wo steht „{i['begriff'].strip('„“')}“? Norm so genau wie möglich: Paragraf, Absatz, Satz, Nummer, Gesetz."),
+                            loes_g, stichworte=[_unverlinkt(x) for x in _normteile(fs)], merke=merke, level=1,
+                            abschnitt="Im Gesetz [G]: Fundstelle aus dem Kopf"))
+            gk[-1]["fund"] = _unverlinkt(Q(fs.split(":")[0]))
+            for e in gq[-2:] + gk[-1:]:
+                e["lern"] = "G"
+        ein = rq + rk + gq + gk
         kapitel.append(dict(id=cid, titel=Q(f"{teil} Definitionen: {re.sub(r'^[A-Za-z0-9IVX]+[.)]\s*', '', g['gruppe'])}"), einheiten=ein))
 
     n_def = len(alle)
     n_r = sum(1 for i in alle if i.get("tag") == "R")
     return dict(id=kid, gebiet=gebiet, reihe=REIHE, titel=titel, untertitel=untertitel, farbe=farbe, icon="schema",
                 beschreibung=beschreibung + f" Stand der Vorlage: {DATA.get('stand', '')}; {len(d['schemata'])} Schemata, "
-                                           f"{n_def} Definitionen, davon {n_r} aus der Rechtsprechung [R].",
+                                           f"{n_def} Definitionen: {n_r} aus der Rechtsprechung [R] zum Auswendiglernen, {n_def - n_r} im Gesetz [G] "
+                                           f"mit Fundstellenfrage und amtlichem Wortlaut.",
                 kapitel=kapitel)

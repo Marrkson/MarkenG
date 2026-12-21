@@ -63,6 +63,21 @@
   Tastaturmikrofon), Aufdecken, Abgleich mit `stichworte`, Selbstbewertung nicht gewusst / teilweise / gewusst. Zählt in `QUIZ` und
   damit in Wiederholung und Fortschritt; „teilweise“ speichert richtig mit n=0 (morgen wieder fällig). Die LU-Kurse haben je Definition
   und je Schema eine Karte (`_lu._stichworte`, `_lu._unterpunkte`). Nur deutsche Oberfläche: die englische App enthält keine Karten.
+- LU-Definitionen getrennt nach Lernart (Feld `lern` der Einheit, Abzeichen in Liste und Ansicht): [R] auswendig (Bedeutung, Umkehrfrage,
+  Karte „möglichst wörtlich“), [G]/[RL] im Gesetz (Fundstellenfrage cid-f<j>, Bedeutung grob, Karte cid-g<j> „Wo steht es?“ mit dem
+  amtlichen Wortlaut). Einheiten-IDs der älteren Einheiten bleiben stabil (Lernstand). Wortlaut aus
+  `src/knowledge/kurse/lu_fundstellen.json`, erzeugt von `python3 tools/check_lu_fundstellen.py --json src/knowledge/kurse/lu_fundstellen.json`
+  (lädt die Gesetze als XML von gesetze-im-internet.de, GGV/EPÜ aus data/; prüft, ob die Definition in der zitierten Norm steht).
+  Nach jedem Import der Lernübersicht erneut ausführen. Zitierter Wortlaut und Antwortoptionen der Fundstellenfrage sind absichtlich
+  unverlinkt (Wortverbinder U+2060 nach §/Art.).
+- Diktieren in der Abfragekarte: Einfügen an der Cursorstelle, Tippen/Löschen verschiebt nur die Einfügestelle; je Start frische
+  Instanz; iOS/Safari ohne `continuous`, mit Neustart nach jeder Pause (Test mit gefälschter SpeechRecognition siehe Verlauf).
   Einheiten baut `kurse/_lu.py` (Schema je Gliederungspunkt als intro + Reihenfolge-Drill, je Definition eine MC-Frage, bei [R] die
   Umkehrfrage); Zitate ohne Gesetz qualifiziert `_lu._qualifier` (§ → Hauptgesetz des Teils, sonst BGB; Art. → GGV bzw. EPÜ),
   Sonderfälle in `_lu.FIXES`.
+
+### Definitionen-Trainer (`#/pauken/<Kurs|alle>/<R|G>`)
+- [R]: kompakte Merksätze mit fett markierten Schlagworten in `src/knowledge/kurse/lu_merk.py` (Schlüssel „TEIL|Begriff“, mehrere Karten je Begriff möglich). Fett = Lücke, Anfangsbuchstabe und Prüfpunkt. `_lu.py` meldet [R]-Begriffe ohne Merksatz.
+- Ablauf je Karte: Einprägen, Lückentext, Anfangsbuchstaben, frei; Stufe in `P.u[id].k`. Nicht Gewusstes kommt in derselben Runde wieder; frei abgerufen = morgen, dann 3/7/14/30/60 Tage. Je Runde höchstens 5 neue, 12 Karten.
+- [G]: nur die Fundstelle; Bestandteile (§, Abs., S., Nr., Gesetz) werden einzeln abgeglichen (`nfold`/`nhit` in kurs.html).
+- Die Route `pauken` steht vorn in der Routentabelle, weil die englische App das Ende der Tabelle ersetzt.

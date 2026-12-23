@@ -1588,14 +1588,14 @@ const Store = (()=>{
   // Lerntage (die letzten 14) und überbrückte Tage (die letzten 90). Alte Cookies ohne die hinteren Felder bleiben lesbar.
   const decode = (u, m) => {
     const p = {u:{}, s:{last:0,cnt:0,best:0}, xp:0, last:'', ack:0, t:{d:0,x:0}, g:[], r:{n:0,w:0}, a:[], f:[]};
-    if(u){ for(const part of u.split('_')){ const [id,r,d,n]=part.split('.'); if(id) p.u[id]={r:+r,d:+d,n:+n||0}; } }
+    if(u){ for(const part of u.split('_')){ const [id,r,d,n,k]=part.split('.'); if(id){ p.u[id]={r:+r,d:+d,n:+n||0}; if(k!=null&&k!=='') p.u[id].k=Math.max(0,Math.min(3,+k||0)); } } }
     if(m){ const [last,cnt,best,xp,lastU,ack,td,tx,g,rn,rw,a,f]=m.split(','); p.s={last:+last||0,cnt:+cnt||0,best:+best||0}; p.xp=+xp||0; p.last=lastU||''; p.ack=+ack||0;
       p.t={d:+td||0,x:+tx||0}; p.g=(g||'').split('|').map(Number).filter(Boolean);
       p.r={n:+rn||0,w:+rw||0}; p.a=(a||'').split('|').map(Number).filter(Boolean); p.f=(f||'').split('|').map(Number).filter(Boolean); }
     return p; };
   const load = () => decode(rd(NAME), rd(META));
   const save = p => {
-    wr(NAME, Object.entries(p.u).map(([id,v])=>`${id}.${v.r}.${v.d}.${v.n}`).join('_'));
+    wr(NAME, Object.entries(p.u).map(([id,v])=>`${id}.${v.r}.${v.d}.${v.n}${v.k!=null?'.'+v.k:''}`).join('_'));
     wr(META, [p.s.last,p.s.cnt,p.s.best,p.xp,p.last,p.ack,p.t.d,p.t.x,p.g.slice(-90).join('|'),p.r.n,p.r.w,p.a.slice(-14).join('|'),p.f.slice(-90).join('|')].join(','));
     Push.sync(p);
   };
@@ -1697,7 +1697,7 @@ const Transfer = (()=>{
     const str = v => typeof v==='string' ? v : '';
     const f = o && (o.fortschritt || (o.u ? o : null) || (o.roh && typeof o.roh==='object' ? Store.decode(str(o.roh.mgk_p), str(o.roh.mgk_m)) : null));
     if(!f || typeof f.u!=='object' || Array.isArray(f.u)) throw new Error('Das JSON enthält keinen IPelico-Fortschritt.');
-    const u={}; for(const [id,v] of Object.entries(f.u)) if(ID.test(id) && v && typeof v==='object') u[id]={r:v.r?1:0, d:int(v.d), n:int(v.n)};
+    const u={}; for(const [id,v] of Object.entries(f.u)) if(ID.test(id) && v && typeof v==='object') { u[id]={r:v.r?1:0, d:int(v.d), n:int(v.n)}; if(v.k!=null) u[id].k=Math.min(3,int(v.k)); }
     const s=f.s||{};
     const t=f.t&&typeof f.t==='object'?f.t:{};
     const p={u, s:{last:int(s.last),cnt:int(s.cnt),best:int(s.best)}, xp:int(f.xp), last:ID.test(f.last||'')?f.last:'', ack:f.ack?1:0,
@@ -1975,31 +1975,45 @@ const ntoks = s => nfold(s).split(/[\s,;()\/]+/).map(t=>t.replace(/[–-]\d.*$/,
 const nhit = (w, toks) => { const c=ntoks(w); return /^(§|art)/.test(c[0]) ? c.every(t=>toks.includes(t)) : toks.includes(c[0]); };
 function karte(e, idx, c, opt){
   const kin=document.getElementById('kin'), show=document.getElementById('kshow'), mic=document.getElementById('kmic'), hint=document.getElementById('khint'); let shown=false;
-  // ---- Diktieren (Web Speech API, de-DE). Jede Äußerung wird an der Cursorstelle eingefügt; Tippen oder Löschen während des Diktats
-  // verschiebt nur die Einfügestelle, das Diktat läuft weiter. Jeder Start nimmt eine frische Instanz; Ereignisse alter Instanzen
-  // werden verworfen. iPhone/iPad und Safari: ohne „continuous“ (dort liefert es doppelte Ergebnisse), stattdessen Neustart nach jeder Pause.
-  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-  const SAFARI=/iP(hone|ad|od)/.test(navigator.userAgent)||(/Safari\//.test(navigator.userAgent)&&!/Chrom|Android/.test(navigator.userAgent));
-  let rec=null, on=false, seg=null, nres=0, fails=0, t0=0;
+  // ---- Diktieren (Web Speech API, de-DE). Gesprochenes wird an der gemerkten Einfügestelle eingesetzt. Nach jeder Sprechpause beendet
+  // der Browser den Durchlauf; dann startet dieselbe Instanz neu (ein Tipp bleibt gültig), notfalls eine frische. Ein Wächter startet neu,
+  // wenn 10 s lang gar kein Ereignis kommt. Tippen oder Löschen bricht den laufenden Durchlauf ab; danach geht es an der neuen Stelle weiter.
+  // „continuous“ nur am Desktop: Safari und Android liefern damit doppelte Ergebnisse.
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition; const UA=navigator.userAgent;
+  const SAFARI=/iP(hone|ad|od)/.test(UA)||(/Safari\//.test(UA)&&!/Chrom|Android/.test(UA)), CONT=!SAFARI&&!/Android/.test(UA);
+  let rec=null, on=false, live=false, seg=null, caret=null, fails=0, t0=0, ran=false, bounced=false, edit=0, wd=0, rt=0;
   const label=t=>{ if(mic) mic.querySelector('span').textContent=t; };
-  const ui=st=>{ on=st; if(mic){ mic.classList.toggle('rec',st); label(st?'Stopp':'Diktieren'); } };
-  const anchor=()=>{ const v=kin.value, a=kin.selectionStart??v.length, b=kin.selectionEnd??a; const pre=v.slice(0,a); return {pre: pre&&!/\s$/.test(pre)?pre+' ':pre, post:v.slice(b)}; };
-  const kill=()=>{ const r=rec; rec=null; if(r){ r.onresult=r.onend=r.onerror=null; try{ r.abort(); }catch(_){ try{ r.stop(); }catch(__){} } } };
-  const stopRec=()=>{ ui(false); if(rec){ const r=rec; rec=null; r.onresult=null; r.onerror=null; r.onend=null; try{ r.stop(); }catch(_){} } };
-  const listen=()=>{ kill(); const r=new SR(); rec=r; r.lang='de-DE'; r.continuous=!SAFARI; r.interimResults=true; nres=0; seg={from:0,...anchor()}; t0=Date.now();
-    r.onresult=ev=>{ if(r!==rec) return; nres=ev.results.length; let t=''; for(let i=seg.from;i<ev.results.length;i++) t+=ev.results[i][0].transcript;
-      t=t.replace(/^\s+/,''); if(!t) return; kin.value=seg.pre+t+seg.post; const pos=(seg.pre+t).length; try{ kin.setSelectionRange(pos,pos); }catch(_){} fails=0; };
-    r.onerror=ev=>{ if(r!==rec) return; if(ev.error==='not-allowed'||ev.error==='service-not-allowed'){ on=false; hint.textContent='Kein Zugriff auf das Mikrofon. Bitte in den Einstellungen erlauben oder das Mikrofon der Tastatur nutzen.'; }
-      else if(ev.error==='audio-capture'){ on=false; hint.textContent='Kein Mikrofon gefunden. Das Mikrofon der Tastatur geht immer.'; }
-      else if(ev.error!=='no-speech'&&ev.error!=='aborted') hint.textContent='Diktieren unterbrochen ('+ev.error+'). Einfach noch einmal auf „Diktieren“ tippen.'; };
-    r.onend=()=>{ if(r!==rec) return; rec=null;
-      if(on){ fails = Date.now()-t0<800 ? fails+1 : 0; if(fails<3){ setTimeout(()=>{ if(on&&!rec) listen(); }, 150); return; } hint.textContent='Diktieren hat aufgehört. Noch einmal auf „Diktieren“ tippen.'; }
-      ui(false); };
-    try{ r.start(); }catch(_){ rec=null; ui(false); hint.textContent='Diktieren ließ sich nicht starten. Das Mikrofon der Tastatur geht immer.'; } };
-  if(mic) mic.onclick=()=>{ if(on){ stopRec(); return; } fails=0; ui(true); listen(); };
-  // Manuelle Änderung während des Diktats: alles bisher Gesagte bleibt, wie es jetzt dasteht; Neues kommt an die Cursorstelle
-  kin.addEventListener('input', ev=>{ if(rec&&ev.isTrusted) seg={from:nres,...anchor()}; });
-  kin.addEventListener('click', ()=>{ if(rec) seg={from:nres,...anchor()}; });
+  const say=t=>{ if(hint) hint.textContent=t; };
+  const ui=st=>{ on=st; if(!st){ clearTimeout(wd); clearTimeout(rt); live=false; } if(mic){ mic.classList.toggle('rec',st); label(st?'Stopp':'Diktieren'); } };
+  const anchor=()=>{ const v=kin.value, a=Math.min(caret?caret.a:v.length,v.length), b=Math.min(caret?caret.b:v.length,v.length); const pre=v.slice(0,a); return {pre: pre&&!/\s$/.test(pre)?pre+' ':pre, post:v.slice(b)}; };
+  const kill=()=>{ const r=rec; rec=null; live=false; if(r){ r.onstart=r.onaudiostart=r.onspeechstart=r.onresult=r.onend=r.onerror=null; try{ r.abort(); }catch(_){ try{ r.stop(); }catch(__){} } } };
+  const stopRec=msg=>{ const was=on; ui(false); kill(); if(msg) say(msg); else if(was) say('Diktat beendet. Erst abrufen, dann aufdecken.'); };
+  const arm=()=>{ clearTimeout(wd); if(on) wd=setTimeout(()=>{ if(on){ kill(); listen(); } }, 10000); };
+  const go=r=>{ seg=null; live=true; t0=Date.now(); r.start(); arm(); };
+  const again=ms=>{ clearTimeout(rt); rt=setTimeout(()=>{ if(!on) return; if(Date.now()-edit<600) return again(300);
+    const r=rec; if(r&&fails<2){ try{ go(r); return; }catch(_){} } listen(); }, ms); };
+  const listen=()=>{ kill(); const r=new SR(); rec=r; r.lang='de-DE'; r.continuous=CONT; r.interimResults=true;
+    r.onstart=()=>{ if(r!==rec) return; ran=true; say('Hört zu. Pausen sind in Ordnung; „Stopp“ beendet das Diktat.'); arm(); };
+    r.onaudiostart=r.onspeechstart=()=>{ if(r===rec) arm(); };
+    r.onresult=ev=>{ if(r!==rec||!live) return; arm(); let t=''; for(let i=0;i<ev.results.length;i++) t+=ev.results[i][0].transcript;
+      t=t.replace(/^\s+/,''); if(!t) return; if(!seg) seg=anchor(); const gap=seg.post&&!/^[\s.,;:!?)]/.test(seg.post)&&!/\s$/.test(t)?' ':'';
+      kin.value=seg.pre+t+gap+seg.post; const pos=(seg.pre+t).length; caret={a:pos,b:pos}; try{ kin.setSelectionRange(pos,pos); }catch(_){} fails=0; ran=true; };
+    r.onerror=ev=>{ if(r!==rec) return; const c=ev.error;
+      if(c==='not-allowed'||c==='service-not-allowed') stopRec(ran?'Der Browser hat das Diktat in der Pause beendet. Bitte noch einmal auf „Diktieren“ tippen; dein Text bleibt stehen.':'Kein Zugriff auf das Mikrofon. Bitte in den Einstellungen erlauben oder das Mikrofon der Tastatur nutzen.');
+      else if(c==='audio-capture') stopRec('Kein Mikrofon gefunden. Das Mikrofon der Tastatur geht immer.'); };
+    r.onend=()=>{ if(r!==rec) return; live=false; clearTimeout(wd); if(!on){ rec=null; return; }
+      fails = !bounced && Date.now()-t0<800 ? fails+1 : 0; bounced=false;
+      if(fails>=4){ stopRec('Diktieren hat aufgehört. Noch einmal auf „Diktieren“ tippen; das Mikrofon der Tastatur geht immer.'); return; }
+      again([150,400,900,1500][fails]); };
+    try{ go(r); }catch(_){ stopRec('Diktieren ließ sich nicht starten. Das Mikrofon der Tastatur geht immer.'); } };
+  if(mic) mic.onclick=()=>{ if(on){ stopRec(); return; } fails=0; ran=false; bounced=false; ui(true); listen(); };
+  // Einfügestelle: nur aus echten Eingaben des Nutzers lesen (ohne Fokus liefert das Textfeld sonst teils 0). Läuft gerade ein Durchlauf,
+  // wird er verworfen und nach der Eingabe neu gestartet, damit nichts Gesagtes den geänderten Text überschreibt.
+  const mark=()=>{ const v=kin.value; caret={a:kin.selectionStart??v.length, b:kin.selectionEnd??v.length}; seg=null; edit=Date.now();
+    if(on&&live&&rec){ live=false; bounced=true; try{ rec.abort(); }catch(_){} } };
+  kin.addEventListener('input', ev=>{ if(ev.isTrusted) mark(); });
+  // kein „select“: das feuert auch nach dem eigenen setSelectionRange und würde jeden Durchlauf abbrechen
+  ['click','keyup'].forEach(n=>kin.addEventListener(n, ev=>{ if(ev.isTrusted) mark(); }));
   const reveal=()=>{ if(shown) return; shown=true; stopRec(); const a=kin.value.trim(); const fa=kfold(a);
     const GK=e.lern==='G', nt=GK?ntoks(a):null;
     const kw=(e.stichworte||[]).map(w=>GK?{w, norm:true, head:/^(§|Art|RL)/.test(w), hit: !!a && nhit(w,nt)}:{w, norm:isNorm(w), hit: !!a && khit(w,fa)}); const n=kw.filter(x=>x.hit).length;
@@ -2027,7 +2041,7 @@ function karte(e, idx, c, opt){
   document.onkeydown=ev=>{ if(!/^#\/(lernen|pauken)/.test(location.hash)||ev.target===kin) return; const nx=document.getElementById('knext');
     if(nx&&!nx.hidden){ if(ev.key==='Enter'||ev.key==='ArrowRight'){ const a=nx.querySelector('.btn'); if(a) a.click(); } return; }
     if(shown&&/^[1-3]$/.test(ev.key)) grade(+ev.key-1); else if(!shown&&ev.key===' '){ ev.preventDefault(); reveal(); } };
-  window.addEventListener('hashchange', ()=>{ on=false; kill(); }, {once:true});
+  window.addEventListener('hashchange', ()=>{ ui(false); kill(); }, {once:true});
   if(matchMedia('(hover:hover)').matches) kin.focus();
   if(!opt&&e.lern) hint.insertAdjacentHTML('afterend', `<p class="meta" style="margin:8px 0 0"><a href="#/pauken/${e.kurs}/${e.lern}">${e.lern==='R'?'Schrittweise einprägen: zum Definitionen-Trainer':'Alle Fundstellen am Stück: zum Trainer'}</a></p>`);
 }
@@ -2037,8 +2051,12 @@ function karte(e, idx, c, opt){
 // Frei abgerufen = raus aus der Runde, wieder fällig morgen, dann nach 3, 7, 14, 30, 60 Tagen. Stufe je Karte: P.u[id].k (1–3).
 const PAUK_NEW=5, PAUK_MAX=12, STUFE=['Einprägen','Lückentext','Anfangsbuchstaben','Frei aus dem Kopf'];
 let PS=null;
+// Laufende Runde übersteht Neuladen und das Schließen der App (nur am selben Tag; der Lernstand je Karte liegt ohnehin im Fortschritt)
+const psSave = () => { try{ if(PS&&PS.q.length&&!PS.fin) localStorage.setItem('mgk_pauk', JSON.stringify({...PS, lapse:[...PS.lapse], day:DAY()})); else localStorage.removeItem('mgk_pauk'); }catch(e){} };
+const psLoad = () => { try{ const o=JSON.parse(localStorage.getItem('mgk_pauk')||'null'); if(!o||o.day!==DAY()||!Array.isArray(o.q)) return null;
+  o.q=o.q.filter(id=>UNIT.has(id)); if(!o.q.length) return null; o.lapse=new Set(o.lapse||[]); o.k=o.k||{}; o.done=o.done||[]; o.tries=+o.tries||0; o.n0=+o.n0||o.q.length; return o; }catch(e){ return null; } };
 const paukAll = (scope,kind) => UNITS.filter(e=>e.typ==='karte'&&e.lern===kind&&(scope==='alle'||e.kurs===scope));
-const kOf = e => { const v=P.u[e.id]; return !v ? 0 : v.k!=null ? v.k : (v.r===1&&v.n>0 ? 3 : 1); };
+const kOf = e => { const v=P.u[e.id]; return !v ? 0 : v.k!=null ? v.k : (v.r===1 ? 3 : 1); };
 const paukDue = e => !!P.u[e.id] && (kOf(e)<3 || due(e));
 const paukStat = (scope,kind) => { const a=paukAll(scope,kind); return {a, neu:a.filter(e=>!P.u[e.id]), due:a.filter(paukDue), fest:a.filter(e=>P.u[e.id]&&!paukDue(e))}; };
 const paukTitel = kind => kind==='R' ? 'Definitionen auswendig' : 'Fundstellen im Gesetz';
@@ -2046,6 +2064,7 @@ function paukBox(scope){ const row=kind=>{ const s=paukStat(scope,kind); return 
   const h=row('R')+row('G'); return h?`<div class="sh"><h2>Definitionen-Trainer</h2></div><div class="glass list" style="margin-bottom:16px">${h}</div>`:''; }
 const pmark = (s, f) => esc(s).replace(/\*\*(.+?)\*\*/g, (m,x)=>f(x));
 function vPauk(scope, kind){ scope=scope||'alle'; kind=kind==='G'?'G':'R'; const key=scope+'/'+kind;
+  if(!PS){ const o=psLoad(); if(o&&o.key===key) PS=o; }
   if(PS&&PS.key===key&&PS.q.length) return paukCard();
   const s=paukStat(scope,kind); const R=kind==='R'; chrome('Trainer', scope==='alle'?'#/wdh':`#/kurs/${scope}`, streakPill());
   const fin = PS&&PS.key===key&&PS.fin ? PS : null; if(fin) PS=null;
@@ -2057,7 +2076,7 @@ function vPauk(scope, kind){ scope=scope||'alle'; kind=kind==='G'?'G':'R'; const
   <div class="stats"><div class="stat glass"><b class="mono">${s.due.length}</b><span>${ic('faellig','s')}fällig</span></div><div class="stat glass"><b class="mono">${s.neu.length}</b><span>${ic('intro','s')}neu</span></div><div class="stat glass"><b class="mono">${s.fest.length}</b><span>${ic('richtig','s')}sitzen</span></div></div>
   ${q.length?`<button class="btn primary block" id="pkstart">${d.length||neu.length?`Runde starten: ${d.length?d.length+' fällig':''}${d.length&&neu.length?' + ':''}${neu.length?neu.length+' neu':''}`:`Nichts fällig. Trotzdem üben (${q.length})`}${ic('weiter','m')}</button>`:`<div class="glass card empty">${ic('tab-wdh')}<div>Keine Karten in diesem Bereich.</div></div>`}
   <div class="glass card" style="margin-top:16px"><div class="eyebrow">${ic('tipp','s')}So lernst du hier</div><ol class="pk-how">${R?`<li><b>Einprägen:</b> Merksatz lesen, Schlagworte sind markiert.</li><li><b>Lückentext:</b> Die Schlagworte fehlen, du ergänzt sie.</li><li><b>Anfangsbuchstaben:</b> Nur noch die ersten Buchstaben der Schlagworte.</li><li><b>Frei:</b> Nur der Begriff. Tippen oder diktieren, dann aufdecken.</li>`:`<li><b>Einprägen:</b> Fundstelle und Wortlaut ansehen.</li><li><b>Abrufen:</b> Norm aus dem Kopf nennen, zum Beispiel „§ 3 Abs. 1 S. 2 PatG“.</li>`}<li>Was noch nicht sitzt, kommt in derselben Runde wieder. Was sitzt, kommt morgen, dann nach 3, 7, 14, 30 und 60 Tagen.</li><li>Je Runde höchstens ${PAUK_NEW} neue Karten: lieber täglich kurz als selten lang.</li></ol></div>`;
-  const b=document.getElementById('pkstart'); if(b) b.onclick=()=>{ PS={key,scope,kind,q:q.map(e=>e.id),k:{},lapse:new Set(),done:[],tries:0,n0:q.length}; paukCard(); window.scrollTo(0,0); };
+  const b=document.getElementById('pkstart'); if(b) b.onclick=()=>{ PS={key,scope,kind,q:q.map(e=>e.id),k:{},lapse:new Set(),done:[],tries:0,n0:q.length}; psSave(); paukCard(); window.scrollTo(0,0); };
   document.onkeydown=ev=>{ if(location.hash.startsWith('#/pauken')&&ev.key==='Enter'&&b&&!PS) b.click(); }; celebrate();
 }
 function paukCard(){ const S=PS, id=S.q[0], e=UNIT.get(id), G=S.kind==='G'; if(!e){ S.q.shift(); return S.q.length?paukCard():paukEnd(); }
@@ -2069,7 +2088,7 @@ function paukCard(){ const S=PS, id=S.q[0], e=UNIT.get(id), G=S.kind==='G'; if(!
   if(k===0){
     main.innerHTML=`${bar}${tags}<h1>${esc(e.titel)}</h1><div class="glass card"><div class="eyebrow">${ic('merke','s')}${G?'Fundstelle':'Merksatz'}</div>${G?`<div class="loes" style="margin-top:8px">${e.loesung.slice(0,2).map(p=>`<p>${md(p)}</p>`).join('')}</div>`:`<div class="pk-merk">${pmark(e.kurz||'', x=>`<mark>${x}</mark>`)}</div>${quelle?`<p class="meta" style="margin:10px 0 0">${md(quelle)}</p>`:''}`}</div>
       <p class="meta" style="margin:12px 0 0">${G?'Einmal im Gesetz aufschlagen hilft. Die Abfrage kommt gleich in dieser Runde.':'Einmal laut lesen und auf die markierten Schlagworte achten. Danach sind sie verdeckt.'}</p><div class="actions" style="margin-top:16px"><button class="btn primary block" id="pkgo">${G?'Weiter':'Verdecken und abrufen'}${ic('weiter','m')}</button></div>`;
-    document.getElementById('pkgo').onclick=()=>{ if(G){ S.k[id]=3; S.q.shift(); S.q.splice(Math.min(3,S.q.length),0,id); } else S.k[id]=1; paukCard(); window.scrollTo(0,0); };
+    document.getElementById('pkgo').onclick=()=>{ if(G){ S.k[id]=3; S.q.shift(); S.q.splice(Math.min(3,S.q.length),0,id); } else S.k[id]=1; psSave(); paukCard(); window.scrollTo(0,0); };
     document.onkeydown=ev=>{ if(location.hash.startsWith('#/pauken')&&(ev.key==='Enter'||ev.key===' ')){ ev.preventDefault(); const g=document.getElementById('pkgo'); if(g) g.click(); } }; return; }
   const sw=e.stichworte||[]; const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
   const cue = G ? '' : k===1 ? `<div class="pk-cue">${pmark(e.kurz||'', x=>`<span class="gap" style="width:${Math.min(16,Math.max(4,x.length*.8)).toFixed(1)}ch"></span>`)}</div>`
@@ -2093,12 +2112,12 @@ function paukGrade(g){ const S=PS, id=S.q.shift(), G=S.kind==='G', prev=P.u[id];
   if(fin){ const fresh=!prev||prev.r!==1||S.lapse.has(id)||(prev.k!=null&&prev.k<3); const n=fresh?0:Math.min((prev.n||0)+1,INT.length-1); P.u[id]={r:1,d:DAY(),n,k:3}; S.done.push(id);
     msg=`${G?'Getroffen':'Frei abgerufen'}. Nächste Abfrage ${n?'in '+INT[n]+' Tagen':'morgen'}.`; }
   else P.u[id]={r:0,d:DAY(),n:0,k};
-  const xp=g===2?10:g===1?5:2; addXp(xp); Store.save(P); radar();
+  const xp=g===2?10:g===1?5:2; addXp(xp); Store.save(P); psSave(); radar();
   const x=todayXp(); document.getElementById('fb').innerHTML=`<div class="box ${g===2?'ok':g===1?'merke':'bad'}" style="margin-top:14px"><div class="fb">${ic(g===2?'richtig':g===1?'tipp':'falsch')}<span>${msg}</span><span class="tag ${g?'ok':'bad'} xp mono">+${xp} XP</span></div><div class="dayxp"><span>Heute <b class="mono">${Math.min(x,GOAL)}/${GOAL}</b> XP${x>=GOAL?' · Tagesziel erreicht':''}</span><div class="bar ${x>=GOAL?'ok':''}"><i style="width:${Math.min(100,x/GOAL*100)}%"></i></div></div></div>`;
   const nx=document.getElementById('knext'); nx.hidden=false; document.getElementById('pknext').onclick=()=>{ if(S.q.length) paukCard(); else paukEnd(); window.scrollTo(0,0); };
   nx.scrollIntoView({behavior:'smooth',block:'center'}); celebrate();
 }
-function paukEnd(){ const S=PS; S.fin=true; S.q=[]; vPauk(S.scope,S.kind); }
+function paukEnd(){ const S=PS; S.fin=true; S.q=[]; psSave(); vPauk(S.scope,S.kind); }
 // Fallkette: Falltitel, Fortschritt der Fragen, gemeinsamer Sachverhalt, Abwandlungen bis zu dieser Frage
 function caseHead(e,c){ const q=c.einheiten.filter(x=>x.gruppe&&x.gruppe.id===e.gruppe.id); const abw=q.filter(x=>x.abwandlung&&x.schritt<=e.schritt);
   return `<h1>${esc(e.gruppe.titel)}</h1><div class="meta">Frage ${e.schritt} von ${e.gruppe.n}</div><div class="dots">${q.map(x=>`<i class="${x===e?'cur':st(x)==='ok'?'ok':st(x)==='bad'?'bad':''}"></i>`).join('')}</div>

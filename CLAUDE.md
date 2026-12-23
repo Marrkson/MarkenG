@@ -81,3 +81,8 @@
 - Ablauf je Karte: Einprägen, Lückentext, Anfangsbuchstaben, frei; Stufe in `P.u[id].k`. Nicht Gewusstes kommt in derselben Runde wieder; frei abgerufen = morgen, dann 3/7/14/30/60 Tage. Je Runde höchstens 5 neue, 12 Karten.
 - [G]: nur die Fundstelle; Bestandteile (§, Abs., S., Nr., Gesetz) werden einzeln abgeglichen (`nfold`/`nhit` in kurs.html).
 - Die Route `pauken` steht vorn in der Routentabelle, weil die englische App das Ende der Tabelle ersetzt.
+
+### Trainer: Speicherung und Diktat (Stand 23.12.2026)
+- Die Trainer-Stufe `k` (0–3) steht als fünftes Feld im Fortschritt (`id.r.d.n.k`); `Store.decode`, `Store.save` und `Transfer.parse` müssen sie mitführen. Ohne `k` gilt: `r===1` → Stufe 3, sonst Stufe 1.
+- Die laufende Runde liegt in `localStorage['mgk_pauk']` (nur für denselben Tag) und wird in `vPauk` wiederhergestellt.
+- Diktat: Nach jeder Sprechpause endet der Durchlauf; `again()` startet dieselbe Instanz neu, ein Wächter (10 s ohne Ereignis) nimmt eine frische. Kein `select`-Listener am Textfeld: der feuert auch nach dem eigenen `setSelectionRange` und bricht jeden Durchlauf ab.
